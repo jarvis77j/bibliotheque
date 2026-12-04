@@ -1,6 +1,6 @@
 {
 "source": "leslibraires.fr",
-"updated": "2026-12-04T08:22Z",
+"updated": "2026-12-04T17:21Z",
 "stats": {
 "precommandes": [
 12,
@@ -15,6 +15,7 @@
 12,
 12,
 12,
+3,
 12
 ],
 "nouveautes": [
@@ -43,148 +44,148 @@
 "roman": "/dossiers/nouveautes-25-113534/",
 "jeunesse": "/dossiers/nouveautes-25-113821/"
 },
-"uniques": 144,
+"uniques": 147,
 "libraire": {
-"pages_listes": 74,
+"pages_listes": 75,
 "echecs": 0,
-"secondes_listes": 376,
-"pages": 141,
-"reprises": 3,
-"fiches_lues": 62,
-"secondes": 733,
+"secondes_listes": 371,
+"pages": 142,
+"reprises": 4,
+"fiches_lues": 67,
+"secondes": 747,
 "statut": "ok"
 },
 "suivi": {
 "hachette": {
-"dernier_essai": "2026-12-04T08:05Z",
+"dernier_essai": "2026-12-04T17:10Z",
 "secondes_complet": 276,
 "dernier_complet": "2026-12-04T08:05Z",
 "echecs": 0,
-"secondes_proche": 64,
-"dernier_proche": "2026-12-01T10:58Z"
+"secondes_proche": 55,
+"dernier_proche": "2026-12-04T17:10Z"
 },
 "glenat": {
-"dernier_essai": "2026-12-04T08:05Z",
+"dernier_essai": "2026-12-04T17:10Z",
 "secondes_complet": 64,
 "dernier_complet": "2026-12-04T08:05Z",
 "echecs": 0,
-"secondes_proche": 39,
-"dernier_proche": "2026-12-01T10:58Z"
+"secondes_proche": 32,
+"dernier_proche": "2026-12-04T17:10Z"
 },
 "seuil": {
-"dernier_essai": "2026-12-04T08:05Z",
+"dernier_essai": "2026-12-04T17:10Z",
 "secondes_complet": 27,
 "dernier_complet": "2026-12-04T08:05Z",
 "echecs": 0,
-"secondes_proche": 22,
-"dernier_proche": "2026-12-01T10:58Z"
+"secondes_proche": 13,
+"dernier_proche": "2026-12-04T17:10Z"
 },
 "src_manga": {
-"dernier_essai": "2026-12-04T08:05Z",
+"dernier_essai": "2026-12-04T17:10Z",
 "secondes_complet": 250,
 "dernier_complet": "2026-12-04T08:05Z",
 "echecs": 0,
-"secondes_proche": 122,
-"dernier_proche": "2026-12-01T10:58Z"
+"secondes_proche": 123,
+"dernier_proche": "2026-12-04T17:10Z"
 },
 "src_bd": {
-"dernier_essai": "2026-12-04T08:05Z",
-"secondes_complet": 31,
+"dernier_essai": "2026-12-04T17:10Z",
+"secondes_complet": 124,
 "dernier_complet": "2026-10-27T14:37Z",
-"echecs": 125,
+"echecs": 126,
 "secondes_proche": 94,
 "dernier_proche": "2026-10-27T07:51Z"
 },
 "src_generale": {
-"dernier_essai": "2026-12-04T08:05Z",
+"dernier_essai": "2026-12-04T17:10Z",
 "secondes_complet": 204,
 "echecs": 0,
 "dernier_complet": "2026-12-04T08:05Z",
-"secondes_proche": 216,
-"dernier_proche": "2026-12-01T10:58Z"
+"secondes_proche": 198,
+"dernier_proche": "2026-12-04T17:10Z"
 }
 },
 "plan": [
-"src_bd:complet",
-"hachette:complet",
-"glenat:complet",
-"seuil:complet",
-"src_manga:complet",
-"src_generale:complet"
+"hachette:proche",
+"glenat:proche",
+"seuil:proche",
+"src_manga:proche",
+"src_generale:proche",
+"src_bd:complet"
 ],
 "editeurs": {
 "hachette": {
-"pages": 92,
-"livres": 1032,
-"secondes": 276,
+"pages": 19,
+"livres": 193,
+"secondes": 55,
 "erreurs": 0,
 "statut": "ok",
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
+"proche",
+"2026-11-20",
+"2027-01-18"
 ],
-"le": "2026-12-04T08:22Z"
+"le": "2026-12-04T17:21Z"
 },
 "glenat": {
-"pages": 21,
-"livres": 287,
-"secondes": 64,
+"pages": 11,
+"livres": 38,
+"secondes": 32,
 "erreurs": 0,
 "statut": "ok",
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
+"proche",
+"2026-11-20",
+"2027-01-18"
 ],
-"le": "2026-12-04T08:22Z"
+"le": "2026-12-04T17:21Z"
 },
 "seuil": {
-"pages": 9,
-"livres": 85,
-"secondes": 27,
+"pages": 4,
+"livres": 20,
+"secondes": 13,
 "erreurs": 0,
 "statut": "ok",
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
+"proche",
+"2026-11-20",
+"2027-01-18"
 ],
-"le": "2026-12-04T08:22Z"
+"le": "2026-12-04T17:21Z"
 },
 "nautiljon": {
-"pages": 9,
-"livres": 1441,
-"secondes": 27,
+"pages": 3,
+"livres": 363,
+"secondes": 9,
 "erreurs": 0,
 "statut": "ok",
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
+"proche",
+"2026-11-20",
+"2027-01-18"
 ],
-"le": "2026-12-04T08:22Z"
+"le": "2026-12-04T17:21Z"
 },
 "manganews": {
-"pages": 74,
-"livres": 209,
-"completes": 1143,
-"ecartes": 3,
-"lus": 1355,
-"secondes": 223,
+"pages": 38,
+"livres": 61,
+"completes": 313,
+"ecartes": 0,
+"lus": 374,
+"secondes": 114,
 "erreurs": 0,
 "statut": "ok",
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
+"proche",
+"2026-11-20",
+"2027-01-18"
 ],
-"le": "2026-12-04T08:22Z"
+"le": "2026-12-04T17:21Z"
 },
 "bdgest": {
 "pages": 10,
 "livres": 0,
-"secondes": 27,
+"secondes": 30,
 "erreurs": 10,
 "rapproches": 0,
 "statut": "erreur",
@@ -193,119 +194,111 @@
 "2026-10-01",
 "2027-06-08"
 ],
-"le": "2026-12-04T08:22Z"
+"le": "2026-12-04T17:21Z"
 },
 "dargaud": {
+"pages": 5,
+"livres": 6,
+"secondes": 16,
+"erreurs": 0,
+"statut": "ok",
+"fenetre": [
+"complet",
+"2026-10-01",
+"2027-06-08"
+],
+"le": "2026-12-04T17:21Z"
+},
+"delcourt": {
+"pages": 8,
+"livres": 77,
+"secondes": 24,
+"erreurs": 0,
+"statut": "ok",
+"fenetre": [
+"complet",
+"2026-10-01",
+"2027-06-08"
+],
+"le": "2026-12-04T17:21Z"
+},
+"soleil": {
+"pages": 5,
+"livres": 32,
+"secondes": 15,
+"erreurs": 0,
+"statut": "ok",
+"fenetre": [
+"complet",
+"2026-10-01",
+"2027-06-08"
+],
+"le": "2026-12-04T17:21Z"
+},
+"lombard": {
+"pages": 2,
+"livres": 29,
+"secondes": 7,
+"erreurs": 0,
+"statut": "ok",
+"fenetre": [
+"complet",
+"2026-10-01",
+"2027-06-08"
+],
+"le": "2026-12-04T17:21Z"
+},
+"kana": {
+"pages": 8,
+"livres": 108,
+"secondes": 24,
+"erreurs": 0,
+"statut": "ok",
+"fenetre": [
+"complet",
+"2026-10-01",
+"2027-06-08"
+],
+"le": "2026-12-04T17:21Z"
+},
+"casterman": {
+"pages": 1,
+"livres": 30,
+"secondes": 3,
+"erreurs": 0,
+"statut": "ok",
+"fenetre": [
+"complet",
+"2026-10-01",
+"2027-06-08"
+],
+"le": "2026-12-04T17:21Z"
+},
+"ruedesevres": {
+"pages": 1,
+"livres": 8,
+"secondes": 3,
+"erreurs": 0,
+"statut": "ok",
+"fenetre": [
+"complet",
+"2026-10-01",
+"2027-06-08"
+],
+"le": "2026-12-04T17:21Z"
+},
+"dupuis": {
 "pages": 1,
 "livres": 0,
 "secondes": 3,
 "erreurs": 0,
-"incomplet": true,
-"statut": "incomplet",
+"statut": "vide",
 "fenetre": [
 "complet",
 "2026-10-01",
 "2027-06-08"
 ],
-"le": "2026-12-04T08:22Z"
-},
-"delcourt": {
-"pages": 0,
-"livres": 0,
-"secondes": 0,
-"erreurs": 0,
-"incomplet": true,
-"statut": "incomplet",
-"fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
-],
-"le": "2026-12-04T08:22Z"
-},
-"soleil": {
-"pages": 0,
-"livres": 0,
-"secondes": 0,
-"erreurs": 0,
-"incomplet": true,
-"statut": "incomplet",
-"fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
-],
-"le": "2026-12-04T08:22Z"
-},
-"lombard": {
-"pages": 0,
-"livres": 0,
-"secondes": 0,
-"erreurs": 0,
-"incomplet": true,
-"statut": "incomplet",
-"fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
-],
-"le": "2026-12-04T08:22Z"
-},
-"kana": {
-"pages": 0,
-"livres": 0,
-"secondes": 0,
-"erreurs": 0,
-"incomplet": true,
-"statut": "incomplet",
-"fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
-],
-"le": "2026-12-04T08:22Z"
-},
-"casterman": {
-"pages": 0,
-"livres": 0,
-"secondes": 0,
-"erreurs": 0,
-"incomplet": true,
-"statut": "incomplet",
-"fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
-],
-"le": "2026-12-04T08:22Z"
-},
-"ruedesevres": {
-"pages": 0,
-"livres": 0,
-"secondes": 0,
-"erreurs": 0,
-"incomplet": true,
-"statut": "incomplet",
-"fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
-],
-"le": "2026-12-04T08:22Z"
-},
-"dupuis": {
-"pages": 0,
-"livres": 0,
-"secondes": 0,
-"erreurs": 0,
-"incomplet": true,
-"statut": "incomplet",
-"fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
-],
-"le": "2026-12-04T08:22Z"
+"le": "2026-12-04T17:21Z"
 },
 "bedetheque": {
 "pages": 0,
@@ -319,7 +312,7 @@
 "2026-10-01",
 "2027-06-08"
 ],
-"le": "2026-12-04T08:22Z"
+"le": "2026-12-04T17:21Z"
 },
 "michellafon": {
 "pages": 39,
@@ -328,24 +321,24 @@
 "erreurs": 0,
 "statut": "vide",
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
+"proche",
+"2026-11-20",
+"2027-01-18"
 ],
-"le": "2026-12-04T08:22Z"
+"le": "2026-12-04T17:21Z"
 },
 "jailu": {
 "pages": 1,
-"livres": 26,
-"secondes": 4,
+"livres": 0,
+"secondes": 1,
 "erreurs": 0,
-"statut": "ok",
+"statut": "vide",
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
+"proche",
+"2026-11-20",
+"2027-01-18"
 ],
-"le": "2026-12-04T08:22Z"
+"le": "2026-12-04T17:21Z"
 },
 "bragelonne": {
 "pages": 1,
@@ -354,76 +347,76 @@
 "erreurs": 0,
 "statut": "vide",
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
+"proche",
+"2026-11-20",
+"2027-01-18"
 ],
-"le": "2026-12-04T08:22Z"
+"le": "2026-12-04T17:21Z"
 },
 "albinmichel": {
 "pages": 2,
-"livres": 76,
-"secondes": 7,
+"livres": 20,
+"secondes": 6,
 "erreurs": 0,
 "statut": "ok",
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
+"proche",
+"2026-11-20",
+"2027-01-18"
 ],
-"le": "2026-12-04T08:22Z"
+"le": "2026-12-04T17:21Z"
 },
 "hugo": {
 "pages": 17,
-"livres": 18,
+"livres": 5,
 "secondes": 52,
 "erreurs": 0,
 "statut": "ok",
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
+"proche",
+"2026-11-20",
+"2027-01-18"
 ],
-"le": "2026-12-04T08:22Z"
+"le": "2026-12-04T17:21Z"
 },
 "points": {
-"pages": 3,
-"livres": 67,
-"secondes": 8,
+"pages": 2,
+"livres": 13,
+"secondes": 5,
 "erreurs": 0,
 "statut": "ok",
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
+"proche",
+"2026-11-20",
+"2027-01-18"
 ],
-"le": "2026-12-04T08:22Z"
+"le": "2026-12-04T17:21Z"
 },
 "bayard": {
 "pages": 2,
-"livres": 35,
-"secondes": 7,
+"livres": 0,
+"secondes": 6,
 "erreurs": 0,
-"statut": "ok",
+"statut": "vide",
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
+"proche",
+"2026-11-20",
+"2027-01-18"
 ],
-"le": "2026-12-04T08:22Z"
+"le": "2026-12-04T17:21Z"
 },
 "milan": {
 "pages": 3,
-"livres": 48,
-"secondes": 7,
+"livres": 9,
+"secondes": 9,
 "erreurs": 0,
 "statut": "ok",
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
+"proche",
+"2026-11-20",
+"2027-01-18"
 ],
-"le": "2026-12-04T08:22Z"
+"le": "2026-12-04T17:21Z"
 },
 "conflits_dates": {
 "nombre": 1,
@@ -439,235 +432,227 @@
 ],
 "le": "2026-12-04T08:22Z"
 },
-"fiches_lues": 60,
+"fiches_lues": 46,
 "erreurs": 10
 },
-"secondes_editeurs": 1031,
+"secondes_editeurs": 682,
 "dates_relues": {
-"fiches": 5,
+"fiches": 0,
 "changees": []
 },
-"editeurs_at": "2026-12-04T08:22Z",
-"listes": 576,
-"lues": 62,
+"editeurs_at": "2026-12-04T17:21Z",
+"listes": 581,
+"lues": 67,
 "en_attente": 0,
 "plus_loin": "2027-06-03",
 "nettoyes": 1,
-"doublons": 74,
+"doublons": 62,
 "sources": {
 "leslibraires": {
-"pages_listes": 74,
+"pages_listes": 75,
 "echecs": 0,
-"secondes_listes": 376,
-"pages": 141,
-"reprises": 3,
-"fiches_lues": 62,
-"secondes": 733,
+"secondes_listes": 371,
+"pages": 142,
+"reprises": 4,
+"fiches_lues": 67,
+"secondes": 747,
 "statut": "ok",
-"livres": 640
+"livres": 645
 },
 "hachette": {
 "statut": "ok",
-"livres": 1032,
-"pages": 92,
-"secondes": 276,
+"livres": 193,
+"pages": 19,
+"secondes": 55,
 "erreurs": 0,
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
+"proche",
+"2026-11-20",
+"2027-01-18"
 ],
-"le": "2026-12-04T08:22Z",
-"en_base": 958
+"le": "2026-12-04T17:21Z",
+"en_base": 976
 },
 "glenat": {
 "statut": "ok",
-"livres": 287,
-"pages": 21,
-"secondes": 64,
+"livres": 38,
+"pages": 11,
+"secondes": 32,
 "erreurs": 0,
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
+"proche",
+"2026-11-20",
+"2027-01-18"
 ],
-"le": "2026-12-04T08:22Z",
-"en_base": 267
+"le": "2026-12-04T17:21Z",
+"en_base": 266
 },
 "seuil": {
 "statut": "ok",
-"livres": 85,
-"pages": 9,
-"secondes": 27,
+"livres": 20,
+"pages": 4,
+"secondes": 13,
 "erreurs": 0,
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
+"proche",
+"2026-11-20",
+"2027-01-18"
 ],
-"le": "2026-12-04T08:22Z",
-"en_base": 66
+"le": "2026-12-04T17:21Z",
+"en_base": 68
 },
 "nautiljon": {
 "statut": "ok",
-"livres": 1441,
-"pages": 9,
-"secondes": 27,
+"livres": 363,
+"pages": 3,
+"secondes": 9,
 "erreurs": 0,
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
+"proche",
+"2026-11-20",
+"2027-01-18"
 ],
-"le": "2026-12-04T08:22Z",
-"en_base": 1140
+"le": "2026-12-04T17:21Z",
+"en_base": 1046
 },
 "manganews": {
 "statut": "ok",
-"livres": 209,
-"pages": 74,
-"secondes": 223,
+"livres": 61,
+"pages": 38,
+"secondes": 114,
 "erreurs": 0,
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
+"proche",
+"2026-11-20",
+"2027-01-18"
 ],
-"le": "2026-12-04T08:22Z",
-"en_base": 158
+"le": "2026-12-04T17:21Z",
+"en_base": 162
 },
 "bdgest": {
 "statut": "erreur",
 "livres": 0,
 "pages": 10,
-"secondes": 27,
+"secondes": 30,
 "erreurs": 10,
 "fenetre": [
 "complet",
 "2026-10-01",
 "2027-06-08"
 ],
-"le": "2026-12-04T08:22Z",
-"en_base": 177
+"le": "2026-12-04T17:21Z",
+"en_base": 176
 },
 "dargaud": {
-"statut": "incomplet",
+"statut": "ok",
+"livres": 6,
+"pages": 5,
+"secondes": 16,
+"erreurs": 0,
+"fenetre": [
+"complet",
+"2026-10-01",
+"2027-06-08"
+],
+"le": "2026-12-04T17:21Z",
+"en_base": 6
+},
+"delcourt": {
+"statut": "ok",
+"livres": 77,
+"pages": 8,
+"secondes": 24,
+"erreurs": 0,
+"fenetre": [
+"complet",
+"2026-10-01",
+"2027-06-08"
+],
+"le": "2026-12-04T17:21Z",
+"en_base": 72
+},
+"soleil": {
+"statut": "ok",
+"livres": 32,
+"pages": 5,
+"secondes": 15,
+"erreurs": 0,
+"fenetre": [
+"complet",
+"2026-10-01",
+"2027-06-08"
+],
+"le": "2026-12-04T17:21Z",
+"en_base": 30
+},
+"lombard": {
+"statut": "ok",
+"livres": 29,
+"pages": 2,
+"secondes": 7,
+"erreurs": 0,
+"fenetre": [
+"complet",
+"2026-10-01",
+"2027-06-08"
+],
+"le": "2026-12-04T17:21Z",
+"en_base": 25
+},
+"kana": {
+"statut": "ok",
+"livres": 108,
+"pages": 8,
+"secondes": 24,
+"erreurs": 0,
+"fenetre": [
+"complet",
+"2026-10-01",
+"2027-06-08"
+],
+"le": "2026-12-04T17:21Z",
+"en_base": 69
+},
+"casterman": {
+"statut": "ok",
+"livres": 30,
+"pages": 1,
+"secondes": 3,
+"erreurs": 0,
+"fenetre": [
+"complet",
+"2026-10-01",
+"2027-06-08"
+],
+"le": "2026-12-04T17:21Z",
+"en_base": 30
+},
+"ruedesevres": {
+"statut": "ok",
+"livres": 8,
+"pages": 1,
+"secondes": 3,
+"erreurs": 0,
+"fenetre": [
+"complet",
+"2026-10-01",
+"2027-06-08"
+],
+"le": "2026-12-04T17:21Z",
+"en_base": 8
+},
+"dupuis": {
+"statut": "vide",
 "livres": 0,
 "pages": 1,
 "secondes": 3,
 "erreurs": 0,
-"incomplet": true,
 "fenetre": [
 "complet",
 "2026-10-01",
 "2027-06-08"
 ],
-"le": "2026-12-04T08:22Z",
-"en_base": 10
-},
-"delcourt": {
-"statut": "incomplet",
-"livres": 0,
-"pages": 0,
-"secondes": 0,
-"erreurs": 0,
-"incomplet": true,
-"fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
-],
-"le": "2026-12-04T08:22Z",
-"en_base": 46
-},
-"soleil": {
-"statut": "incomplet",
-"livres": 0,
-"pages": 0,
-"secondes": 0,
-"erreurs": 0,
-"incomplet": true,
-"fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
-],
-"le": "2026-12-04T08:22Z",
-"en_base": 22
-},
-"lombard": {
-"statut": "incomplet",
-"livres": 0,
-"pages": 0,
-"secondes": 0,
-"erreurs": 0,
-"incomplet": true,
-"fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
-],
-"le": "2026-12-04T08:22Z",
-"en_base": 25
-},
-"kana": {
-"statut": "incomplet",
-"livres": 0,
-"pages": 0,
-"secondes": 0,
-"erreurs": 0,
-"incomplet": true,
-"fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
-],
-"le": "2026-12-04T08:22Z",
-"en_base": 9
-},
-"casterman": {
-"statut": "incomplet",
-"livres": 0,
-"pages": 0,
-"secondes": 0,
-"erreurs": 0,
-"incomplet": true,
-"fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
-],
-"le": "2026-12-04T08:22Z",
-"en_base": 29
-},
-"ruedesevres": {
-"statut": "incomplet",
-"livres": 0,
-"pages": 0,
-"secondes": 0,
-"erreurs": 0,
-"incomplet": true,
-"fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
-],
-"le": "2026-12-04T08:22Z",
-"en_base": 7
-},
-"dupuis": {
-"statut": "incomplet",
-"livres": 0,
-"pages": 0,
-"secondes": 0,
-"erreurs": 0,
-"incomplet": true,
-"fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
-],
-"le": "2026-12-04T08:22Z",
+"le": "2026-12-04T17:21Z",
 "en_base": 10
 },
 "bedetheque": {
@@ -681,7 +666,7 @@
 "2026-10-01",
 "2027-06-08"
 ],
-"le": "2026-12-04T08:22Z",
+"le": "2026-12-04T17:21Z",
 "en_base": 0
 },
 "michellafon": {
@@ -691,25 +676,25 @@
 "secondes": 116,
 "erreurs": 0,
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
+"proche",
+"2026-11-20",
+"2027-01-18"
 ],
-"le": "2026-12-04T08:22Z",
+"le": "2026-12-04T17:21Z",
 "en_base": 44
 },
 "jailu": {
-"statut": "ok",
-"livres": 26,
+"statut": "vide",
+"livres": 0,
 "pages": 1,
-"secondes": 4,
+"secondes": 1,
 "erreurs": 0,
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
+"proche",
+"2026-11-20",
+"2027-01-18"
 ],
-"le": "2026-12-04T08:22Z",
+"le": "2026-12-04T17:21Z",
 "en_base": 25
 },
 "bragelonne": {
@@ -719,92 +704,92 @@
 "secondes": 3,
 "erreurs": 0,
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
+"proche",
+"2026-11-20",
+"2027-01-18"
 ],
-"le": "2026-12-04T08:22Z",
+"le": "2026-12-04T17:21Z",
 "en_base": 0
 },
 "albinmichel": {
 "statut": "ok",
-"livres": 76,
+"livres": 20,
 "pages": 2,
-"secondes": 7,
+"secondes": 6,
 "erreurs": 0,
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
+"proche",
+"2026-11-20",
+"2027-01-18"
 ],
-"le": "2026-12-04T08:22Z",
+"le": "2026-12-04T17:21Z",
 "en_base": 76
 },
 "hugo": {
 "statut": "ok",
-"livres": 18,
+"livres": 5,
 "pages": 17,
 "secondes": 52,
 "erreurs": 0,
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
+"proche",
+"2026-11-20",
+"2027-01-18"
 ],
-"le": "2026-12-04T08:22Z",
+"le": "2026-12-04T17:21Z",
 "en_base": 18
 },
 "points": {
 "statut": "ok",
-"livres": 67,
-"pages": 3,
-"secondes": 8,
+"livres": 13,
+"pages": 2,
+"secondes": 5,
 "erreurs": 0,
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
+"proche",
+"2026-11-20",
+"2027-01-18"
 ],
-"le": "2026-12-04T08:22Z",
+"le": "2026-12-04T17:21Z",
 "en_base": 67
 },
 "bayard": {
-"statut": "ok",
-"livres": 35,
+"statut": "vide",
+"livres": 0,
 "pages": 2,
-"secondes": 7,
+"secondes": 6,
 "erreurs": 0,
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
+"proche",
+"2026-11-20",
+"2027-01-18"
 ],
-"le": "2026-12-04T08:22Z",
+"le": "2026-12-04T17:21Z",
 "en_base": 35
 },
 "milan": {
 "statut": "ok",
-"livres": 48,
+"livres": 9,
 "pages": 3,
-"secondes": 7,
+"secondes": 9,
 "erreurs": 0,
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-08"
+"proche",
+"2026-11-20",
+"2027-01-18"
 ],
-"le": "2026-12-04T08:22Z",
+"le": "2026-12-04T17:21Z",
 "en_base": 48
 }
 },
-"duree_secondes": 1764,
+"duree_secondes": 1430,
 "prix": {
-"lus": 3,
-"trouves": 3,
-"avec_prix": 3379,
+"lus": 27,
+"trouves": 26,
+"avec_prix": 3406,
 "reste": 0,
-"total": 3877,
-"auteurs_deduits": 1
+"total": 3902,
+"auteurs_deduits": 23
 }
 },
 "books": [
@@ -2417,27 +2402,6 @@
 "source": "editeur:nautiljon"
 },
 {
-"id": "ed:9782505142126",
-"title": "ATOM - The Beginning - Tome 22",
-"authors": [
-"Masami Yûki"
-],
-"publisher": "Kana",
-"date": "2026-10-02",
-"isbn": "9782505142126",
-"pages": 0,
-"format": "",
-"prix": 8.1,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/37/atom_-_the_beginning_221011373.webp",
-"description": "Tandis qu'ils continuent leurs activités de jeunes héros, Tobio et Ponta se font enlever par une secte. Six s'empresse de voler à leur secours… En parallèle, la campagne électorale qui déterminera l'avenir du Japon et des robots...",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/atom+-+the+beginning/volume-22,1011373.html",
-"kind": "bd",
-"source": "editeur:nautiljon"
-},
-{
 "id": "ed:9782205215427",
 "title": "Ana Ana - Tome 28 - Chantons et dansons !",
 "authors": [
@@ -2455,6 +2419,26 @@
 "url": "https://www.bedetheque.com/BD-Ana-Ana-Tome-28-Chantons-et-dansons-543501.html",
 "kind": "bd",
 "source": "editeur:bdgest"
+},
+{
+"id": "ed:9782505142126",
+"title": "Atom the beginning - Tome 22",
+"authors": [
+"Masami Yûki"
+],
+"publisher": "Kana",
+"date": "2026-10-02",
+"isbn": "9782505142126",
+"pages": 0,
+"format": "",
+"cover": "https://bdi.dlpdomain.com/album/9782505142126-couv-M300x425.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.kana.fr/produit/atom-the-beginning-t22/",
+"kind": "bd",
+"source": "editeur:kana",
+"prix": 8.1,
+"auteur_deduit": 1
 },
 {
 "id": "ed:9782808515245",
@@ -2708,7 +2692,7 @@
 },
 {
 "id": "ed:9782505140535",
-"title": "Gamaran - Le Tournoi ultime - Tome 30",
+"title": "Gamaran - Le Tournoi Ultime - Tome 30",
 "authors": [
 "Yôsuke Nakamaru"
 ],
@@ -2717,15 +2701,14 @@
 "isbn": "9782505140535",
 "pages": 0,
 "format": "",
-"prix": 7.3,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/33/gamaran_-_le_tournoi_ultime_30998233.webp",
-"description": "Renji Jibo est le Genkai Tempei qui défend la porte menant à la citadelle interne ! Face à ses qualités physiques extraordinaires, Gama réplique avec sa maîtrise technique. Iori et ses camarades, qui arrivent les premiers dans la...",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/gamaran+-+le+tournoi+ultime/volume-30,998233.html",
+"cover": "https://bdi.dlpdomain.com/album/9782505140535-couv-M300x425.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.kana.fr/produit/gamaran-le-tournoi-ultime-t30/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 7.3,
+"auteur_deduit": 1
 },
 {
 "id": "ed:9782390041641",
@@ -3321,15 +3304,14 @@
 "isbn": "9782505142874",
 "pages": 0,
 "format": "",
-"prix": 8.1,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/80/no_longer_allowed_in_another_world_121005108.webp",
-"description": "De retour dans le désert, Sensei et ses compagnons tombent sur un homme qui erre à la recherche d’un moyen de lever la malédiction que lui a jetée la déesse de la mort. Les anges déchus de la mélancolie et de la paresse, les...",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/no+longer+allowed+in+another+world/volume-12,1005108.html",
+"cover": "https://bdi.dlpdomain.com/album/9782505142874-couv-M300x425.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.kana.fr/produit/no-longer-allowed-in-another-world-t12/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 8.1,
+"auteur_deduit": 1
 },
 {
 "id": "ll:26596734",
@@ -3543,27 +3525,6 @@
 "prix": 15.0
 },
 {
-"id": "ed:9782505143017",
-"title": "SHY - Tome 30",
-"authors": [
-"Bukimi Miki"
-],
-"publisher": "Kana",
-"date": "2026-10-02",
-"isbn": "9782505143017",
-"pages": 0,
-"format": "",
-"prix": 7.3,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/24/shy_301022542.webp",
-"description": "",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/shy/volume-30,1022542.html",
-"kind": "bd",
-"source": "editeur:nautiljon"
-},
-{
 "id": "ed:9782808703178",
 "title": "Servant Beasts - Tome 4",
 "authors": [
@@ -3583,6 +3544,23 @@
 "url": "https://www.nautiljon.com/mangas/servant+beasts/volume-4,1031567.html",
 "kind": "bd",
 "source": "editeur:nautiljon"
+},
+{
+"id": "ed:9782505143017",
+"title": "Shy - Tome 30",
+"authors": [],
+"publisher": "Kana",
+"date": "2026-10-02",
+"isbn": "9782505143017",
+"pages": 0,
+"format": "",
+"cover": "https://bdi.dlpdomain.com/album/9782505143017-couv-M300x425.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.kana.fr/produit/shy-t30/",
+"kind": "bd",
+"source": "editeur:kana",
+"prix": 7.3
 },
 {
 "id": "ed:9782844149671",
@@ -3774,15 +3752,14 @@
 "isbn": "9782505141389",
 "pages": 0,
 "format": "",
-"prix": 7.3,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/75/whisper_it_in_the_night_2993057.webp",
-"description": "Incapable de renoncer à Harutaka, Miya lui fait sa déclaration, alors même qu’il sort avec son amie. Elle est persuadée qu’il ne veut pas d’elle, mais elle ignore que l’attachement excessif d’Itone envers Harutaka envenime...",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/whisper+it+in+the+night/volume-2,993057.html",
+"cover": "https://bdi.dlpdomain.com/album/9782505141389-couv-M300x425.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.kana.fr/produit/yoru-ni-kikasete-t2/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 7.3,
+"auteur_deduit": 1
 },
 {
 "id": "ed:9782021631593",
@@ -12355,24 +12332,20 @@
 },
 {
 "id": "ed:9782505185192",
-"title": "Capitaine Albator - Mémoires de l'Arcadia - Tome 1",
-"authors": [
-"Jérôme Alquié"
-],
+"title": "Capitaine Albator – Mémoire de l’Arcadia – Intégrale",
+"authors": [],
 "publisher": "Kana",
 "date": "2026-10-09",
 "isbn": "9782505185192",
 "pages": 0,
 "format": "",
-"prix": 37.0,
-"cover": "https://www.nautiljon.com/images/manga_volumes/13/55/capitaine_albator_-_memoires_de_l_arcadia_1_reedition_integrale1042755.webp",
-"description": "Dans cette aventure inédite du Capitaine Albator, une équipe de scientifique a découvert un mausolée de Sylvidres et des informations où il est fait mention de manipulations génétiques et d’un pouvoir destructeur terrifiant....",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/capitaine+albator+-+mémoires+de+l-arcadia/volume-1,1042755.html",
+"cover": "https://bdi.dlpdomain.com/album/9782505185192-couv-M300x425.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.kana.fr/produit/capitaine-albator-memoire-de-larcadia-integrale/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 37.0
 },
 {
 "id": "ed:manganews:cold-blooded-beast-vol-3",
@@ -12425,15 +12398,14 @@
 "isbn": "9782505127611",
 "pages": 0,
 "format": "",
-"prix": 8.1,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/74/crows_81013147.webp",
-"description": "Actuellement, une bonne partie des élèves sont soumis au puissant Bandô, un élève de terminale. Seul le trio d’Ebizuka lui tient encore tête de façon ostensible. Aux yeux de Bandô aussi, ces gars-là sont les derniers remparts à...",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/crows/volume-8,1013147.html",
+"cover": "https://bdi.dlpdomain.com/album/9782505127611-couv-M300x425.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.kana.fr/produit/crows-t8/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 8.1,
+"auteur_deduit": 1
 },
 {
 "id": "ed:9782386435003",
@@ -12558,7 +12530,7 @@
 },
 {
 "id": "ed:9782505141310",
-"title": "Esquisses de nos cœurs en devenir - Tome 3",
+"title": "Esquisses de nos coeurs en devenir - Tome 3",
 "authors": [
 "Daichi Kawada"
 ],
@@ -12567,15 +12539,14 @@
 "isbn": "9782505141310",
 "pages": 0,
 "format": "",
-"prix": 8.1,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/13/esquisses_de_nos_coeurs_en_devenir_31001631.webp",
-"description": "Shintarô a été accepté à l’académie des beaux-arts et Kyôko, elle, est devenue une artisane confirmée. Tous deux poursuivent leur propre voie, tout en faisant grandir leur amour. Enfin, après neuf mois interminables, doit avoir...",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/esquisses+de+nos+cœurs+en+devenir/volume-3,1001631.html",
+"cover": "https://bdi.dlpdomain.com/album/9782505141310-couv-M300x425.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.kana.fr/produit/esquisses-de-nos-coeurs-en-devenir-t3/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 8.1,
+"auteur_deduit": 1
 },
 {
 "id": "ed:9791041426690",
@@ -12705,15 +12676,14 @@
 "isbn": "9782505144243",
 "pages": 0,
 "format": "",
-"prix": 8.1,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/17/kujo_l_implacable_141016771.webp",
-"description": "Izumi, l'ex-lieutenant de Kyôgoku est sorti de prison. Alors que les projets de Mibu continuent d'avancer dans l'ombre. La menace du clan Fushimi semble se rapprocher de plus en plus de Kujô et de Mibu. En parallèle, Sogabe semble de...",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/kujô+l-implacable/volume-14,1016771.html",
+"cover": "https://bdi.dlpdomain.com/album/9782505144243-couv-M300x425.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.kana.fr/produit/kujo-limplacable-t14/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 8.1,
+"auteur_deduit": 1
 },
 {
 "id": "ed:9791041428557",
@@ -13530,23 +13500,19 @@
 {
 "id": "ed:9782505144649",
 "title": "Ragna Crimson - Tome 17",
-"authors": [
-"Daiki Kobayashi"
-],
+"authors": [],
 "publisher": "Kana",
 "date": "2026-10-09",
 "isbn": "9782505144649",
 "pages": 0,
 "format": "",
-"prix": 7.95,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/55/ragna_crimson_171036955.webp",
-"description": "Les paroles du roi des Dentés plongent le champ de bataille dans un chaos total, faisant du Saint du Soleil la première cible de tous. Alors que la Secte du Soleil semble acculée, un homme aux pouvoirs inconnus, le Bretteur éternel,...",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/ragna+crimson/volume-17,1036955.html",
+"cover": "https://bdi.dlpdomain.com/album/9782505144649-couv-M300x425.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.kana.fr/produit/ragna-crimson-t17/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 7.95
 },
 {
 "id": "ed:9791041430024",
@@ -20585,15 +20551,14 @@
 "isbn": "9782505143444",
 "pages": 0,
 "format": "",
-"prix": 7.3,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/77/yume_ka_utsutsu_ka_11012777.webp",
-"description": "Iroha Hôshô est une lycéenne qui a du mal à engager une simple conversation avec les personnes de son âge. Les autres élèves pensent qu’elle est toujours de mauvaise humeur et commencent à abandonner l’idée de nouer un contact...",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/rêve+ou+réalité+-/volume-1,1012777.html",
+"cover": "https://bdi.dlpdomain.com/album/9782505143444-couv-M300x425.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.kana.fr/produit/yume-ka-utsutsu-ka-t1/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 7.3,
+"auteur_deduit": 1
 },
 {
 "id": "ed:manganews:sommet-des-dieux-le-integrale",
@@ -20626,15 +20591,14 @@
 "isbn": "9782505124733",
 "pages": 0,
 "format": "",
-"prix": 8.1,
-"cover": "https://www.nautiljon.com/images/manga_volumes/11/24/serenade_pour_une_pluie_de_larmes_7945442.webp",
-"description": "Hina et Takaaki ont sauvé Hinako, enlevée par la troupe Amahisa. Touchée par la sincérité de Takaaki, Hina décide de s’ouvrir à lui. De son côté, Taketora est toujours à la recherche du propriétaire du collier, dont il...",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/sérénade+pour+une+pluie+de+larmes/volume-7,945442.html",
+"cover": "https://bdi.dlpdomain.com/album/9782505124733-couv-M300x425.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.kana.fr/produit/serenade-pour-une-pluie-de-larmes-t7/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 8.1,
+"auteur_deduit": 1
 },
 {
 "id": "ed:9782386434112",
@@ -30400,24 +30364,6 @@
 "source": "editeur:michellafon"
 },
 {
-"id": "ed:9782413091868",
-"title": "MAGA et la cour du roi Trump - Enquête au cœur de l'empire du chaos",
-"authors": [
-"Darryl Cunningham"
-],
-"publisher": "Delcourt",
-"date": "2026-10-29",
-"isbn": "9782413091868",
-"pages": 0,
-"format": "",
-"cover": "https://www.bedetheque.com/media/Couvertures/Couv_544405.jpg",
-"description": "Une enquête en profondeur sur la galaxie MAGA et ses membres les plus influents. Après ses premiers ouvrages sur Poutine et Musk, Darryl Cunningham nous livre une vaste enquête, extrêmement documentée, sur le mouvement MAGA et ses membres sulfureux, Steve Bannon, Stephen Miller, Kash Patel ou Pete Hegseth en tête. Un ouvrage incontournable et passionnant pour tout comprendre de ces inquiétantes personnalités qui, désormais, dominent le monde.",
-"rayons": [],
-"url": "https://www.bedetheque.com/BD-MAGA-et-la-cour-du-roi-Trump-Enquete-au-coeur-de-l-empire-du-chaos-544405.html",
-"kind": "bd",
-"source": "editeur:bdgest"
-},
-{
 "id": "ll:26547948",
 "title": "Nos coeurs invincibles - Correspondance entre une étudiante à Gaza et une étudiante en Israël",
 "authors": [
@@ -30700,7 +30646,7 @@
 },
 {
 "id": "ed:9782492463501",
-"title": "1, 2, 3 et 4, 5, Roku - Tome 1",
+"title": "2, 3 et 4, 5, Roku - Tome 1",
 "authors": [],
 "publisher": "",
 "date": "2026-10-30",
@@ -31562,7 +31508,7 @@
 },
 {
 "id": "ed:9782505144014",
-"title": "Samurai Deeper Kyo - Tome 10 (Star Édition)",
+"title": "Samurai Deeper Kyo Star Edition - Tome 10",
 "authors": [
 "Akimine Kamijô"
 ],
@@ -31571,19 +31517,18 @@
 "isbn": "9782505144014",
 "pages": 0,
 "format": "",
-"prix": 10.25,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/49/samurai_deeper_kyo_10_star_edition1017694.webp",
-"description": "À la quatrième porte, se dresse Taihaku, un véritable dieu guerrier doté d’une force écrasante et animé par sa vision de l’avenir des Mibu. Face à lui, Tigre Rouge, déterminé à «?vaincre son propre moi?», relève le défi....",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/samurai+deeper+kyo/volume-10,1017694.html",
+"cover": "https://bdi.dlpdomain.com/album/9782505144014-couv-M300x425.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.kana.fr/produit/samurai-deeper-kyo-star-edition-t10/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 10.25,
+"auteur_deduit": 1
 },
 {
 "id": "ed:9782505143314",
-"title": "Slam Dunk - Tome 17 (Édition Deluxe)",
+"title": "Slam Dunk deluxe - Tome 17",
 "authors": [
 "Takehiko Inoue"
 ],
@@ -31592,19 +31537,18 @@
 "isbn": "9782505143314",
 "pages": 0,
 "format": "",
-"prix": 14.25,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/74/slam_dunk_17_edition_deluxe974347.webp",
-"description": "Le tournoi inter-lycée est enfin terminé ! Il reste 1 mois à Shôhoku pour s'entraîner à fond en prévision du tant attendu tournoi national ! Alors que Sakuragi profite des quelques jours de repos avant le début de son stage...",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/slam+dunk/volume-17,974347.html",
+"cover": "https://bdi.dlpdomain.com/album/9782505143314-couv-M300x425.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.kana.fr/produit/slam-dunk-deluxe-t17/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 14.25,
+"auteur_deduit": 1
 },
 {
 "id": "ed:9782505144434",
-"title": "Smoking Behind The Supermarket With You - Tome 7",
+"title": "Smoking behind the supermarket with you - Tome 7",
 "authors": [
 "Jinushi"
 ],
@@ -31613,36 +31557,31 @@
 "isbn": "9782505144434",
 "pages": 0,
 "format": "",
-"prix": 7.95,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/80/smoking_behind_the_supermarket_with_you_71021408.webp",
-"description": "La rivalité déplacée avec Kawakami autour de Tayama provoque chez Sasaki des prises de conscience et des remises en question inattendues. Yamada et Tayama. Plus il tente de comprendre les deux jeunes femmes, plus ses interrogations...",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/smoking+behind+the+supermarket+with+you/volume-7,1021408.html",
+"cover": "https://bdi.dlpdomain.com/album/9782505144434-couv-M300x425.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.kana.fr/produit/smoking-behind-the-supermarket-with-you-t7/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 7.95,
+"auteur_deduit": 1
 },
 {
 "id": "ed:9782505140030",
-"title": "Undead Unluck - Tome 27",
-"authors": [
-"Yoshifumi Tozuka"
-],
+"title": "Undead unluck - Tome 27",
+"authors": [],
 "publisher": "Kana",
 "date": "2026-10-30",
 "isbn": "9782505140030",
 "pages": 0,
 "format": "",
-"prix": 7.3,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/02/1016920.webp",
-"description": "Grâce à Julia, qui a réussi à activer sa capacité Unjustice, Fûko et ses compagnons ont pu repousser les maîtres des règles primordiales. Mais ils ignorent toujours où se trouve le troisième Jingi, le dernier élément dont ils...",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/undead+unluck/volume-27,1016920.html",
+"cover": "https://bdi.dlpdomain.com/album/9782505140030-couv-M300x425.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.kana.fr/produit/undead-unluck-t27/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 7.3
 },
 {
 "id": "ed:9791026857549",
@@ -38094,23 +38033,19 @@
 {
 "id": "ed:9782505144786",
 "title": "Boruto - Two Blue Vortex - Tome 7",
-"authors": [
-"Masashi Kishimoto"
-],
+"authors": [],
 "publisher": "Kana",
 "date": "2026-11-06",
 "isbn": "9782505144786",
 "pages": 0,
 "format": "",
-"prix": 7.3,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/46/boruto_-_two_blue_vortex_71030964.webp",
-"description": "Sarada éveille le Mangekyô Sharingan, un pouvoir qu’elle avait inconsciemment scellé ! Elle commence sa riposte contre Ryû qui possède une force écrasante et manipule la limaille de fer !! De son côté, Boruto prend enfin part au...",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/boruto+-+two+blue+vortex/volume-7,1030964.html",
+"cover": "https://bdi.dlpdomain.com/album/9782505144786-couv-M300x425.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.kana.fr/produit/boruto-two-blue-vortex-t7/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 7.3
 },
 {
 "id": "ed:9782808514330",
@@ -38222,24 +38157,20 @@
 },
 {
 "id": "ed:9782505142034",
-"title": "Death Note - Tome 7 (Black Edition)",
-"authors": [
-"Ohba Tsugumi"
-],
+"title": "DEATH NOTE - BLACK EDITION - Tome 7",
+"authors": [],
 "publisher": "Kana",
 "date": "2026-11-06",
 "isbn": "9782505142034",
 "pages": 0,
 "format": "",
-"prix": 13.25,
-"cover": "https://www.nautiljon.com/images/manga_volumes/13/19/death_note_7_black_edition1041791.webp",
-"description": "Découvrez dans ce recueil une compilation de 6 histoires courtes, qui nous replongent dans l’univers de Death Note, plusieurs années après la défaite de Kira face à Near ! Les dieux de la mort continuent de se jouer des humains, et...",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/death+note/volume-7,1041791.html",
+"cover": "https://bdi.dlpdomain.com/album/9782505142034-couv-M300x425.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.kana.fr/produit/death-note-black-edition-t7/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 11.5
 },
 {
 "id": "ed:9782021627442",
@@ -38396,15 +38327,14 @@
 "isbn": "9782505144656",
 "pages": 0,
 "format": "",
-"prix": 7.3,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/72/kagurabachi_111035827.webp",
-"description": "Azami a beau frapper sans se ménager, la puissance écrasante du Shinuchi, manié par Yura, le met à mal. Pendant ce temps, Chihiro et Samura, qui se sont précipités sur les lieux dans l’espoir de renverser la situation, sont...",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/kagurabachi/volume-11,1035827.html",
+"cover": "https://bdi.dlpdomain.com/album/9782505144656-couv-M300x425.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.kana.fr/produit/kagurabachi-t11/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 7.3,
+"auteur_deduit": 1
 },
 {
 "id": "ll:26642285",
@@ -39282,7 +39212,7 @@
 },
 {
 "id": "ed:9782505144298",
-"title": "Saint Seiya - Les Chevaliers du Zodiaque - Tome 9 (Final Edition)",
+"title": "Saint Seiya Final Edition - Tome 9",
 "authors": [
 "Masami Kurumada"
 ],
@@ -39291,15 +39221,14 @@
 "isbn": "9782505144298",
 "pages": 0,
 "format": "",
-"prix": 10.25,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/94/saint_seiya_-_les_chevaliers_du_zodiaque_9_final_edition988049.webp",
-"description": "Le Grand Pope, qui complotait l'assassinat d'Athéna et avait trompé le Sanctuaire, n’était autre que le chevalier d'Or des Gémeaux. Bien qu'ayant perdu ses cinq sens, Seiya continue de brûler son Cosmos... Le combat final pour...",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/saint+seiya+-+les+chevaliers+du+zodiaque/volume-9,988049.html",
+"cover": "https://bdi.dlpdomain.com/album/9782505144298-couv-M300x425.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.kana.fr/produit/saint-seiya-final-edition-t9/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 10.25,
+"auteur_deduit": 1
 },
 {
 "id": "ed:9782808218092",
@@ -40227,28 +40156,6 @@
 "source": "editeur:hachette",
 "fiche": 1,
 "prix": 35.0
-},
-{
-"id": "ed:9782344072455",
-"title": "1629, ou l'effrayante histoire des naufragés du Jakarta - Coffret Collector Tomes 01 et 02",
-"authors": [
-"Xavier Dorison",
-"Thimothée Montaigne"
-],
-"publisher": "Glénat",
-"date": "2026-11-12",
-"isbn": "9782344072455",
-"pages": 0,
-"format": "",
-"cover": "https://www.images.hachette-livre.fr/media/imgArticle/GLENAT/2026/9782344072455-001-X.jpeg",
-"description": "",
-"rayons": [
-"BD Aventure, western et polar"
-],
-"url": "https://www.glenat.com/glenat-bd/1629-ou-leffrayante-histoire-des-naufrages-du-jakarta-coffret-tomes-01-02-9782344072455/",
-"kind": "bd",
-"source": "editeur:glenat",
-"prix": 89.0
 },
 {
 "id": "ll:26639957",
@@ -42664,22 +42571,22 @@
 },
 {
 "id": "ed:9782302108110",
-"title": "Samurai - Légendes - Tome 12",
-"authors": [],
+"title": "Samurai Légendes T12 - Le Poids du passé",
+"authors": [
+"Jean-François Di Giorgio"
+],
 "publisher": "Soleil",
 "date": "2026-11-12",
 "isbn": "9782302108110",
 "pages": 0,
 "format": "",
-"prix": 15.5,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/62/samurai_-_legendes_121039026.webp",
+"cover": "https://www.editions-soleil.fr/sites/default/files/styles/catalogue/public/product/9782302108110.jpg?itok=eUcHo-6K",
 "description": "",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/samurai+-+légendes/volume-12,1039026.html",
+"rayons": [],
+"url": "https://www.editions-soleil.fr/bd/series/serie-samurai-legendes/album-samurai-legendes-t12-le-poids-du-passe",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:soleil",
+"prix": 15.5
 },
 {
 "id": "ed:9782376717713",
@@ -43184,6 +43091,28 @@
 "source": "editeur:nautiljon"
 },
 {
+"id": "ed:9782344072455",
+"title": "ou l'effrayante histoire des naufragés du Jakarta - Coffret Collector Tomes 01 et 02",
+"authors": [
+"Xavier Dorison",
+"Thimothée Montaigne"
+],
+"publisher": "Glénat",
+"date": "2026-11-12",
+"isbn": "9782344072455",
+"pages": 0,
+"format": "",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/GLENAT/2026/9782344072455-001-X.jpeg",
+"description": "",
+"rayons": [
+"BD Aventure, western et polar"
+],
+"url": "https://www.glenat.com/glenat-bd/1629-ou-leffrayante-histoire-des-naufrages-du-jakarta-coffret-tomes-01-02-9782344072455/",
+"kind": "bd",
+"source": "editeur:glenat",
+"prix": 89.0
+},
+{
 "id": "ed:9791043311192",
 "title": "xxxHolic T11",
 "authors": [
@@ -43292,7 +43221,7 @@
 },
 {
 "id": "ed:9782505132516",
-"title": "Basara - Tome 4 (Star Édition)",
+"title": "Basara (Star Edition) - Tome 4",
 "authors": [
 "Yumi Tamura"
 ],
@@ -43301,15 +43230,14 @@
 "isbn": "9782505132516",
 "pages": 0,
 "format": "",
-"prix": 9.25,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/59/basara_4_star_edition1037195.webp",
-"description": "Une course qui se transforme en chasse à l’homme… Un peuple sacrifié pour un dragon… Le Roi Bleu se délecte de divertissements cruels. La ville de l’enfer, Seiran, finit par tomber entre les mains de la troupe indépendantiste...",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/basara/volume-4,1037195.html",
+"cover": "https://bdi.dlpdomain.com/album/9782505132516-couv-M300x425.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.kana.fr/produit/basara-star-edition-t4/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 9.25,
+"auteur_deduit": 1
 },
 {
 "id": "ed:9782494152458",
@@ -43382,15 +43310,14 @@
 "isbn": "9782505128496",
 "pages": 0,
 "format": "",
-"prix": 8.1,
-"cover": "https://www.nautiljon.com/images/manga_volumes/13/39/hell_dogs_11041993.webp",
-"description": "« En tant qu’officier de police, serais-je capable des pires crimes ?! » Kanetaka du clan Tôshô, un yakuza talentueux, gravit les échelons pour atteindre le poste de remplaçant du sous-chef. Missionné à Okinawa par...",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/hell+dogs/volume-1,1041993.html",
+"cover": "https://bdi.dlpdomain.com/album/9782505128496-couv-M300x425.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.kana.fr/produit/hell-dogs-t1/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 8.1,
+"auteur_deduit": 1
 },
 {
 "id": "ed:9791041431090",
@@ -43598,15 +43525,14 @@
 "isbn": "9782505143543",
 "pages": 0,
 "format": "",
-"prix": 7.3,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/10/quatre_freres_pour_moi_141022401.webp",
-"description": "Ito est censée être « amie » avec Uratsuka, un garçon retors rencontré au cours privé, mais ce dernier lui fait une déclaration d’amour ?! Ito a envie de stopper Uratsuka, qui ne cesse de défier Gen qu’il considère comme son...",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/quatre+frères+pour+moi+!/volume-14,1022401.html",
+"cover": "https://bdi.dlpdomain.com/album/9782505143543-couv-M300x425.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.kana.fr/produit/quatre-freres-pour-moi-t14/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 7.3,
+"auteur_deduit": 1
 },
 {
 "id": "ed:9782808201292",
@@ -43643,23 +43569,19 @@
 {
 "id": "ed:9782505144311",
 "title": "Soara et les bâtisseurs fantastiques - Tome 6",
-"authors": [
-"Hidenori Yamaji"
-],
+"authors": [],
 "publisher": "Kana",
 "date": "2026-11-13",
 "isbn": "9782505144311",
 "pages": 0,
 "format": "",
-"prix": 8.1,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/57/soara_et_les_batisseurs_fantastiques_61025175.webp",
-"description": "Soara et ses compagnons partent en quête du « seigneur des cieux », un dragon géant à trois têtes, avec pour double objectif de bâtir une paix durable dans le domaine des monstres et de retrouver Kahyô, la maîtresse de Kilik. La...",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/soara+et+les+bâtisseurs+fantastiques/volume-6,1025175.html",
+"cover": "https://bdi.dlpdomain.com/album/9782505144311-couv-M300x425.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.kana.fr/produit/soara-et-les-batisseurs-fantastiques-t6/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 8.1
 },
 {
 "id": "ed:9782379507410",
@@ -46839,7 +46761,7 @@
 },
 {
 "id": "ed:9782505144236",
-"title": "Mujina Into The Deep - Tome 4",
+"title": "Mujina into the deep - Tome 4",
 "authors": [
 "Inio Asano"
 ],
@@ -46848,15 +46770,15 @@
 "isbn": "9782505144236",
 "pages": 0,
 "format": "",
-"prix": 13.25,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/23/1019132.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505144236-couv-M300x425.jpg",
 "description": "Les personnes qui ont privé Juno de sa rights card s'en sont pris à Terumi et au café Fez. Le nouveau quotidien qu'Ubume venait de se construire est menacé... Pourra-t-elle agir librement et venger les personnes qu'elle apprécie ? En...",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/mujina+into+the+deep/volume-4,1019132.html",
+"url": "https://www.kana.fr/produit/mujina-into-the-deep-t4/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 13.25
 },
 {
 "id": "ed:9791041421008",
@@ -46903,6 +46825,26 @@
 "kind": "",
 "lu": "2026-11-20",
 "prix": 21.0
+},
+{
+"id": "ed:manganews:paraiso-machiko-kyo",
+"title": "Paraiso (Machiko Kyô)",
+"authors": [
+"Machiko Kyô"
+],
+"publisher": "Imho",
+"date": "2026-11-20",
+"isbn": "",
+"pages": 0,
+"format": "",
+"cover": "https://www.manga-news.com/public/images/vols/.Para_so-_IMHO_medium.webp",
+"description": "Dans une église isolée au bord d’un lac, à l’atelier Paraíso, des jeunes filles s’appliquent à apprendre la peinture. Ce serait un parfait havre de paix, si l’omniprésence de la guerre ne hantait pas les corps et les esprits....",
+"rayons": [
+"Manga"
+],
+"url": "https://www.manga-news.com/index.php/manga/Paraiso-Machiko-Kyo",
+"kind": "bd",
+"source": "editeur:manganews"
 },
 {
 "id": "ll:26622891",
@@ -46971,7 +46913,7 @@
 },
 {
 "id": "ed:9782505142973",
-"title": "Tôgen Anki - La Légende du sang maudit - Tome 28",
+"title": "Tôgen Anki - La légende du sang maudit - Tome 28",
 "authors": [
 "Yura Urushibara"
 ],
@@ -46980,15 +46922,15 @@
 "isbn": "9782505142973",
 "pages": 0,
 "format": "",
-"prix": 7.3,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/48/1030784.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505142973-couv-M300x425.jpg",
 "description": "Vaincu par la puissance écrasante de Tôgo Momoragi, membre de la « génération féroce » de l’Agence Momotarô, Shiki perd connaissance. Et, tandis que Yaoroshi, lui, se retrouve en mauvaise posture face à Natsuki Tôsui, un allié...",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/tôgen+anki+-+la+légende+du+sang+maudit/volume-28,1030784.html",
+"url": "https://www.kana.fr/produit/togen-anki-la-legende-du-sang-maudit-t28/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 7.3
 },
 {
 "id": "ed:9782808707367",
@@ -47032,7 +46974,7 @@
 },
 {
 "id": "ed:9782505143062",
-"title": "Yu-Gi-Oh! - Tome 3 (Édition Millénium)",
+"title": "Yu-Gi-Oh! – Édition Millénium - Tome 3",
 "authors": [
 "Kazuki Takahashi"
 ],
@@ -47041,15 +46983,15 @@
 "isbn": "9782505143062",
 "pages": 0,
 "format": "",
-"prix": 13.95,
-"cover": "https://www.nautiljon.com/images/manga_volumes/00/77/yu-gi-oh_3_edition_millenium5477.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505143062-couv-M300x425.jpg",
 "description": "",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/yu-gi-oh!/volume-3,5477.html",
+"url": "https://www.kana.fr/produit/yu-gi-oh-edition-millenium-t3/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 13.95
 },
 {
 "id": "ed:manganews:coeur-dorion-le-vol-1",
@@ -47682,15 +47624,15 @@
 "isbn": "9782505141174",
 "pages": 0,
 "format": "",
-"prix": 7.3,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/53/beet_the_vandel_buster_181006135.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505141174-couv-M300x425.jpg",
 "description": "Hystario est enfin vaincu ! En attendant le jugement de Kissu et le réveil de Laio, Beet et ses amis profitent d’un repos bien mérité au château de Gransista. Deux nouveaux membres rejoignent les Beet Warriors qui se voient déjà...",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/beet+the+vandel+buster/volume-18,1006135.html",
+"url": "https://www.kana.fr/produit/beet-the-vandel-buster-t18/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 7.3
 },
 {
 "id": "ll:26627747",
@@ -47809,15 +47751,15 @@
 "isbn": "9782505130710",
 "pages": 0,
 "format": "",
-"prix": 8.5,
-"cover": "https://www.nautiljon.com/images/manga_volumes/13/69/1040796.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505130710-couv-M300x425.jpg",
 "description": "Les fleurs du magnolia de Yulan se cachent derrière ses feuilles. Comme les secrets inavouables des adultes derrière leurs lèvres. Les grandes personnes affirment toujours : « Vous, les enfants, vous ne pouvez pas comprendre. » Je me...",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/dong-hua-chun+barbershop/volume-2,1040796.html",
+"url": "https://www.kana.fr/produit/dong-hua-chun-barbershop-t2/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 8.5
 },
 {
 "id": "ed:9791026857679",
@@ -47921,8 +47863,7 @@
 ],
 "url": "https://www.nautiljon.com/mangas/je+veux+être+dans+tes+bras/volume-1,1044642.html",
 "kind": "bd",
-"source": "editeur:nautiljon",
-"date_autre": "2027-01-22"
+"source": "editeur:nautiljon"
 },
 {
 "id": "ed:9782380601435",
@@ -48275,7 +48216,7 @@
 },
 {
 "id": "ed:9782505141020",
-"title": "Queen Millenia",
+"title": "Queen Millennia",
 "authors": [
 "Leiji Matsumoto"
 ],
@@ -48284,16 +48225,16 @@
 "isbn": "9782505141020",
 "pages": 0,
 "format": "",
-"prix": 27.0,
-"cover": "https://www.nautiljon.com/images/manga_volumes/13/72/1043627.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505141020-couv-M300x425.jpg",
 "description": "Hajime vient de perdre ses parents dans un terrible accident. Alors qu’il entame son deuil, sa vie se retrouve encore plus chamboulée par l’arrivée de Yayoi. Cette magnifique jeune femme est en réalité la reine millénaire qui...",
 "rayons": [
 "Manga",
 "One-shot"
 ],
-"url": "https://www.nautiljon.com/mangas/queen+millenia/volume-1,1043627.html",
+"url": "https://www.kana.fr/produit/sennen-joou/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 27.0
 },
 {
 "id": "ed:9791033570158",
@@ -48798,29 +48739,6 @@
 "source": "editeur:hachette",
 "fiche": 1,
 "prix": 5.5
-},
-{
-"id": "ed:9782017324263",
-"title": "Astérix - Le Royaume de Nubie - L'histoire du film (broché)",
-"authors": [
-"Éditions Albert René"
-],
-"publisher": "Hachette Jeunesse",
-"date": "2026-12-02",
-"isbn": "9782017324263",
-"pages": 0,
-"format": "Grand format - Broché",
-"cover": "https://www.images.hachette-livre.fr/media/imgArticle/HACHETTEJEUNESSE/2026/9782017324263-001-X.jpeg",
-"description": "",
-"rayons": [
-"Albums et illustrés (3-6 ans)",
-"Jeunesse"
-],
-"url": "https://www.hachette.fr/livre/asterix-le-royaume-de-nubie-lhistoire-du-film-broche-9782017324263/",
-"kind": "jeunesse",
-"source": "editeur:hachette",
-"fiche": 1,
-"prix": 3.5
 },
 {
 "id": "ed:9782017324270",
@@ -50526,25 +50444,28 @@
 "fiche": 1
 },
 {
-"id": "ed:9782344071137",
+"id": "ll:26605022",
 "title": "One Piece - Édition originale - Tome 114",
 "authors": [
 "Eiichiro Oda"
 ],
-"publisher": "Glénat Manga",
+"publisher": "Glénat",
 "date": "2026-12-02",
 "isbn": "9782344071137",
-"pages": 0,
-"format": "",
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/61/one_piece_1141032916.webp",
-"description": "Toute la lumière est enfin faite sur l’incident de God Valley, lequel avait sombré dans les ténèbres de l’Histoire ! Que s’est-il passé lors de ces événements ayant impliqué l’équipage de Rocks, réputé pour être le plus...",
+"pages": 224,
+"format": "Poche",
+"prix": 7.2,
+"cover": "https://leslibraires.b-cdn.net/lp7U2lGSH4WRomma1BFvDIb-wzWsivRDPYMAlLfFqsA/s:800:800/MTc0MzUzOTc.webp",
+"description": "Toute la lumière est enfin faite sur l’incident de God Valley, lequel avait sombré dans les ténèbres de l’Histoire ! Que s’est-il passé lors de ces événements ayant impliqué l’équipage de Rocks, réputé pour être le plus redoutable des équipages pirates, ainsi que les jeunes Garp et Roger ?! Les aventures de Luffy à la poursuite du One Piece continuent !",
 "rayons": [
-"One Piece"
+"BD, Comics & Manga",
+"Manga",
+"Shonen",
+"114, One Piece - Édition originale - Tome 114"
 ],
-"url": "https://www.glenat.com/glenat-manga/one-piece-edition-originale-tome-114-9782344071137/",
-"kind": "bd",
-"source": "editeur:glenat",
-"prix": 7.2
+"url": "https://www.leslibraires.fr/livre/26605022-114-one-piece-edition-originale-tome-114-eiichiro-oda-glenat",
+"lu": "2026-12-04",
+"kind": "bd"
 },
 {
 "id": "ed:9791041120574",
@@ -50789,25 +50710,6 @@
 "fiche": 1
 },
 {
-"id": "ed:9782226490292",
-"title": "Spirit Fingers - Tome 1",
-"authors": [],
-"publisher": "",
-"date": "2026-12-02",
-"isbn": "9782226490292",
-"pages": 0,
-"format": "",
-"prix": 15.9,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/12/spirit_fingers_1_edition_reliee_francaise1011321.webp",
-"description": "",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/spirit+fingers/volume-1,1011321.html",
-"kind": "bd",
-"source": "editeur:nautiljon"
-},
-{
 "id": "ed:9782820354440",
 "title": "Stage S - Tome 4",
 "authors": [
@@ -50876,24 +50778,25 @@
 },
 {
 "id": "ed:9782384968183",
-"title": "Teacher in the Destruction Classroom - Tome 8",
+"title": "Teacher in the Destruction Classroom T08",
 "authors": [
 "Kina Kobayashi"
 ],
-"publisher": "nobi nobi!",
+"publisher": "Nobi Nobi",
 "date": "2026-12-02",
 "isbn": "9782384968183",
 "pages": 0,
-"format": "",
-"prix": 7.5,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/65/teacher_in_the_destruction_classroom_81028556.webp",
+"format": "Poche",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/NOBINOBI/2026/9782384968183-001-X.jpeg",
 "description": "La coupe des fées entre dans sa dernière ligne droite ! Pour son épreuve collective, les différentes classes s’affrontent afin de s’emparer des précieux tarfruits. Shao, Ibuki et Miko se retrouvent face aux meilleurs élèves de...",
 "rayons": [
-"Manga"
+"Mangas",
+"BD Mangas"
 ],
-"url": "https://www.nautiljon.com/mangas/teacher+in+the+destruction+classroom/volume-8,1028556.html",
+"url": "https://www.hachette.fr/livre/teacher-destruction-classroom-t08-9782384968183/",
 "kind": "bd",
-"source": "editeur:nautiljon",
+"source": "editeur:hachette",
+"prix": 7.5,
 "fiche": 1
 },
 {
@@ -51422,25 +51325,24 @@
 "kind": ""
 },
 {
-"id": "ed:9782382881002",
-"title": "Chunchu T04",
+"id": "ed:manganews:chunchu-vol-4",
+"title": "Chunchu - Tome 4",
 "authors": [
-"Byungjin Kim"
+"Kim Song-Jae"
 ],
-"publisher": "Delcourt",
+"publisher": "Kbooks",
 "date": "2026-12-03",
-"isbn": "9782382881002",
+"isbn": "",
 "pages": 0,
 "format": "",
-"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782382881002.jpg?itok=ASon-oJa",
+"cover": "https://www.manga-news.com/public/images/vols/.Chunchu_Tome04__-_Kbooks_medium.webp",
 "description": "",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.editions-delcourt.fr/kbooks/series/serie-chunchu/album-chunchu-t04",
+"url": "https://www.manga-news.com/index.php/manga/Chunchu/vol-4",
 "kind": "bd",
-"source": "editeur:delcourt",
-"prix": 14.95
+"source": "editeur:manganews"
 },
 {
 "id": "ed:9791032722244",
@@ -51503,8 +51405,7 @@
 ],
 "url": "https://www.nautiljon.com/mangas/dark+gathering/volume-18,1022609.html",
 "kind": "bd",
-"source": "editeur:nautiljon",
-"date_autre": "2027-03-18"
+"source": "editeur:nautiljon"
 },
 {
 "id": "ed:9782413093763",
@@ -51587,25 +51488,6 @@
 "url": "https://www.nautiljon.com/mangas/dragon+-+caméléon/volume-8,1027484.html",
 "kind": "bd",
 "source": "editeur:nautiljon"
-},
-{
-"id": "ed:9782382885338",
-"title": "Duo : Solo Leveling - Ragnarok T23 + Solo Leveling roman T05",
-"authors": [
-"Daul"
-],
-"publisher": "Delcourt",
-"date": "2026-12-03",
-"isbn": "9782382885338",
-"pages": 0,
-"format": "",
-"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782382885338.jpg?itok=xpMA0Ys2",
-"description": "",
-"rayons": [],
-"url": "https://www.editions-delcourt.fr/kbooks/series/serie-solo-leveling/album-duo-solo-leveling-ragnarok-t23-solo-leveling-roman-t05",
-"kind": "bd",
-"source": "editeur:delcourt",
-"prix": 29.9
 },
 {
 "id": "ed:9782302106253",
@@ -52170,6 +52052,26 @@
 "source": "editeur:nautiljon"
 },
 {
+"id": "ed:manganews:solo-leveling-roman-vol-5",
+"title": "Solo Leveling - Roman - Tome 5",
+"authors": [
+"Chucong - Chugong"
+],
+"publisher": "Kbooks",
+"date": "2026-12-03",
+"isbn": "",
+"pages": 0,
+"format": "",
+"cover": "https://www.manga-news.com/public/images/vols/.Solo_Leveling_roman_T05_-_Kbooks_medium.webp",
+"description": "",
+"rayons": [
+"Manga"
+],
+"url": "https://www.manga-news.com/index.php/manga/Solo-Leveling-Roman/vol-5",
+"kind": "bd",
+"source": "editeur:manganews"
+},
+{
 "id": "ed:9782382884751",
 "title": "Solo Leveling : Ragnarok - Tome 4",
 "authors": [
@@ -52210,27 +52112,6 @@
 "url": "https://www.nautiljon.com/mangas/solo+leveling+-+ragnarok/volume-vol.+4+-+Édition+monarque,1037794.html",
 "kind": "bd",
 "source": "editeur:nautiljon"
-},
-{
-"id": "ed:9782382880845",
-"title": "Solo Leveling roman T05",
-"authors": [
-"Chucong - Chugong"
-],
-"publisher": "Delcourt",
-"date": "2026-12-03",
-"isbn": "9782382880845",
-"pages": 0,
-"format": "",
-"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782382880845.jpg?itok=VxukPcNx",
-"description": "",
-"rayons": [
-"Manga"
-],
-"url": "https://www.editions-delcourt.fr/kbooks/series/serie-solo-leveling/album-solo-leveling-roman-t05",
-"kind": "bd",
-"source": "editeur:delcourt",
-"prix": 14.95
 },
 {
 "id": "ed:manganews:solo-leveling-edition-monarque-vol-23",
@@ -52338,42 +52219,6 @@
 "source": "editeur:nautiljon"
 },
 {
-"id": "ed:9782870973554",
-"title": "Blake & Mortimer - Tome 10",
-"authors": [
-"Edgar P. Jacobs"
-],
-"publisher": "Dargaud",
-"date": "2026-12-04",
-"isbn": "9782870973554",
-"pages": 0,
-"format": "",
-"cover": "https://bdi.dlpdomain.com/album/9782870973554/couv/M325x422/blake-mortimer-tome-10-laffaire-du-collier-version-journal-tintin.jpg",
-"description": "",
-"rayons": [],
-"url": "https://www.dargaud.com/bd/blake-mortimer/blake-mortimer/blake-mortimer-tome-10-laffaire-du-collier-journ-tintin-80-ans",
-"kind": "bd",
-"source": "editeur:dargaud"
-},
-{
-"id": "ed:9782870973547",
-"title": "Blake & Mortimer - Tome 9",
-"authors": [
-"Edgar P. Jacobs"
-],
-"publisher": "Dargaud",
-"date": "2026-12-04",
-"isbn": "9782870973547",
-"pages": 0,
-"format": "",
-"cover": "https://bdi.dlpdomain.com/album/9782870973547/couv/M325x428/blake-mortimer-tome-9-le-piege-diabolique-version-journal-tintin.jpg",
-"description": "",
-"rayons": [],
-"url": "https://www.dargaud.com/bd/blake-mortimer/blake-mortimer/blake-mortimer-tome-9-le-piege-diabolique-journ-tintin-80-ans",
-"kind": "bd",
-"source": "editeur:dargaud"
-},
-{
 "id": "ed:9782808703130",
 "title": "Cher époux inconnu, je veux divorcer - Tome 6",
 "authors": [
@@ -52393,6 +52238,30 @@
 "url": "https://www.nautiljon.com/mangas/cher+époux+inconnu,+je+veux+divorcer/volume-6,1035426.html",
 "kind": "bd",
 "source": "editeur:nautiljon"
+},
+{
+"id": "ll:26621305",
+"title": "Eros le douxamer",
+"authors": [
+"Anne Carson"
+],
+"publisher": "L'Arche",
+"date": "2026-12-04",
+"isbn": "9782381981130",
+"pages": 224,
+"format": "Broché",
+"prix": 19.0,
+"cover": "https://leslibraires.b-cdn.net/c9srxfrG073Z2KI1AcUbKu0yJxMqVp5l5VKb7X9BRQo/s:800:800/MTczNTE3MDU.webp",
+"description": "PRIX NOBEL DE LITTERATURE 2026. Chaque nouvelle œuvre d’Anne Carson diffère de la précédente – et de celle à venir. A la frontière entre l’exploration littéraire, la divagation poétique, la méditation philosophique, l’étude sémantique et la réflexion anthropologique, cet opus résiste lui aussi à la classification de genre.\n\nDans Erosledoux-amer, Anne Carson explore une notion au puissant signifiant culturel : l’éros. Elle invite à une traversée de la littérature de la Grèce antique, de la poétesse Sappho qui inventa le mot « doux -amer » pour décrire le désir, au premier poète lyrique Archiloque, en proposant aussi une relecture des philosophes Aristote et Platon (notamment du Phèdreet du Banquet), en passant par Aristophane ou encore les tragiques grecs. Elle convoque Lesvaguesde Virginia Woolf pour scruter la triangularité du désir et la question de l’ambivalence érotique, aussi bien élan que fuite, qui transforme l’amant.e et s’illustre dans ce caractère traditionnellement doux-amer du désir. Au fil de ses investigations philosophico-poétiques, Carson définit l’expérience du manque fondamental à l’éros comme expérience de la limite – limite du soi, des autres et des choses, ce qu’elle appelle les « rebords ».\n\nÉros le doux-amer est un essai sur l’essence paradoxale du désir à la fois complétude et manque, sur la nature conflictuelle de l'amour, à la fois « misérable » et « l'un des plus grands plaisirs que nous ayons », une exploration des rebords de l’être, des lettres et",
+"rayons": [
+"Littérature & Essais littéraires",
+"Eros le douxamer",
+"Accueil",
+"Occasion"
+],
+"url": "https://www.leslibraires.fr/livre/26621305-eros-le-douxamer-anne-carson-l-arche",
+"lu": "2026-12-04",
+"kind": "roman"
 },
 {
 "id": "ed:9782385038175",
@@ -52438,7 +52307,7 @@
 },
 {
 "id": "ed:9782505144410",
-"title": "Gamaran - Le Tournoi ultime - Tome 31",
+"title": "Gamaran - Le Tournoi Ultime - Tome 31",
 "authors": [
 "Yôsuke Nakamaru"
 ],
@@ -52447,19 +52316,19 @@
 "isbn": "9782505144410",
 "pages": 0,
 "format": "",
-"prix": 7.3,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/82/1002028.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505144410-couv-M300x425.jpg",
 "description": "",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/gamaran+-+le+tournoi+ultime/volume-31,1002028.html",
+"url": "https://www.kana.fr/produit/gamaran-le-tournoi-ultime-t31/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 7.3
 },
 {
 "id": "ed:9782505140023",
-"title": "HUNTER × HUNTER - Tome 39",
+"title": "Hunter X Hunter - Tome 39",
 "authors": [
 "Yoshihiro Togashi"
 ],
@@ -52468,15 +52337,15 @@
 "isbn": "9782505140023",
 "pages": 0,
 "format": "",
-"prix": 7.3,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/53/1039035.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505140023-couv-M300x425.jpg",
 "description": "À bord du navire, la bataille qui implique des membres de la Brigade Fantôme et les clans mafieux fait rage, tandis que la guerre de succession devient de plus en plus féroce. Alors que les séances d’initiation au nen de Kurapika se...",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/hunter+×+hunter/volume-39,1039035.html",
+"url": "https://www.kana.fr/produit/hunter-x-hunter-t39/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 7.3
 },
 {
 "id": "ed:9782808701372",
@@ -52565,6 +52434,28 @@
 "source": "editeur:nautiljon"
 },
 {
+"id": "ed:9782386434327",
+"title": "La Fiancée de la Villa Balbianello",
+"authors": [
+"Silvia Montemurro"
+],
+"publisher": "Seuil",
+"date": "2026-12-04",
+"isbn": "9782386434327",
+"pages": 0,
+"format": "",
+"cover": "https://ref.lamartinieregroupe.com/media/9782386434327/grande/161849_couverture_Hres_0.jpg",
+"description": "La Fiancée de la Villa Balbianello, Silvia Montemurro, Delphine Gachet : LE LAC LE PLUS CÉLÈBRE DU MONDE\nSES VILLAS MYTHIQUES\nSES PRINCESSES\nSES INOUBLIAB...",
+"rayons": [
+"Littérature étrangère"
+],
+"url": "https://www.seuil.com/ouvrage/la-fiancee-de-la-villa-balbianello-silvia-montemurro/9782386434327",
+"kind": "roman",
+"source": "editeur:seuil",
+"fiche": 1,
+"prix": 21.9
+},
+{
 "id": "ed:9782808702539",
 "title": "Le Club des flâneurs - Tome 4",
 "authors": [
@@ -52648,6 +52539,28 @@
 "source": "editeur:nautiljon"
 },
 {
+"id": "ed:9782386434648",
+"title": "Les Adieux à Deverill",
+"authors": [
+"Santa Montefiore"
+],
+"publisher": "Seuil",
+"date": "2026-12-04",
+"isbn": "9782386434648",
+"pages": 0,
+"format": "",
+"cover": "https://ref.lamartinieregroupe.com/media/9782386434648/grande/162149_couverture_Hres_0.jpg",
+"description": "Les Adieux à Deverill, Santa Montefiore, Dominique Haas, Stéphanie Leignel : LE CHÂTEAU D’UN DEVERILL EST SON ROYAUME1865",
+"rayons": [
+"Littérature étrangère"
+],
+"url": "https://www.seuil.com/ouvrage/les-adieux-a-deverill-santa-montefiore/9782386434648",
+"kind": "roman",
+"source": "editeur:seuil",
+"fiche": 1,
+"prix": 22.9
+},
+{
 "id": "ed:9782385033262",
 "title": "Les Allumés du conseil ! - Tome 6",
 "authors": [
@@ -52712,25 +52625,6 @@
 "source": "editeur:nautiljon"
 },
 {
-"id": "ed:9782889880133",
-"title": "Lucky Luke - édition commentée - Tome 1",
-"authors": [
-"Goscinny",
-"Morris"
-],
-"publisher": "Dargaud",
-"date": "2026-12-04",
-"isbn": "9782889880133",
-"pages": 0,
-"format": "",
-"cover": "https://bdi.dlpdomain.com/album/9782889880133/couv/M326x433/lucky-luke-edition-commentee-tome-1-le-cavalier-blanc.jpg",
-"description": "",
-"rayons": [],
-"url": "https://www.dargaud.com/bd/lucky-luke-edition-commentee/lucky-luke-edition-commentee-le-cavalier-blanc-edition-annotee",
-"kind": "bd",
-"source": "editeur:dargaud"
-},
-{
 "id": "ed:9782505133940",
 "title": "March comes in like a lion - Tome 18",
 "authors": [
@@ -52741,15 +52635,15 @@
 "isbn": "9782505133940",
 "pages": 0,
 "format": "",
-"prix": 8.1,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/51/1024515.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505133940-couv-M300x425.jpg",
 "description": "",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/march+comes+in+like+a+lion/volume-18,1024515.html",
+"url": "https://www.kana.fr/produit/march-comes-in-like-a-lion-t18/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 8.1
 },
 {
 "id": "ed:9782808701310",
@@ -52774,7 +52668,7 @@
 },
 {
 "id": "ed:9782505140368",
-"title": "Mission: Yozakura Family - Tome 29",
+"title": "Mission: Yozakura family - Tome 29",
 "authors": [
 "Hitsuji Gondaira"
 ],
@@ -52783,15 +52677,15 @@
 "isbn": "9782505140368",
 "pages": 0,
 "format": "",
-"prix": 7.3,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/56/1013665.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505140368-couv-M300x425.jpg",
 "description": "Afin de récupérer Taiyô, possédé par Asa, Kyôichirô active sa Floraison suprême au péril de sa vie. Au même moment, les jumeaux se retrouvent devant Tsubomi, la première chef de la famille, et vont donner leur force à Momo…...",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/mission-+yozakura+family/volume-29,1013665.html",
+"url": "https://www.kana.fr/produit/mission-yozakura-family-t29/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 7.3
 },
 {
 "id": "ed:9782385030636",
@@ -52868,15 +52762,15 @@
 "isbn": "9782505133926",
 "pages": 0,
 "format": "",
-"prix": 8.1,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/81/1025218.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505133926-couv-M300x425.jpg",
 "description": "Scarlett et ses amis sont impliqués dans la guerre de succession du trône de Vanquish. Ils aident Al Flame à se débarrasser de son ennemi juré, le maléfique Vulganus, mais découvrent vite que le vrai danger est ailleurs… « Te...",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/princesse+puncheuse/volume-10,1025218.html",
+"url": "https://www.kana.fr/produit/princesse-puncheuse-t10/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 8.1
 },
 {
 "id": "ed:9782382768341",
@@ -52922,29 +52816,8 @@
 "source": "editeur:nautiljon"
 },
 {
-"id": "ed:9782505185208",
-"title": "SILENCE (Yoann Vornière) - Tome 8",
-"authors": [
-"Yoann Vorniere"
-],
-"publisher": "Kana",
-"date": "2026-12-04",
-"isbn": "9782505185208",
-"pages": 0,
-"format": "",
-"prix": 8.1,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/18/1038081.webp",
-"description": "À Racignole, un étrange mal frappe la population qui se retrouve prise d’une frénésie de danse. Mais qu’importe le danger pour Lame et Ocelle, ils ont entendu dire que leur ancien compagnon, Carne, était arrivé jusqu’ici ! Ils...",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/silence+(yoann+vornière)/volume-8,1038081.html",
-"kind": "bd",
-"source": "editeur:nautiljon"
-},
-{
 "id": "ed:9782505144892",
-"title": "Saint Seiya - Rerise of Poseidon - Tome 2",
+"title": "Saint Seiya Rerise of Poseidon - Tome 2",
 "authors": [
 "Masami Kurumada"
 ],
@@ -52953,15 +52826,15 @@
 "isbn": "9782505144892",
 "pages": 0,
 "format": "",
-"prix": 8.1,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/20/1008702.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505144892-couv-M300x425.jpg",
 "description": "Les Chevaliers d’Athéna ont disparu ! Mais, alors qu’une nouvelle menace plane sur la Terre, Hadès n’a pas d’autre choix que de ressusciter Poséidon et ses Marinas pour arrêter Némésis, l’incarnation de la colère divine.",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/saint+seiya+-+rerise+of+poseidon/volume-2,1008702.html",
+"url": "https://www.kana.fr/produit/saint-seiya-rerise-of-poseidon-t2/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 8.1
 },
 {
 "id": "ed:9782385030780",
@@ -52986,7 +52859,7 @@
 },
 {
 "id": "ed:9782505144175",
-"title": "Show-Ha Shoten! - Tome 10",
+"title": "Show-ha Shoten - Tome 10",
 "authors": [
 "Akinari Asakura"
 ],
@@ -52995,15 +52868,36 @@
 "isbn": "9782505144175",
 "pages": 0,
 "format": "",
-"prix": 7.3,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/60/1018306.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505144175-couv-M300x425.jpg",
 "description": "Grâce à une soif insatiable de faire rire qui a électrisé toute la salle, le duo \"Rising\". a pris la tête ! La fin du tournoi approche, et la victoire ne se joue plus qu’entre trois duos ! Sous les regards tendus du public, le...",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/show-ha+shoten!/volume-10,1018306.html",
+"url": "https://www.kana.fr/produit/show-ha-shoten-t10/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 7.3
+},
+{
+"id": "ed:9782505185208",
+"title": "Silence - Tome 8",
+"authors": [
+"Yoann Vorniere"
+],
+"publisher": "Kana",
+"date": "2026-12-04",
+"isbn": "9782505185208",
+"pages": 0,
+"format": "",
+"cover": "https://bdi.dlpdomain.com/album/9782505185208-couv-M300x425.jpg",
+"description": "À Racignole, un étrange mal frappe la population qui se retrouve prise d’une frénésie de danse. Mais qu’importe le danger pour Lame et Ocelle, ils ont entendu dire que leur ancien compagnon, Carne, était arrivé jusqu’ici ! Ils...",
+"rayons": [
+"Manga"
+],
+"url": "https://www.kana.fr/produit/silence-tome-8/",
+"kind": "bd",
+"source": "editeur:kana",
+"prix": 8.1
 },
 {
 "id": "ed:9782368779996",
@@ -53025,24 +52919,6 @@
 "url": "https://www.nautiljon.com/mangas/silver+plan+-+ma+seconde+chance/volume-8,973340.html",
 "kind": "bd",
 "source": "editeur:nautiljon"
-},
-{
-"id": "ed:9782205217421",
-"title": "Snoopy & les Peanuts - Tome 2",
-"authors": [
-"Charles Schulz"
-],
-"publisher": "Dargaud",
-"date": "2026-12-04",
-"isbn": "9782205217421",
-"pages": 0,
-"format": "",
-"cover": "https://bdi.dlpdomain.com/album/9782205217421/couv/M432x325/snoopy-les-peanuts-tome-2-peanuts-every-sunday-1956-1960.jpg",
-"description": "",
-"rayons": [],
-"url": "https://www.dargaud.com/bd/snoopy/snoopy-les-peanuts/snoopy-les-peanuts-tome-2-peanuts-every-sunday-bda5679450",
-"kind": "bd",
-"source": "editeur:dargaud"
 },
 {
 "id": "ed:9782380601503",
@@ -53181,15 +53057,15 @@
 "isbn": "9782505144397",
 "pages": 0,
 "format": "",
-"prix": 8.1,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/65/1030756.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505144397-couv-M300x425.jpg",
 "description": "Le mystérieux Shogo, qui connaissait l’existence de l’AMO, s’avère être le chef de la 2e unité de la brigade d’intervention spéciale. Cette unité ne dépend pas de Reiji, pour lequel Shogo ne cache pas son aversion. De leur...",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/tokyo+aliens/volume-12,1030756.html",
+"url": "https://www.kana.fr/produit/tokyo-aliens-t12/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 8.1
 },
 {
 "id": "ed:9782386586248",
@@ -53231,25 +53107,6 @@
 "url": "https://www.manga-news.com/index.php/manga/Un-tendre-contrat",
 "kind": "bd",
 "source": "editeur:manganews"
-},
-{
-"id": "ed:9782205207989",
-"title": "Une aventure du Lieutenant Blueberry - Tome 2",
-"authors": [
-"Christophe Blain",
-"Joann Sfar"
-],
-"publisher": "Dargaud",
-"date": "2026-12-04",
-"isbn": "9782205207989",
-"pages": 0,
-"format": "",
-"cover": "https://bdi.dlpdomain.com/album/9782205207989/couv/M325x432/une-aventure-du-lieutenant-blueberry-tome-2-les-hommes-de-non-justice.jpg",
-"description": "",
-"rayons": [],
-"url": "https://www.dargaud.com/bd/blueberry/une-aventure-du-lieutenant-blueberry/une-aventure-du-lieutenant-blueberry-les-hommes-0",
-"kind": "bd",
-"source": "editeur:dargaud"
 },
 {
 "id": "ll:23775094",
@@ -53317,6 +53174,98 @@
 "url": "https://www.nautiljon.com/mangas/world-s+end+blue+bird/volume-4,1008785.html",
 "kind": "bd",
 "source": "editeur:nautiljon"
+},
+{
+"id": "ed:9782246848592",
+"title": "C'était ça ou mourir - Edition Collector Noël",
+"authors": [
+"Thélyson Orélien"
+],
+"publisher": "Grasset",
+"date": "2026-12-08",
+"isbn": "9782246848592",
+"pages": 0,
+"format": "Grand format - Broché",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/GRASSETFASQUELLE/2026/9782246848592-001-X.jpeg",
+"description": "",
+"rayons": [
+"Romans francophones",
+"Littérature Générale"
+],
+"url": "https://www.hachette.fr/livre/cetait-ca-ou-mourir-edition-collector-noel-9782246848592/",
+"kind": "roman",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 21.5
+},
+{
+"id": "ed:9782246848585",
+"title": "L'odyssée de L'Odyssée - Edition Collector Noël",
+"authors": [
+"Christophe Ono-dit-Biot"
+],
+"publisher": "Grasset",
+"date": "2026-12-08",
+"isbn": "9782246848585",
+"pages": 0,
+"format": "Grand format - Broché",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/GRASSETFASQUELLE/2026/9782246848585-001-X.jpeg",
+"description": "",
+"rayons": [
+"Romans francophones",
+"Littérature Générale"
+],
+"url": "https://www.hachette.fr/livre/lodyssee-de-lodyssee-edition-collector-noel-9782246848585/",
+"kind": "roman",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 23.0
+},
+{
+"id": "ed:9782246848578",
+"title": "La Légende - Edition Collector Noël",
+"authors": [
+"Boualem Sansal"
+],
+"publisher": "Grasset",
+"date": "2026-12-08",
+"isbn": "9782246848578",
+"pages": 0,
+"format": "Grand format - Broché",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/GRASSETFASQUELLE/2026/9782246848578-001-X.jpeg",
+"description": "",
+"rayons": [
+"Romans francophones",
+"Littérature Générale"
+],
+"url": "https://www.hachette.fr/livre/la-legende-edition-collector-noel-9782246848578/",
+"kind": "roman",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 22.0
+},
+{
+"id": "ed:9782246848615",
+"title": "Même la nuit ne veut pas de moi - Edition Collector Noël",
+"authors": [
+"Arthur J. Essebag"
+],
+"publisher": "Grasset",
+"date": "2026-12-08",
+"isbn": "9782246848615",
+"pages": 0,
+"format": "Grand format - Broché",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/GRASSETFASQUELLE/2026/9782246848615-001-X.jpeg",
+"description": "",
+"rayons": [
+"Romans francophones",
+"Littérature Générale"
+],
+"url": "https://www.hachette.fr/livre/meme-la-nuit-ne-veut-pas-de-moi-edition-collector-noel-9782246848615/",
+"kind": "roman",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 22.0
 },
 {
 "id": "ed:9782213736952",
@@ -53720,7 +53669,7 @@
 },
 {
 "id": "ed:9782302105317",
-"title": "All-Guy's Mixer - Tome 7",
+"title": "All-Guy's Mixer T07",
 "authors": [
 "Nana Aokawa"
 ],
@@ -53729,15 +53678,15 @@
 "isbn": "9782302105317",
 "pages": 0,
 "format": "",
-"prix": 8.5,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/03/all-guy_s_mixer_71000130.webp",
+"cover": "https://www.editions-soleil.fr/sites/default/files/styles/catalogue/public/product/9782302105317.jpg?itok=aJ3-4Vac",
 "description": "",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/all-guy-s+mixer/volume-7,1000130.html",
+"url": "https://www.editions-soleil.fr/mangas/series/serie-all-guy-s-mixer/album-all-guy-s-mixer-t07",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:soleil",
+"prix": 8.5
 },
 {
 "id": "ed:9782382766132",
@@ -53763,7 +53712,7 @@
 },
 {
 "id": "ed:9782302106260",
-"title": "Dans l'ombre de la Reine - L'Histoire de William Cecil - Tome 4",
+"title": "Dans l'ombre de la reine T04",
 "authors": [
 "Ai Kozaki"
 ],
@@ -53772,15 +53721,15 @@
 "isbn": "9782302106260",
 "pages": 0,
 "format": "",
-"prix": 8.5,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/40/dans_l_ombre_de_la_reine_-_l_histoire_de_william_cecil_4986704.webp",
+"cover": "https://www.editions-soleil.fr/sites/default/files/styles/catalogue/public/product/9782302106260.jpg?itok=h_mJG0Jp",
 "description": "Tandis qu'Anne Boleyn, accusée d'infidélité au roi, est amenée devant le bourreau, William Cecil, prévenu par lettre, accourt à Londres pour tenter de sauver sa reine... Arrivera-t-il à temps pour changer le cours des événements ?...",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/dans+l-ombre+de+la+reine+-+l-histoire+de+william+cecil/volume-4,986704.html",
+"url": "https://www.editions-soleil.fr/mangas/series/serie-dans-l-ombre-de-la-reine/album-dans-l-ombre-de-la-reine-t04",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:soleil",
+"prix": 8.5
 },
 {
 "id": "ed:9791042021320",
@@ -53990,24 +53939,24 @@
 },
 {
 "id": "ed:9782382884676",
-"title": "Noblesse - Tome 8",
+"title": "Noblesse T08",
 "authors": [
-"Son Jae Ho"
+"Jeho Son"
 ],
-"publisher": "Kbooks",
+"publisher": "Delcourt",
 "date": "2026-12-10",
 "isbn": "9782382884676",
 "pages": 0,
 "format": "",
-"prix": 14.95,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/72/noblesse_8_edition_reliee_francaise1037827.webp",
+"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782382884676.jpg?itok=NhmX7hp5",
 "description": "",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/noblesse/volume-8,1037827.html",
+"url": "https://www.editions-delcourt.fr/kbooks/series/serie-noblesse/album-noblesse-t08",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:delcourt",
+"prix": 14.95
 },
 {
 "id": "ed:9782382766125",
@@ -54054,7 +54003,7 @@
 },
 {
 "id": "ed:9782302105096",
-"title": "Pandora Seven - Tome 5",
+"title": "Pandora Seven T05",
 "authors": [
 "Kayashima Yuta"
 ],
@@ -54063,15 +54012,15 @@
 "isbn": "9782302105096",
 "pages": 0,
 "format": "",
-"prix": 8.5,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/51/pandora_seven_5997015.webp",
+"cover": "https://www.editions-soleil.fr/sites/default/files/styles/catalogue/public/product/9782302105096.jpg?itok=6_5TS1e3",
 "description": "",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/pandora+seven/volume-5,997015.html",
+"url": "https://www.editions-soleil.fr/mangas/series/serie-pandora-seven/album-pandora-seven-t05",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:soleil",
+"prix": 8.5
 },
 {
 "id": "ed:9782302108257",
@@ -54194,24 +54143,24 @@
 },
 {
 "id": "ed:9782382884768",
-"title": "The Villainess Turns the Hourglass - Tome 4",
+"title": "The Villainess Turns the Hourglass T04",
 "authors": [
-"Sansobee - Sansobi"
+"Sansobee"
 ],
-"publisher": "Kbooks",
+"publisher": "Delcourt",
 "date": "2026-12-10",
 "isbn": "9782382884768",
 "pages": 0,
 "format": "",
-"prix": 14.95,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/69/the_villainess_turns_the_hourglass_4_edition_reliee_francaise1037796.webp",
+"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782382884768.jpg?itok=o0SjDwaH",
 "description": "",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/the+villainess+turns+the+hourglass/volume-4,1037796.html",
+"url": "https://www.editions-delcourt.fr/kbooks/series/serie-villainess-turns-hourglass/album-villainess-turns-hourglass-t04",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:delcourt",
+"prix": 14.95
 },
 {
 "id": "ed:9782488290166",
@@ -54256,27 +54205,6 @@
 "prix": 24.9
 },
 {
-"id": "ed:9782505144359",
-"title": "ATOM - The Beginning - Tome 23",
-"authors": [
-"Masami Yûki"
-],
-"publisher": "Kana",
-"date": "2026-12-11",
-"isbn": "9782505144359",
-"pages": 0,
-"format": "",
-"prix": 8.1,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/11/1019311.webp",
-"description": "« Six » évolue, à leur insu, et il commence même à ressentir des émotions ! Mais il ne semble pas être le seul. Un étrange robot surpuissant nommé « Mars » fait son apparition ! Quelles sont ses capacités ? Qui l’a créé et...",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/atom+-+the+beginning/volume-23,1019311.html",
-"kind": "bd",
-"source": "editeur:nautiljon"
-},
-{
 "id": "ed:manganews:alya-sometimes-hides-her-feelings-in-russian-light-novel-vol-6",
 "title": "Alya Sometimes Hides Her Feelings in Russian - Light Novel - Tome 6",
 "authors": [
@@ -54305,15 +54233,36 @@
 "isbn": "9782505143529",
 "pages": 0,
 "format": "",
-"prix": 7.3,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/36/1033963.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505143529-couv-M300x425.jpg",
 "description": "",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/apprenti+criminel/volume-10,1033963.html",
+"url": "https://www.kana.fr/produit/apprenti-criminel-t10/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 7.3
+},
+{
+"id": "ed:9782505144359",
+"title": "Atom the beginning - Tome 23",
+"authors": [
+"Masami Yûki"
+],
+"publisher": "Kana",
+"date": "2026-12-11",
+"isbn": "9782505144359",
+"pages": 0,
+"format": "",
+"cover": "https://bdi.dlpdomain.com/album/9782505144359-couv-M300x425.jpg",
+"description": "« Six » évolue, à leur insu, et il commence même à ressentir des émotions ! Mais il ne semble pas être le seul. Un étrange robot surpuissant nommé « Mars » fait son apparition ! Quelles sont ses capacités ? Qui l’a créé et...",
+"rayons": [
+"Manga"
+],
+"url": "https://www.kana.fr/produit/atom-the-beginning-t23/",
+"kind": "bd",
+"source": "editeur:kana",
+"prix": 8.1
 },
 {
 "id": "ed:9782505140573",
@@ -54326,15 +54275,15 @@
 "isbn": "9782505140573",
 "pages": 0,
 "format": "",
-"prix": 8.5,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/14/1038441.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505140573-couv-M300x425.jpg",
 "description": "",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/blades+of+the+guardians/volume-4,1038441.html",
+"url": "https://www.kana.fr/produit/blades-of-the-guardians-t4/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 8.5
 },
 {
 "id": "ed:9782808701082",
@@ -54431,15 +54380,15 @@
 "isbn": "9782505126232",
 "pages": 0,
 "format": "",
-"prix": 8.5,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/34/1038443.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505126232-couv-M300x425.jpg",
 "description": "« Avec son œil droit, elle veille sur les jours et, avec le gauche, sur les nuits. On l’appelle “l’Entité” et c’est elle qui a créé ce monde. C’est un être obsédé par l’équilibre de tout. » Le duel sous la...",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/kohva/volume-3,1038443.html",
+"url": "https://www.kana.fr/produit/kohva-t3/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 8.5
 },
 {
 "id": "ed:9782505127888",
@@ -54452,15 +54401,15 @@
 "isbn": "9782505127888",
 "pages": 0,
 "format": "",
-"prix": 8.1,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/24/1038442.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505127888-couv-M300x425.jpg",
 "description": "",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/le+secret+de+scarecrow/volume-6,1038442.html",
+"url": "https://www.kana.fr/produit/le-secret-de-scarecrow-t6/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 8.1
 },
 {
 "id": "ed:9782377174591",
@@ -54608,7 +54557,7 @@
 },
 {
 "id": "ed:9782505144021",
-"title": "Samurai Deeper Kyo - Tome 11 (Star Édition)",
+"title": "Samurai Deeper Kyo Star Edition - Tome 11",
 "authors": [
 "Akimine Kamijô"
 ],
@@ -54617,15 +54566,15 @@
 "isbn": "9782505144021",
 "pages": 0,
 "format": "",
-"prix": 10.25,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/59/1017695.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505144021-couv-M300x425.jpg",
 "description": "",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/samurai+deeper+kyo/volume-11,1017695.html",
+"url": "https://www.kana.fr/produit/samurai-deeper-kyo-star-edition-t11/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 10.25
 },
 {
 "id": "ed:9782808706483",
@@ -54701,15 +54650,15 @@
 "isbn": "9782505143482",
 "pages": 0,
 "format": "",
-"prix": 8.1,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/67/1016976.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505143482-couv-M300x425.jpg",
 "description": "",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/the+kingdoms+of+ruin/volume-13,1016976.html",
+"url": "https://www.kana.fr/produit/the-kingdoms-of-ruin-t13/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 8.1
 },
 {
 "id": "ed:manganews:tu-me-coupes-le-souffle-vol-6",
@@ -55312,6 +55261,29 @@
 "prix": 6.9
 },
 {
+"id": "ed:9782253254874",
+"title": "35 jours avant l'exécution",
+"authors": [
+"Takis Würger"
+],
+"publisher": "Le Livre de Poche",
+"date": "2027-01-06",
+"isbn": "9782253254874",
+"pages": 0,
+"format": "Poche",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/LGFLIVREDEPOCHE/2026/9782253254874-001-X.jpeg",
+"description": "Les jours de Florentin Carver sont comptés. Arrêté pour le meurtre d’un adolescent dans la ville paisible de Rosendale, il a plaidé coupable avant d’ê",
+"rayons": [
+"Romans étrangers",
+"Littérature Générale"
+],
+"url": "https://www.hachette.fr/livre/35-jours-avant-lexecution-9782253254874/",
+"kind": "roman",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 8.7
+},
+{
 "id": "ed:9791041117123",
 "title": "404 Démons - Tome 7",
 "authors": [
@@ -55373,6 +55345,52 @@
 "kind": "jeunesse",
 "source": "editeur:glenat",
 "prix": 13.9
+},
+{
+"id": "ed:9782382819234",
+"title": "AO ASHI T38",
+"authors": [
+"Yûgo Kobayashi"
+],
+"publisher": "Mangetsu",
+"date": "2027-01-06",
+"isbn": "9782382819234",
+"pages": 0,
+"format": "Poche",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/MANGETSU/2026/9782382819234-001-X.jpeg",
+"description": "Face au Barça, l'Esperion regagne les vestiaires à la première mi-temps sur un ex aequo. Pour prendre l'avantage, il fait entrer Ôtomo, mais son adversaire réplique avec Demian. Déployant tout son talent, ce dernier permet à son...",
+"rayons": [
+"Mangas",
+"BD Mangas"
+],
+"url": "https://www.hachette.fr/livre/ao-ashi-t38-9782382819234/",
+"kind": "bd",
+"source": "editeur:hachette",
+"prix": 7.2,
+"fiche": 1
+},
+{
+"id": "ed:9782213736716",
+"title": "Abolir l'impôt sur la mort",
+"authors": [
+"Geoffroy Didier"
+],
+"publisher": "Fayard",
+"date": "2027-01-06",
+"isbn": "9782213736716",
+"pages": 0,
+"format": "Grand format - Broché",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/FAYARD/2026/9782213736716-001-X.jpeg",
+"description": "Maison de famille, avec ses souvenirs d’enfance, dont on est contraint de se séparer ; pavillon acquis à la sueur du front de ses parents qu’on doit b",
+"rayons": [
+"Actualités",
+"Histoire et Actualités"
+],
+"url": "https://www.hachette.fr/livre/abolir-limpot-sur-la-mort-9782213736716/",
+"kind": "",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 10.0
 },
 {
 "id": "ed:9782382818268",
@@ -55464,28 +55482,6 @@
 "url": "https://www.leslibraires.fr/livre/26801183-21-anatole-latuile-tome-21-anatole-latuile-21-devaux-muller-didier-bayard-jeunesse",
 "lu": "2026-11-20",
 "kind": "bd"
-},
-{
-"id": "ed:9782382819234",
-"title": "Ao Ashi - Tome 38",
-"authors": [
-"Naohiko Ueno"
-],
-"publisher": "Mangetsu",
-"date": "2027-01-06",
-"isbn": "9782382819234",
-"pages": 0,
-"format": "",
-"prix": 7.2,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/03/1011430.webp",
-"description": "Face au Barça, l'Esperion regagne les vestiaires à la première mi-temps sur un ex aequo. Pour prendre l'avantage, il fait entrer Ôtomo, mais son adversaire réplique avec Demian. Déployant tout son talent, ce dernier permet à son...",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/ao+ashi/volume-38,1011430.html",
-"kind": "bd",
-"source": "editeur:nautiljon",
-"fiche": 1
 },
 {
 "id": "ed:9782278134021",
@@ -55618,24 +55614,24 @@
 "source": "editeur:nautiljon"
 },
 {
-"id": "ed:9782401126664",
-"title": "Bébé Balthazar - La dame de neige - Pédagogie Montessori 0/3 ans",
+"id": "ed:9782401126657",
+"title": "Bébé Balthazar - Tout va bien - Pédagogie Montessori 0/3 ans",
 "authors": [
 "Marie-Hélène Place",
 "Marie Flusin"
 ],
 "publisher": "Hatier Jeunesse",
 "date": "2027-01-06",
-"isbn": "9782401126664",
+"isbn": "9782401126657",
 "pages": 0,
 "format": "Grand format - Broché",
-"cover": "https://www.images.hachette-livre.fr/media/imgArticle/HATIERJEUNESSE/2026/9782401126664-001-X.jpeg",
-"description": "Balthazar fait un bonhomme de neige. Il lui faut des yeux, une bouche, un chapeau… Soulève le flap pour le voir fini : une surprise t’attend ! Le tout",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/HATIERJEUNESSE/2026/9782401126657-001-X.jpeg",
+"description": "« Qu’est-ce qui ne va pas mon petit chou ? » Balthazar n’est pas content. Est-ce que sa Maman va trouver ce qui lui cause tant de peine ? Ce livre acc",
 "rayons": [
 "Eveil (0 -3 ans)",
 "Jeunesse"
 ],
-"url": "https://www.hachette.fr/livre/bebe-balthazar-la-dame-de-neige-pedagogie-montessori-03-ans-9782401126664/",
+"url": "https://www.hachette.fr/livre/bebe-balthazar-tout-va-bien-pedagogie-montessori-03-ans-9782401126657/",
 "kind": "jeunesse",
 "source": "editeur:hachette",
 "fiche": 1,
@@ -56000,6 +55996,26 @@
 "kind": "bd",
 "source": "editeur:glenat",
 "prix": 14.95
+},
+{
+"id": "ed:manganews:enfer-paradis-edition-perfect-vol-2",
+"title": "Enfer & Paradis - Edition Perfect - Tome 2",
+"authors": [
+"Oh! Great"
+],
+"publisher": "Panini",
+"date": "2027-01-06",
+"isbn": "",
+"pages": 0,
+"format": "",
+"cover": "",
+"description": "Soichiro et Bob ont provoqué la colère du Comité des Exécuteurs en rejoignant le Club de Juken. Déterminés à les punir, les Exécuteurs attaquent les membres du Club alors qu'ils passent une soirée paisible au bowling !!...",
+"rayons": [
+"Manga"
+],
+"url": "https://www.manga-news.com/index.php/manga/Enfer-Paradis-Edition-Perfect/vol-2",
+"kind": "bd",
+"source": "editeur:manganews"
 },
 {
 "id": "ed:9782700289909",
@@ -56456,7 +56472,7 @@
 },
 {
 "id": "ed:9782203273429",
-"title": "L'Habitant de l'infini - Tome 15 (Édition Immortelle)",
+"title": "L'Habitant de l'infini - Tome 15 - Nouvelle édition",
 "authors": [
 "Hiroaki Samura"
 ],
@@ -56465,15 +56481,15 @@
 "isbn": "9782203273429",
 "pages": 0,
 "format": "",
-"prix": 13.95,
 "cover": "https://www.nautiljon.com/images/manga_volumes/12/62/l_habitant_de_l_infini_15_edition_immortelle1037626.webp",
 "description": "",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/l-habitant+de+l-infini/volume-15,1037626.html",
+"url": "https://www.casterman.com/Bande-dessinee/Catalogue/lhabitant-de-linfini-15-nouvelle-edition/9782203273429",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:casterman",
+"prix": 13.95
 },
 {
 "id": "ll:26770505",
@@ -56600,8 +56616,7 @@
 ],
 "url": "https://www.nautiljon.com/mangas/la+belle+et+le+badass/volume-6,1037559.html",
 "kind": "bd",
-"source": "editeur:nautiljon",
-"date_autre": "2027-04-28"
+"source": "editeur:nautiljon"
 },
 {
 "id": "ll:26771159",
@@ -56715,6 +56730,29 @@
 "kind": "roman",
 "source": "editeur:albinmichel",
 "prix": 23.9
+},
+{
+"id": "ed:9782702191583",
+"title": "La Vie parisienne",
+"authors": [
+"Camille de Peretti"
+],
+"publisher": "Calmann-Lévy",
+"date": "2027-01-06",
+"isbn": "9782702191583",
+"pages": 0,
+"format": "Grand format - Broché",
+"cover": "",
+"description": "",
+"rayons": [
+"Romans francophones",
+"Littérature Générale"
+],
+"url": "https://www.hachette.fr/livre/la-vie-parisienne-9782702191583/",
+"kind": "roman",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 23.0
 },
 {
 "id": "ll:26770705",
@@ -56858,8 +56896,10 @@
 },
 {
 "id": "ed:9782385694357",
-"title": "Lady Kitty - J'ai été transformée en chat - Tome 1",
-"authors": [],
+"title": "Lady Kitty, j'ai été transformée en chat - Tome 1",
+"authors": [
+"Ema Okadachi"
+],
 "publisher": "Akata",
 "date": "2027-01-06",
 "isbn": "9782385694357",
@@ -56867,11 +56907,11 @@
 "format": "",
 "prix": 8.05,
 "cover": "https://www.nautiljon.com/images/manga_volumes/12/96/lady_kitty_j_ai_ete_transformee_en_chat_11039669.webp",
-"description": "",
+"description": "Riche héritière du vicomte Dilamine, Lady Mary voit son destin basculer le jour où Emilia, la fille de sa maléfique belle-mère, lui dérobe son fiancé. Bien déterminée à prendre sa place, sa demi-sœur lui confie en prime ses...",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/lady+kitty+-+j-ai+été+transformée+en+chat/volume-1,1039669.html",
+"url": "https://www.nautiljon.com/mangas/lady+kitty,+j-ai+été+transformée+en+chat/volume-1,1039669.html",
 "kind": "bd",
 "source": "editeur:nautiljon"
 },
@@ -57118,29 +57158,6 @@
 "kind": "roman"
 },
 {
-"id": "ed:9782702198179",
-"title": "Les secrets de la motivation",
-"authors": [
-"Amandine Aftalion"
-],
-"publisher": "Calmann-Lévy",
-"date": "2027-01-06",
-"isbn": "9782702198179",
-"pages": 0,
-"format": "Grand format - Broché",
-"cover": "https://www.images.hachette-livre.fr/media/imgArticle/CALMANNLEVY/2026/9782702198179-001-X.jpeg",
-"description": "",
-"rayons": [
-"Actualités",
-"Histoire et Actualités"
-],
-"url": "https://www.hachette.fr/livre/les-secrets-de-la-motivation-9782702198179/",
-"kind": "",
-"source": "editeur:hachette",
-"fiche": 1,
-"prix": 18.9
-},
-{
 "id": "ll:26770876",
 "title": "Les soeurs de la résistance",
 "authors": [
@@ -57163,6 +57180,50 @@
 "url": "https://www.leslibraires.fr/livre/26770876-les-soeurs-de-la-resistance-anna-stuart-j-ai-lu",
 "lu": "2026-11-20",
 "kind": "roman"
+},
+{
+"id": "ed:9782295019141",
+"title": "Livre enquête - Qui a assassiné le libraire ?",
+"authors": [
+"Fabien Fernandez"
+],
+"publisher": "Dessain et Tolra",
+"date": "2027-01-06",
+"isbn": "9782295019141",
+"pages": 0,
+"format": "Grand format - Broché",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/DESSAINETTOLRA/2026/9782295019141-001-X.jpeg",
+"description": "Votre libraire préféré a été retrouvé assassiné. Votre mission : démasquer le meurtrier ! 1. Explorez les étagères : Parmi tous les ouvrages de la bou",
+"rayons": [
+"Dessain et Tolra"
+],
+"url": "https://www.hachette.fr/livre/livre-enquete-qui-assassine-le-libraire-9782295019141/",
+"kind": "",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 12.95
+},
+{
+"id": "ed:9782295019196",
+"title": "Livre enquête - Qui veut tuer la mariée ?",
+"authors": [
+"Valérie Cluzel"
+],
+"publisher": "Dessain et Tolra",
+"date": "2027-01-06",
+"isbn": "9782295019196",
+"pages": 0,
+"format": "Grand format - Broché",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/DESSAINETTOLRA/2026/9782295019196-001-X.jpeg",
+"description": "Une cliente de votre agende d'organisation de mariage est menacée de mort. Votre mission : éviter le drame et démasquer le meurtrier ! 1. Commencez pa",
+"rayons": [
+"Dessain et Tolra"
+],
+"url": "https://www.hachette.fr/livre/livre-enquete-qui-veut-tuer-la-mariee-9782295019196/",
+"kind": "",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 12.95
 },
 {
 "id": "ed:9782226506351",
@@ -57849,24 +57910,26 @@
 },
 {
 "id": "ed:9782384967704",
-"title": "Racaille de bibliothèque - Tome 10",
+"title": "Racaille de bibliothèque T10",
 "authors": [
+"Kei Keiyama",
 "Zuino"
 ],
-"publisher": "nobi nobi!",
+"publisher": "Nobi Nobi",
 "date": "2027-01-06",
 "isbn": "9782384967704",
 "pages": 0,
-"format": "",
-"prix": 7.2,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/36/996363.webp",
+"format": "Poche",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/NOBINOBI/2026/9782384967704-001-X.jpeg",
 "description": "Ishidaira, petite frappe de lycée, travaille désormais comme bibliothécaire à temps partiel. Le mois d’avril marque le début d’une nouvelle année scolaire au Japon… mais aussi l’arrivée de nombreux ouvrages grand format à...",
 "rayons": [
-"Manga"
+"Mangas",
+"BD Mangas"
 ],
-"url": "https://www.nautiljon.com/mangas/racaille+de+bibliothèque/volume-10,996363.html",
+"url": "https://www.hachette.fr/livre/racaille-de-bibliotheque-t10-9782384967704/",
 "kind": "bd",
-"source": "editeur:nautiljon",
+"source": "editeur:hachette",
+"prix": 7.2,
 "fiche": 1
 },
 {
@@ -58289,10 +58352,11 @@
 "cover": "https://www.images.hachette-livre.fr/media/imgArticle/LATTES/2026/9782709678247-001-X.jpeg",
 "description": "Elles sont quatre et leur vie est un roman. Quatre femmes qui ont révolutionné leur art. Julia Margaret Cameron, pionnière de la photographie, Virgini",
 "rayons": [
+"Biographies / Mémoires",
 "Littérature Générale"
 ],
 "url": "https://www.hachette.fr/livre/toute-la-vie-nest-pas-assez-9782709678247/",
-"kind": "roman",
+"kind": "",
 "source": "editeur:hachette",
 "fiche": 1,
 "prix": 21.9
@@ -58385,6 +58449,29 @@
 "url": "https://www.leslibraires.fr/livre/26682762-un-ange-a-terre-daniel-kraus-rivages",
 "lu": "2026-11-20",
 "kind": "policier"
+},
+{
+"id": "ed:9782253256212",
+"title": "Un éclat rouge",
+"authors": [
+"Clémentine Biano"
+],
+"publisher": "Le Livre de Poche",
+"date": "2027-01-06",
+"isbn": "9782253256212",
+"pages": 0,
+"format": "Poche",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/LGFLIVREDEPOCHE/2026/9782253256212-001-X.jpeg",
+"description": "«Tu ne dis rien, tu as compris? Rien.» Le monde de Jeannot, neuf ans, s’écroule le jour où sa désobéissance provoque un accident fatal pour son petit ",
+"rayons": [
+"Romans francophones",
+"Littérature Générale"
+],
+"url": "https://www.hachette.fr/livre/un-eclat-rouge-9782253256212/",
+"kind": "roman",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 8.7
 },
 {
 "id": "ll:26770698",
@@ -58581,7 +58668,7 @@
 },
 {
 "id": "ed:9782302107786",
-"title": "2.5 Dimensional Seduction - Tome 12",
+"title": "2.5 Dimensional Seduction T12",
 "authors": [
 "Yû Hashimoto"
 ],
@@ -58590,15 +58677,15 @@
 "isbn": "9782302107786",
 "pages": 0,
 "format": "",
-"prix": 8.5,
-"cover": "https://www.nautiljon.com/images/manga_volumes/11/10/959401.webp",
+"cover": "https://www.editions-soleil.fr/sites/default/files/styles/catalogue/public/product/9782302107786.jpg?itok=ogiJBsIZ",
 "description": "",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/2.5+dimensional+seduction/volume-12,959401.html",
+"url": "https://www.editions-soleil.fr/mangas/series/serie-25-dimensional-seduction/album-25-dimensional-seduction-t12",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:soleil",
+"prix": 8.5
 },
 {
 "id": "ed:9791032725016",
@@ -58756,45 +58843,45 @@
 },
 {
 "id": "ed:9782413083580",
-"title": "Cross of the Cross - Tome 10",
+"title": "Cross of the cross T10",
 "authors": [
 "Shiryû Nakatake"
 ],
-"publisher": "Delcourt/Tonkam",
+"publisher": "Delcourt",
 "date": "2027-01-07",
 "isbn": "9782413083580",
 "pages": 0,
 "format": "",
-"prix": 8.5,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/48/982084.webp",
+"cover": "https://www.editions-delcourt.fr/themes/custom/delcourt/assets/images/icons/warning.svg",
 "description": "",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/cross+of+the+cross/volume-10,982084.html",
+"url": "https://www.editions-delcourt.fr",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:delcourt",
+"prix": 8.5
 },
 {
 "id": "ed:9782413092445",
-"title": "DEAD Tube - Tome 27",
+"title": "Dead Tube T27",
 "authors": [
 "Mikoto Yamaguchi"
 ],
-"publisher": "Delcourt/Tonkam",
+"publisher": "Delcourt",
 "date": "2027-01-07",
 "isbn": "9782413092445",
 "pages": 0,
 "format": "",
-"prix": 8.5,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/91/dead_tube_271024819.webp",
+"cover": "https://www.editions-delcourt.fr/themes/custom/delcourt/assets/images/icons/warning.svg",
 "description": "",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/dead+tube/volume-27,1024819.html",
+"url": "https://www.editions-delcourt.fr",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:delcourt",
+"prix": 8.5
 },
 {
 "id": "ed:9782387560698",
@@ -58862,24 +58949,24 @@
 },
 {
 "id": "ed:9782413088943",
-"title": "Elles + moi sous le même toit - Tome 2",
+"title": "Elles + Moi sous le même toit T02",
 "authors": [
 "Kei Sasuga"
 ],
-"publisher": "Delcourt/Tonkam",
+"publisher": "Delcourt",
 "date": "2027-01-07",
 "isbn": "9782413088943",
 "pages": 0,
 "format": "",
-"prix": 8.5,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/69/997296.webp",
+"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413088943.jpg?itok=thbZZ06y",
 "description": "",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/elles+-+moi+sous+le+même+toit/volume-2,997296.html",
+"url": "https://www.editions-delcourt.fr/mangas/series/serie-elles-moi-sous-le-meme-toit/album-elles-moi-sous-le-meme-toit-t02",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:delcourt",
+"prix": 8.5
 },
 {
 "id": "ll:26678800",
@@ -58976,22 +59063,24 @@
 },
 {
 "id": "ed:9782382884959",
-"title": "Hellbound 2 - The Resurrected - Tome 1",
-"authors": [],
-"publisher": "Kbooks",
+"title": "Hellbound Saison 2 - The Resurrected T01",
+"authors": [
+"Sangho Yeon"
+],
+"publisher": "Delcourt",
 "date": "2027-01-07",
 "isbn": "9782382884959",
 "pages": 0,
 "format": "",
-"prix": 14.95,
-"cover": "https://www.nautiljon.com/images/manga_volumes/13/24/1043242.webp",
+"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782382884959.jpg?itok=tGojfxp9",
 "description": "",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/hellbound+2+-+the+resurrected/volume-1,1043242.html",
+"url": "https://www.editions-delcourt.fr/kbooks/series/serie-hellbound/album-hellbound-saison-2-resurrected-t01",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:delcourt",
+"prix": 14.95
 },
 {
 "id": "ll:26898473",
@@ -59440,24 +59529,24 @@
 },
 {
 "id": "ed:9782382884836",
-"title": "Level Up With The Gods - Tome 6",
+"title": "Level Up with the Gods T06",
 "authors": [
 "Heugain"
 ],
-"publisher": "Kbooks",
+"publisher": "Delcourt",
 "date": "2027-01-07",
 "isbn": "9782382884836",
 "pages": 0,
 "format": "",
-"prix": 14.95,
-"cover": "https://www.nautiljon.com/images/manga_volumes/13/26/level_up_with_the_gods_6_edition_reliee_francaise1045762.webp",
+"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782382884836.jpg?itok=ODZn7xNS",
 "description": "",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/level+up+with+the+gods/volume-6,1045762.html",
+"url": "https://www.editions-delcourt.fr/kbooks/series/serie-level-gods/album-level-gods-t06",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:delcourt",
+"prix": 14.95
 },
 {
 "id": "ed:9782387560254",
@@ -59743,7 +59832,7 @@
 },
 {
 "id": "ed:9782302108653",
-"title": "Witch Watch - Tome 15",
+"title": "Witch Watch T15",
 "authors": [
 "Kenta Shinohara"
 ],
@@ -59752,15 +59841,15 @@
 "isbn": "9782302108653",
 "pages": 0,
 "format": "",
-"prix": 7.29,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/96/998069.webp",
+"cover": "https://www.editions-soleil.fr/sites/default/files/styles/catalogue/public/product/9782302108653.jpg?itok=-DOxSiig",
 "description": "",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/witch+watch/volume-15,998069.html",
+"url": "https://www.editions-soleil.fr/mangas/series/serie-witch-watch/album-witch-watch-t15",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:soleil",
+"prix": 7.29
 },
 {
 "id": "ed:9782372879798",
@@ -59869,7 +59958,7 @@
 },
 {
 "id": "ed:9782505197065",
-"title": "Bucket List of the Dead - Tome 20",
+"title": "Bucket List of the dead - Tome 20",
 "authors": [
 "Haro Asô"
 ],
@@ -59878,15 +59967,15 @@
 "isbn": "9782505197065",
 "pages": 0,
 "format": "",
-"prix": 8.1,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/74/bucket_list_of_the_dead_201022047.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505197065-couv-M300x425.jpg",
 "description": "Le vaccin entre dans sa dernière phase de conception avec des tests cliniques à Fukuoka, mais une demande de secours reçue par radio vient rebattre toutes les cartes ! Alors qu’un nombre sans précédent de zombies se rue sur le...",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/bucket+list+of+the+dead/volume-20,1022047.html",
+"url": "https://www.kana.fr/produit/bucket-list-of-the-dead-t20/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 8.1
 },
 {
 "id": "ed:9782505141327",
@@ -59975,6 +60064,30 @@
 "prix": 18.5
 },
 {
+"id": "ll:26823036",
+"title": "L'île Tricorne",
+"authors": [
+"Frédéric Sounac"
+],
+"publisher": "La Joie de Lire",
+"date": "2027-01-08",
+"isbn": "9782889861019",
+"pages": 264,
+"format": "Broché",
+"prix": 15.9,
+"cover": "https://leslibraires.b-cdn.net/cqnQp65cxxkDo_uJTZTF-U7e980dg-tm76x7xIYHwI0/s:800:800/MTczNTExMDk.webp",
+"description": "Au début du XIIe siècle, quand Balthazar, un jeune troubadour, arrive à la Goliardesca, une citadelle accrochée au pied de l’Etna, il est persuadé qu’il pourra tranquillement s’y reposer. Tragique erreur ! Avec ses deux amis, Noûr et Agathon, il ne tarde pas à comprendre que Gontran de Gossegraindorge, un seigneur normand, a l’intention de prendre le contrôle du volcan à l’aide d’une redoutable machine sonore. Pour faire échouer ses plans, une seule solution : parvenir jusqu’au cratère pour y faire retentir un « contre-son », et empêcher l’éruption. Une course contre la montre s’engage, car si les trois amis affrontent le tyrannique Gontran, les pentes du volcan dissimulent aussi bien des prodiges, et bien des dangers… Le talent musical de Balthazar, l’intelligence de Noûr et le courage d’Agathon ne seront pas de trop pour percer les secrets d’une série de triangles, dont le plus mystérieux, peut-être, est celui des sentiments. Dans les paysages somptueux de la Sicile orientale, cette fable initiatique fait suite à Noûr et Balthazar pour mêler histoire et aventure, raisonnement et magie, sans oublier de méditer sur les pouvoirs de la musique.",
+"rayons": [
+"Jeunesse",
+"Fiction Jeunesse",
+"Romans",
+"L'île Tricorne"
+],
+"url": "https://www.leslibraires.fr/livre/26823036-l-ile-tricorne-frederic-sounac-la-joie-de-lire",
+"lu": "2026-12-04",
+"kind": "jeunesse"
+},
+{
 "id": "ll:26841590",
 "title": "La Fin du voyage",
 "authors": [
@@ -60041,6 +60154,30 @@
 "source": "editeur:seuil",
 "fiche": 1,
 "prix": 19.0
+},
+{
+"id": "ll:26823136",
+"title": "La fabrique à histoires",
+"authors": [
+"Mélanie Delamarre"
+],
+"publisher": "La Joie de Lire",
+"date": "2027-01-08",
+"isbn": "9782889860951",
+"pages": 56,
+"format": "Relié",
+"prix": 18.9,
+"cover": "https://leslibraires.b-cdn.net/-3-z_o6e_khfuwHyWYXtqEYJAcRRJO1VpgGDoJ6f0Uw/s:800:800/MTczNTEyNzM.webp",
+"description": "Et si on inventait mille histoires ?\n\nCe livre-jeu propose un univers différent et insolite à chaque double-page, offrant un panel de personnages et d’objets en lien avec la thématique, tous aussi expressifs et stimulants les uns que les autres. L’enfant peut associer librement ces éléments, imaginer des dialogues et des scénarios, et inventer une histoire qui lui ressemble. Le plus drôle étant d’oser les associations les plus farfelues : la sorcière peut jouer du tambour, porter une tête de mort ou une couronne, rencontrer un dragon piqué par une araignée, voler la clé de la chauve-souris… tout est possible ! Il n’y a pas de limites, juste un cadre que l’enfant peut utiliser comme point de départ. Un très bel exercice d’apprentissage de la liberté d’expression et de l’imagination qui l’accompagne...",
+"rayons": [
+"Jeunesse",
+"Livres illustrés (+ de 3 ans)",
+"La fabrique à histoires",
+"Accueil"
+],
+"url": "https://www.leslibraires.fr/livre/26823136-la-fabrique-a-histoires-delamarre-melanie-la-joie-de-lire",
+"lu": "2026-12-04",
+"kind": "jeunesse"
 },
 {
 "id": "ll:26841991",
@@ -60299,7 +60436,7 @@
 },
 {
 "id": "ed:9782505196983",
-"title": "SHY - Tome 31",
+"title": "Shy - Tome 31",
 "authors": [
 "Bukimi Miki"
 ],
@@ -60308,15 +60445,15 @@
 "isbn": "9782505196983",
 "pages": 0,
 "format": "",
-"prix": 7.3,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/77/shy_311025077.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505196983-couv-M300x425.jpg",
 "description": "Qu’est-ce que « la honte » ? En partageant son cœur, Shy passe une nouvelle étape ! Alors que Shy est en mauvaise posture lors de son combat contre Louise, c’est Ebio, son allié et compagnon de toujours, qui vole à son secours !...",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/shy/volume-31,1025077.html",
+"url": "https://www.kana.fr/produit/shy-t31/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 7.3
 },
 {
 "id": "ed:manganews:superhuman-battlefield-vol-6",
@@ -60595,6 +60732,30 @@
 "url": "https://www.albin-michel.fr/au-nom-des-autres-9782226515971",
 "kind": "jeunesse",
 "source": "editeur:albinmichel",
+"prix": 14.9
+},
+{
+"id": "ed:9782278132812",
+"title": "Avant la tempête",
+"authors": [
+"Sydney Smith",
+"Brian Floca"
+],
+"publisher": "Didier Jeunesse",
+"date": "2027-01-13",
+"isbn": "9782278132812",
+"pages": 0,
+"format": "Grand format - Broché",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/DIDIERJEUNESSE/2026/9782278132812-001-X.jpeg",
+"description": "« Allez, donne-moi la main, on va voir la mer avant la tempête. » A chaque pas, ça fait : criss, criss, criss. On sent le vent qui souffle de plus en ",
+"rayons": [
+"Albums et illustrés (3-6 ans)",
+"Jeunesse"
+],
+"url": "https://www.hachette.fr/livre/avant-la-tempete-9782278132812/",
+"kind": "jeunesse",
+"source": "editeur:hachette",
+"fiche": 1,
 "prix": 14.9
 },
 {
@@ -60959,6 +61120,54 @@
 "kind": "fantasy"
 },
 {
+"id": "ed:9782376718482",
+"title": "L'Essentiel : Les Beatles",
+"authors": [
+"Philippe Margotin",
+"Jean-Michel Guesdon"
+],
+"publisher": "E/P/A",
+"date": "2027-01-13",
+"isbn": "9782376718482",
+"pages": 0,
+"format": "Grand format - Relié",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/CHENE/2026/9782376718482-001-X.jpeg",
+"description": "En quelques années seulement, les Beatles ont transformé l'histoire de la musique populaire. Bien plus qu'un groupe à succès, ils ont révolutionné la ",
+"rayons": [
+"Musique",
+"Arts"
+],
+"url": "https://www.hachette.fr/livre/lessentiel-les-beatles-9782376718482/",
+"kind": "",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 17.95
+},
+{
+"id": "ed:9782376717034",
+"title": "L'Essentiel : Pink Floyd",
+"authors": [
+"Philippe Margotin",
+"Jean-Michel Guesdon"
+],
+"publisher": "E/P/A",
+"date": "2027-01-13",
+"isbn": "9782376717034",
+"pages": 0,
+"format": "Grand format - Relié",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/CHENE/2026/9782376717034-001-X.jpeg",
+"description": "",
+"rayons": [
+"Musique",
+"Arts"
+],
+"url": "https://www.hachette.fr/livre/lessentiel-pink-floyd-9782376717034/",
+"kind": "",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 17.95
+},
+{
 "id": "ll:26810470",
 "title": "L'Homme sous l'orage",
 "authors": [
@@ -61119,6 +61328,29 @@
 "prix": 14.99
 },
 {
+"id": "ed:9791028122454",
+"title": "L'Étoile de Pandore, T2 : Pandore menacée",
+"authors": [
+"Peter F. Hamilton"
+],
+"publisher": "Bragelonne",
+"date": "2027-01-13",
+"isbn": "9791028122454",
+"pages": 0,
+"format": "Poche",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/BRAGELONNE/2026/9791028122454-001-X.jpeg",
+"description": "La boîte de Pandore est désormais ouverte... À l'arrivée du vaisseau Seconde Chance, le mystérieux champ de force du système solaire de Dyson a dispar",
+"rayons": [
+"Science-fiction",
+"Fantasy et Science-Fiction"
+],
+"url": "https://www.hachette.fr/livre/letoile-de-pandore-t2-pandore-menacee-9791028122454/",
+"kind": "fantasy",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 9.95
+},
+{
 "id": "ll:26810262",
 "title": "La Dame aux paupières de cuivre",
 "authors": [
@@ -61167,6 +61399,29 @@
 "kind": "roman"
 },
 {
+"id": "ed:9791028139698",
+"title": "La Gloire à tout prix",
+"authors": [
+"Emily Tesh"
+],
+"publisher": "Bragelonne",
+"date": "2027-01-13",
+"isbn": "9791028139698",
+"pages": 0,
+"format": "Poche",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/BRAGELONNE/2026/9791028139698-001-X.jpeg",
+"description": "Prix Hugo du Meilleur Roman 2024 « Tant que nous vivrons, l'ennemi nous craindra.» Toute sa vie, Kyr s'est entraînée en vue du jour où elle pourrait v",
+"rayons": [
+"Science-fiction",
+"Fantasy et Science-Fiction"
+],
+"url": "https://www.hachette.fr/livre/la-gloire-tout-prix-9791028139698/",
+"kind": "fantasy",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 8.95
+},
+{
 "id": "ed:9782203302310",
 "title": "La Saga du Centre Pompidou",
 "authors": [
@@ -61196,7 +61451,7 @@
 "pages": 0,
 "format": "Poche",
 "cover": "https://www.images.hachette-livre.fr/media/imgArticle/BRAGELONNE/2026/9791028137106-001-X.jpeg",
-"description": "",
+"description": "Prix Astounding du meilleur nouvel écrivain 2026 « Elle pourrait gagner le trône, ou détruire un empire. Quoi qu'il arrive, cela commence par la mort.",
 "rayons": [
 "Fantasy",
 "Fantasy et Science-Fiction"
@@ -61204,6 +61459,7 @@
 "url": "https://www.hachette.fr/livre/la-voie-eternelle-t1-la-disciple-du-corbeau-9791028137106/",
 "kind": "fantasy",
 "source": "editeur:hachette",
+"fiche": 1,
 "prix": 9.95
 },
 {
@@ -61258,7 +61514,7 @@
 "pages": 0,
 "format": "Grand format - Broché",
 "cover": "https://www.images.hachette-livre.fr/media/imgArticle/CALMANNLEVY/2026/9782702198148-001-X.jpeg",
-"description": "",
+"description": "Nous avons tout pour réussir la transition écologique. Non seulement nous disposons de la plupart des solutions techniques, mais, depuis l’Accord de P",
 "rayons": [
 "Actualités",
 "Histoire et Actualités"
@@ -61266,6 +61522,7 @@
 "url": "https://www.hachette.fr/livre/la-transition-aura-bien-lieu-9782702198148/",
 "kind": "",
 "source": "editeur:hachette",
+"fiche": 1,
 "prix": 19.9
 },
 {
@@ -61321,14 +61578,15 @@
 "pages": 0,
 "format": "Grand format - Broché",
 "cover": "https://www.images.hachette-livre.fr/media/imgArticle/LATTES/2026/9782709677615-001-X.jpeg",
-"description": "",
+"description": "Et si notre époque n’avait rien inventé ? Avant Taylor Swift ou Dua Lipa, les trobairitz – les femmes troubadours – chantaient déjà le désir féminin. ",
 "rayons": [
-"Actualités",
-"Histoire et Actualités"
+"Droit et Sciences Humaines",
+"Savoirs"
 ],
 "url": "https://www.hachette.fr/livre/le-moyen-age-y-deja-pense-9782709677615/",
 "kind": "",
 "source": "editeur:hachette",
+"fiche": 1,
 "prix": 21.9
 },
 {
@@ -61343,7 +61601,7 @@
 "pages": 0,
 "format": "Poche",
 "cover": "https://www.images.hachette-livre.fr/media/imgArticle/LGFLIVREDEPOCHE/2026/9782253909651-001-X.jpeg",
-"description": "",
+"description": "«Mes parents me trouvèrent en train de croquer l'orange avec sa peau. La mine stupéfaite et obstinée, je dévorais ce fruit inconnu à la fois sucré et ",
 "rayons": [
 "Biographies / Mémoires",
 "Littérature Générale"
@@ -61351,6 +61609,7 @@
 "url": "https://www.hachette.fr/livre/le-vieux-puits-9782253909651/",
 "kind": "",
 "source": "editeur:hachette",
+"fiche": 1,
 "prix": 8.9
 },
 {
@@ -61652,27 +61911,27 @@
 "prix": 24.0
 },
 {
-"id": "ed:9782246845546",
-"title": "Mentions marginales",
+"id": "ed:9782234099999",
+"title": "Mes Majestées",
 "authors": [
-"Doan Bui"
+"Léa de La Bouralière"
 ],
-"publisher": "Grasset",
+"publisher": "Stock",
 "date": "2027-01-13",
-"isbn": "9782246845546",
+"isbn": "9782234099999",
 "pages": 0,
 "format": "Grand format - Broché",
-"cover": "https://www.images.hachette-livre.fr/media/imgArticle/GRASSETFASQUELLE/2026/9782246845546-001-X.jpeg",
-"description": "«  Il arrive qu’un romancier soit dépassé par ses personnages. Ce fut mon cas lors de l’écriture de mon premier roman : certains personnages s’étaient",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/STOCK/2026/9782234099999-001-X.jpeg",
+"description": "Maria revient après dix ans d’absence. Dans son « bout du monde », il y a sa mère qui l’attend, comme si de rien, sur le perron de la maison. Là-bas, ",
 "rayons": [
 "Romans francophones",
 "Littérature Générale"
 ],
-"url": "https://www.hachette.fr/livre/mentions-marginales-9782246845546/",
+"url": "https://www.hachette.fr/livre/mes-majestees-9782234099999/",
 "kind": "roman",
 "source": "editeur:hachette",
 "fiche": 1,
-"prix": 20.9
+"prix": 21.9
 },
 {
 "id": "ed:9782017908913",
@@ -61789,6 +62048,29 @@
 "url": "https://www.leslibraires.fr/livre/26666667-objectif-sommeil-mode-d-emploi-pour-mieux-dormir-mode-d-emploi-pour-mieux-dormir-brigitte-langevin-editions-de-mortagne",
 "lu": "2026-11-30",
 "kind": ""
+},
+{
+"id": "ed:9791028125714",
+"title": "Ode à un monde brisé",
+"authors": [
+"Suzanne Palmer"
+],
+"publisher": "Bragelonne",
+"date": "2027-01-13",
+"isbn": "9791028125714",
+"pages": 0,
+"format": "Grand format - Broché",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/BRAGELONNE/2026/9791028125714-001-X.jpeg",
+"description": "Une odyssée lumineuse de résilience dans un monde en ruine Autrice lauréate du prix Hugo Il y a quarante ans, le monde a failli disparaître. Le robot ",
+"rayons": [
+"Science-fiction",
+"Fantasy et Science-Fiction"
+],
+"url": "https://www.hachette.fr/livre/ode-un-monde-brise-9791028125714/",
+"kind": "fantasy",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 22.0
 },
 {
 "id": "ll:26787622",
@@ -61939,6 +62221,29 @@
 "url": "https://www.leslibraires.fr/livre/26810193-sourire-au-vent-agnes-ledig-albin-michel",
 "lu": "2026-11-23",
 "kind": "roman"
+},
+{
+"id": "ed:9782234112841",
+"title": "Souviens-toi de demain",
+"authors": [
+"Metin Arditi"
+],
+"publisher": "Stock",
+"date": "2027-01-13",
+"isbn": "9782234112841",
+"pages": 0,
+"format": "Grand format - Broché",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/STOCK/2026/9782234112841-001-X.jpeg",
+"description": "Peintre new-yorkais renommé, Aaron Bronstein est toujours resté sourd aux opinions et aux préoccupations de ses proches. Mais le 7 octobre 2023, lorsq",
+"rayons": [
+"Romans francophones",
+"Littérature Générale"
+],
+"url": "https://www.hachette.fr/livre/souviens-toi-de-demain-9782234112841/",
+"kind": "roman",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 20.5
 },
 {
 "id": "ed:9782344071724",
@@ -62315,24 +62620,24 @@
 },
 {
 "id": "ed:9782413093978",
-"title": "Ce vide au fond de moi - Tome 5",
+"title": "Ce vide au fond de moi T05",
 "authors": [
 "Iori Kanzaki"
 ],
-"publisher": "Delcourt/Tonkam",
+"publisher": "Delcourt",
 "date": "2027-01-14",
 "isbn": "9782413093978",
 "pages": 0,
 "format": "",
-"prix": 8.5,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/07/1018770.webp",
+"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413093978.jpg?itok=UrDmyonG",
 "description": "",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/ce+vide+au+fond+de+moi/volume-5,1018770.html",
+"url": "https://www.editions-delcourt.fr/mangas/series/serie-ce-vide-au-fond-de-moi/album-ce-vide-au-fond-de-moi-t05",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:delcourt",
+"prix": 8.5
 },
 {
 "id": "ed:9791042023249",
@@ -62811,22 +63116,22 @@
 },
 {
 "id": "ed:9782413094791",
-"title": "Strand - Tome 3",
+"title": "Strand T03",
 "authors": [],
-"publisher": "Delcourt/Tonkam",
+"publisher": "Delcourt",
 "date": "2027-01-14",
 "isbn": "9782413094791",
 "pages": 0,
 "format": "",
-"prix": 8.5,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/80/1031308.webp",
+"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413094791.jpg?itok=Qjoup_wb",
 "description": "",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/strand/volume-3,1031308.html",
+"url": "https://www.editions-delcourt.fr/mangas/series/serie-strand/album-strand-t03",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:delcourt",
+"prix": 8.5
 },
 {
 "id": "ed:9782382882009",
@@ -62933,7 +63238,7 @@
 },
 {
 "id": "ed:9782505132523",
-"title": "Basara - Tome 5 (Star Édition)",
+"title": "Basara (Star Edition) - Tome 5",
 "authors": [
 "Yumi Tamura"
 ],
@@ -62942,15 +63247,15 @@
 "isbn": "9782505132523",
 "pages": 0,
 "format": "",
-"prix": 9.25,
-"cover": "https://www.nautiljon.com/images/manga_volumes/13/06/basara_5_star_edition1041360.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505132523-couv-M300x425.jpg",
 "description": "Afin de secourir sa mère retenue prisonnière par la troupe du Roi Rouge, Sarasa et les siens se dirigent vers Kumano, le pays des dieux, caché par la forêt maléfique. Grâce à la collaboration de Nachi et Hijiri, le duo turbulent qui...",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/basara/volume-5,1041360.html",
+"url": "https://www.kana.fr/produit/basara-star-edition-t5/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 9.25
 },
 {
 "id": "ed:9782505197263",
@@ -62963,15 +63268,15 @@
 "isbn": "9782505197263",
 "pages": 0,
 "format": "",
-"prix": 7.3,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/13/c_est_de_l_amour_crois-moi_81028531.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505197263-couv-M300x425.jpg",
 "description": "Fûmin se blesse en protégeant Risa. Zen veut assumer la responsabilité de cette blessure à la place de Risa et devient l’homme à tout faire de Fûmin ?! Zen réalise que Fûmin est un rival puisqu’il est intéressé par Risa et la...",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/c-est+de+l-amour,+crois-moi+!/volume-8,1028531.html",
+"url": "https://www.kana.fr/produit/cest-de-lamour-crois-moi-t8/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 7.3
 },
 {
 "id": "ed:manganews:cache-cache",
@@ -63593,15 +63898,15 @@
 "isbn": "9782505124740",
 "pages": 0,
 "format": "",
-"prix": 8.1,
-"cover": "https://www.nautiljon.com/images/manga_volumes/11/14/serenade_pour_une_pluie_de_larmes_8954841.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505124740-couv-M300x425.jpg",
 "description": "Après plusieurs occasions manquées, Hina et Takaaki finissent enfin par s’avouer leurs sentiments. Takaaki est affecté à l’agence de Yokohama, ville où se rend secrètement Hina en compagnie de Kikunoshin afin d’enquêter sur le...",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/sérénade+pour+une+pluie+de+larmes/volume-8,954841.html",
+"url": "https://www.kana.fr/produit/serenade-pour-une-pluie-de-larmes-t8/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 8.1
 },
 {
 "id": "ed:9782488156370",
@@ -63669,6 +63974,25 @@
 "url": "https://www.leslibraires.fr/livre/26841994-voir-l-enfance-dans-tes-yeux-recit-philippe-delerm-seuil",
 "lu": "2026-11-21",
 "kind": "roman"
+},
+{
+"id": "ed:9782205218244",
+"title": "La Colère de Fantômas",
+"authors": [
+"Olivier Bocquet",
+"Julie Rocheleau"
+],
+"publisher": "Dargaud",
+"date": "2027-01-16",
+"isbn": "9782205218244",
+"pages": 0,
+"format": "",
+"cover": "https://bdi.dlpdomain.com/album/9782205218244/couv/M325x433/la-colere-de-fantomas.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.dargaud.com/bd/la-colere-de-fantomas/la-colere-de-fantomas-tome-0-la-colere-de-fantomas-integrale-complete-1",
+"kind": "bd",
+"source": "editeur:dargaud"
 },
 {
 "id": "ed:9791043312397",
@@ -65490,24 +65814,20 @@
 },
 {
 "id": "ed:9782413090205",
-"title": "Blue Box - Tome 14",
-"authors": [
-"Kôji Miura"
-],
-"publisher": "Delcourt/Tonkam",
+"title": "Blue Box T14",
+"authors": [],
+"publisher": "Delcourt",
 "date": "2027-01-21",
 "isbn": "9782413090205",
 "pages": 0,
 "format": "",
-"prix": 7.29,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/94/997749.webp",
+"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413090205.jpg?itok=jtSbHbkb",
 "description": "",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/blue+box/volume-14,997749.html",
+"rayons": [],
+"url": "https://www.editions-delcourt.fr/mangas/series/serie-blue-box/album-blue-box-t14",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:delcourt",
+"prix": 7.29
 },
 {
 "id": "ed:9782382885628",
@@ -65522,9 +65842,7 @@
 "format": "",
 "cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782382885628.jpg?itok=1dLzWi_a",
 "description": "",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.editions-delcourt.fr/kbooks/series/serie-daisy-comment-devenir-la-fiancee-du-duc/album-daisy-comment-devenir-la-fiancee-du-duc-t06",
 "kind": "bd",
 "source": "editeur:delcourt",
@@ -65573,7 +65891,7 @@
 },
 {
 "id": "ed:9782302105423",
-"title": "Dorohedoro - Tome 9 (Chaos Edition)",
+"title": "Dorohedoro T09 - Chaos Edition",
 "authors": [
 "Q Hayashida"
 ],
@@ -65582,15 +65900,14 @@
 "isbn": "9782302105423",
 "pages": 0,
 "format": "",
-"prix": 19.99,
-"cover": "https://www.nautiljon.com/images/manga_volumes/13/84/1043548.webp",
+"cover": "https://www.editions-soleil.fr/sites/default/files/styles/catalogue/public/product/9782302105423.jpg?itok=RwRrxnPb",
 "description": "",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/dorohedoro/volume-9,1043548.html",
+"rayons": [],
+"url": "https://www.editions-soleil.fr/mangas/series/serie-dorohedoro/album-dorohedoro-t09-chaos-edition",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:soleil",
+"prix": 19.99,
+"auteur_deduit": 1
 },
 {
 "id": "ed:9791035508913",
@@ -65690,8 +66007,7 @@
 "url": "https://www.editions-delcourt.fr/bd/series/serie-le-serpent-et-la-lance/album-serpent-et-la-lance-t05-edition-nb-serpent",
 "kind": "bd",
 "source": "editeur:delcourt",
-"prix": 25.5,
-"auteur_deduit": 1
+"prix": 25.5
 },
 {
 "id": "ll:26811803",
@@ -65719,91 +66035,77 @@
 },
 {
 "id": "ed:9782413090274",
-"title": "Quatre filles et une coloc - Tome 3",
-"authors": [
-"Mizoko Tsuno"
-],
-"publisher": "Delcourt/Tonkam",
+"title": "Quatre filles et une coloc T03",
+"authors": [],
+"publisher": "Delcourt",
 "date": "2027-01-21",
 "isbn": "9782413090274",
 "pages": 0,
 "format": "",
-"prix": 8.5,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/72/1028127.webp",
+"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413090274.jpg?itok=9h87CqOg",
 "description": "",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/quatre+filles+et+une+coloc/volume-3,1028127.html",
+"rayons": [],
+"url": "https://www.editions-delcourt.fr/mangas/series/serie-quatre-filles-et-une-coloc/album-quatre-filles-et-une-coloc-t03",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:delcourt",
+"prix": 8.5
 },
 {
 "id": "ed:9782413096450",
-"title": "Rohan Kishibe - Tome 3",
-"authors": [
-"Hirohiko Araki"
-],
-"publisher": "Tonkam",
+"title": "Rohan Kishibe T03",
+"authors": [],
+"publisher": "Delcourt",
 "date": "2027-01-21",
 "isbn": "9782413096450",
 "pages": 0,
 "format": "",
-"prix": 7.29,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/60/rohan_kishibe_31019406.webp",
+"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413096450.jpg?itok=KWa2yBT0",
 "description": "",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/rohan+kishibe/volume-3,1019406.html",
+"rayons": [],
+"url": "https://www.editions-delcourt.fr/mangas/series/serie-jojo-s-rohan-kishibe/album-rohan-kishibe-t03",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:delcourt",
+"prix": 7.29
 },
 {
 "id": "ed:9782413097679",
-"title": "Sorcière d'un autre monde - Tome 9",
+"title": "Sorcière d'un autre monde T09",
 "authors": [
 "Tail Yuzuhara"
 ],
-"publisher": "Delcourt/Tonkam",
+"publisher": "Delcourt",
 "date": "2027-01-21",
 "isbn": "9782413097679",
 "pages": 0,
 "format": "",
-"prix": 8.5,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/40/1031704.webp",
+"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413097679.jpg?itok=_6oAFpP_",
 "description": "",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/sorcière+d-un+autre+monde/volume-9,1031704.html",
+"rayons": [],
+"url": "https://www.editions-delcourt.fr/mangas/series/serie-sorciere-d-un-autre-monde/album-sorciere-d-un-autre-monde-t09",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:delcourt",
+"prix": 8.5
 },
 {
 "id": "ed:9782413090021",
-"title": "Spring Storm and Monster - Tome 3",
-"authors": [
-"Mitsubachi Miyuki"
-],
-"publisher": "Delcourt/Tonkam",
+"title": "Spring Storm and Monster T03",
+"authors": [],
+"publisher": "Delcourt",
 "date": "2027-01-21",
 "isbn": "9782413090021",
 "pages": 0,
 "format": "",
-"prix": 7.29,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/53/988335.webp",
+"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413090021.jpg?itok=9Lvq0UfT",
 "description": "",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/spring+storm+and+monster/volume-3,988335.html",
+"rayons": [],
+"url": "https://www.editions-delcourt.fr/mangas/series/serie-spring-storm-and-monster/album-spring-storm-and-monster-t03",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:delcourt",
+"prix": 7.29
 },
 {
 "id": "ed:9782302109100",
-"title": "Super Ball Girls - Tome 6",
+"title": "Super Ball Girls T06",
 "authors": [
 "Muneyuki Kaneshiro"
 ],
@@ -65812,15 +66114,13 @@
 "isbn": "9782302109100",
 "pages": 0,
 "format": "",
-"prix": 8.5,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/05/1023350.webp",
+"cover": "https://www.editions-soleil.fr/sites/default/files/styles/catalogue/public/product/9782302109100.jpg?itok=7GsGaSPT",
 "description": "",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/super+ball+girls/volume-6,1023350.html",
+"rayons": [],
+"url": "https://www.editions-soleil.fr/mangas/series/serie-super-ball-girls/album-super-ball-girls-t06",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:soleil",
+"prix": 8.5
 },
 {
 "id": "ed:9782382884713",
@@ -65835,9 +66135,7 @@
 "format": "",
 "cover": "https://www.editions-delcourt.fr/themes/custom/delcourt/assets/images/icons/warning.svg",
 "description": "",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.editions-delcourt.fr",
 "kind": "bd",
 "source": "editeur:delcourt",
@@ -66002,15 +66300,14 @@
 "isbn": "9782505127628",
 "pages": 0,
 "format": "",
-"prix": 8.1,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/84/crows_91013148.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505127628-couv-M300x425.jpg",
 "description": "",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/crows/volume-9,1013148.html",
+"rayons": [],
+"url": "https://www.kana.fr/produit/crows-t9/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 8.1,
+"auteur_deduit": 1
 },
 {
 "id": "ed:manganews:entre-les-mains-de-taichi-vol-5",
@@ -66092,6 +66389,30 @@
 "kind": "",
 "source": "editeur:seuil",
 "prix": 18.9
+},
+{
+"id": "ll:26823189",
+"title": "Jean-Blaise, président",
+"authors": [
+"Emilie BORÉ"
+],
+"publisher": "La Joie de Lire",
+"date": "2027-01-22",
+"isbn": "9782889860869",
+"pages": 72,
+"format": "Relié",
+"prix": 15.9,
+"cover": "https://leslibraires.b-cdn.net/lrfXxYLaN1o0FPks6Sfova7AkfmnY3K6fwSjPQAa9pQ/s:800:800/MTc3MzgyMDQ.webp",
+"description": "Jean-Blaise est un papa poule comblé jusqu’au jour où son village tremble sous une menace… Pour défendre les siens, notre chat qui se prenait pour un oiseau se sent repousser des ailes !",
+"rayons": [
+"Jeunesse",
+"Livres illustrés (+ de 3 ans)",
+"Premières histoires",
+"Jean-Blaise, président"
+],
+"url": "https://www.leslibraires.fr/livre/26823189-jean-blaise-president-emilie-bore-la-joie-de-lire",
+"lu": "2026-12-04",
+"kind": "jeunesse"
 },
 {
 "id": "ed:9782385035365",
@@ -66426,48 +66747,40 @@
 {
 "id": "ed:9782505119692",
 "title": "Pippira Note - Tome 2",
-"authors": [
-"Fumiyo Kôno"
-],
+"authors": [],
 "publisher": "Kana",
 "date": "2027-01-22",
 "isbn": "9782505119692",
 "pages": 0,
 "format": "",
-"prix": 12.95,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/59/pippira_note_21031695.webp",
-"description": "Kimiko et Pippira font la connaissance d’un nouvel ami : un canari recueilli par Tsunayoshi de l’animalerie Kanda. À travers les oiseaux, c’est un amour naissant qui éclôt entre Kimiko et Tsunayoshi, mais portera-t-il ses fruits ?",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/pippira+note/volume-2,1031695.html",
+"cover": "https://bdi.dlpdomain.com/album/9782505119692-couv-M300x425.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.kana.fr/produit/pippira-note-tome-2/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 12.95
 },
 {
 "id": "ed:9782505197089",
-"title": "REAL - Tome 17",
-"authors": [
-"Takehiko Inoue"
-],
+"title": "Real - Tome 17",
+"authors": [],
 "publisher": "Kana",
 "date": "2027-01-22",
 "isbn": "9782505197089",
 "pages": 0,
 "format": "",
-"prix": 9.25,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/64/real_171034346.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505197089-couv-M300x425.jpg",
 "description": "",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/real/volume-17,1034346.html",
+"rayons": [],
+"url": "https://www.kana.fr/produit/real-t17/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 9.25
 },
 {
 "id": "ed:9782505143321",
-"title": "Slam Dunk - Tome 18 (Édition Deluxe)",
+"title": "Slam Dunk deluxe - Tome 18",
 "authors": [
 "Takehiko Inoue"
 ],
@@ -66476,15 +66789,14 @@
 "isbn": "9782505143321",
 "pages": 0,
 "format": "",
-"prix": 14.25,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/84/slam_dunk_18_edition_deluxe974348.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505143321-couv-M300x425.jpg",
 "description": "",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/slam+dunk/volume-18,974348.html",
+"rayons": [],
+"url": "https://www.kana.fr/produit/slam-dunk-deluxe-t18/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 14.25,
+"auteur_deduit": 1
 },
 {
 "id": "ed:9782385033071",
@@ -66635,23 +66947,19 @@
 {
 "id": "ed:9782505144755",
 "title": "The Strange House - Tome 6",
-"authors": [
-"Uketsu"
-],
+"authors": [],
 "publisher": "Kana",
 "date": "2027-01-22",
 "isbn": "9782505144755",
 "pages": 0,
 "format": "",
-"prix": 8.1,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/45/the_strange_house_61028754.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505144755-couv-M300x425.jpg",
 "description": "",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/the+strange+house/volume-6,1028754.html",
+"rayons": [],
+"url": "https://www.kana.fr/produit/the-strange-house-t6/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 8.1
 },
 {
 "id": "ed:9782386586293",
@@ -68033,15 +68341,14 @@
 "isbn": "9782505130727",
 "pages": 0,
 "format": "",
-"prix": 8.5,
-"cover": "https://www.nautiljon.com/images/manga_volumes/13/79/dong-hua-chun_barbershop_31040797.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505130727-couv-M300x425.jpg",
 "description": "",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/dong-hua-chun+barbershop/volume-3,1040797.html",
+"rayons": [],
+"url": "https://www.kana.fr/produit/dong-hua-chun-barbershop-t3/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 8.5,
+"auteur_deduit": 1
 },
 {
 "id": "ed:9782021573237",
@@ -68075,9 +68382,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505141914-couv-M300x425.jpg",
 "description": "The Hedgehog suit le quotidien d’un adolescent turbulent placé en foyer d’accueil après avoir commis des vols. Luttant pour essayer de s’intégrer malgré les clichés dont il est victime, ce jeune homme d’abord impétueux...",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/the-hedgehog/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -68145,24 +68450,19 @@
 {
 "id": "ed:9782505132479",
 "title": "Les Héros",
-"authors": [
-"Inio Asano"
-],
+"authors": [],
 "publisher": "Kana",
 "date": "2027-01-29",
 "isbn": "9782505132479",
 "pages": 0,
 "format": "",
-"prix": 13.25,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/37/les_heros_1996173.webp",
-"description": "Un groupe de héros vient de vaincre le « darkness », une entité maléfique inconnue qui menaçait le monde. Mais, en pensant retourner à leur quotidien paisible, des tensions éclatent au sein du groupe des héros et font voler en...",
-"rayons": [
-"Manga",
-"One-shot"
-],
-"url": "https://www.nautiljon.com/mangas/les+héros/volume-1,996173.html",
+"cover": "https://bdi.dlpdomain.com/album/9782505132479-couv-M300x425.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.kana.fr/produit/yuusha-tachi/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 13.25
 },
 {
 "id": "ed:9782808703895",
@@ -68297,27 +68597,23 @@
 {
 "id": "ed:9782505140443",
 "title": "The Elusive Samurai - Tome 21",
-"authors": [
-"Yûsei Matsui"
-],
+"authors": [],
 "publisher": "Kana",
 "date": "2027-01-29",
 "isbn": "9782505140443",
 "pages": 0,
 "format": "",
-"prix": 7.3,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/32/the_elusive_samurai_211021523.webp",
+"cover": "https://bdi.dlpdomain.com/album/9782505140443-couv-M300x425.jpg",
 "description": "",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/the+elusive+samurai/volume-21,1021523.html",
+"rayons": [],
+"url": "https://www.kana.fr/produit/the-elusive-samurai-t21/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 7.3
 },
 {
 "id": "ed:9782505143079",
-"title": "Yu-Gi-Oh! - Tome 4 (Édition Millénium)",
+"title": "Yu-Gi-Oh! – Édition Millénium - Tome 4",
 "authors": [
 "Kazuki Takahashi"
 ],
@@ -68326,15 +68622,14 @@
 "isbn": "9782505143079",
 "pages": 0,
 "format": "",
-"prix": 13.95,
-"cover": "https://www.nautiljon.com/images/manga_volumes/00/87/yu-gi-oh_4_edition_millenium5478.webp",
-"description": "Après avoir essuyé une défaite écrasante face à Yûgi à Magic & Wizards, Kaiba lance le “DEATH-T” pour prendre sa revanche ! Afin de sauver Sugoroku, retenu en otage, Yûgi décide d’y participer. Parviendra-t-il à venir...",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/yu-gi-oh!/volume-4,5478.html",
+"cover": "https://bdi.dlpdomain.com/album/9782505143079-couv-M300x425.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.kana.fr/produit/yu-gi-oh-edition-millenium-t4/",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:kana",
+"prix": 13.95,
+"auteur_deduit": 1
 },
 {
 "id": "ed:9782702196274",
@@ -70630,9 +70925,7 @@
 "format": "",
 "cover": "",
 "description": "",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.casterman.com/Bande-dessinee/Catalogue/sukima-4/9782203303911",
 "kind": "bd",
 "source": "editeur:casterman"
@@ -70899,6 +71192,42 @@
 "source": "editeur:nautiljon"
 },
 {
+"id": "ed:9782810211739",
+"title": "À nous deux !",
+"authors": [],
+"publisher": "Rue de Sèvres",
+"date": "2027-02-03",
+"isbn": "9782810211739",
+"pages": 0,
+"format": "",
+"cover": "https://medias.edl.li/gecko/couv/prod/9782810211739_C.jpg",
+"description": "",
+"rayons": [],
+"url": "https://www.editions-ruedesevres.fr/A-nous-deux",
+"kind": "bd",
+"source": "editeur:ruedesevres",
+"prix": 18.0
+},
+{
+"id": "ed:9782413098423",
+"title": "Blood and Thunder T02",
+"authors": [
+"Robert Kirkman"
+],
+"publisher": "Delcourt",
+"date": "2027-02-04",
+"isbn": "9782413098423",
+"pages": 0,
+"format": "",
+"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413098423.jpg?itok=xR5gxI83",
+"description": "",
+"rayons": [],
+"url": "https://www.editions-delcourt.fr/comics/series/serie-blood-and-thunder/album-blood-and-thunder-t02",
+"kind": "bd",
+"source": "editeur:delcourt",
+"prix": 17.95
+},
+{
 "id": "ed:9791032725061",
 "title": "Ceska - Tome 1",
 "authors": [
@@ -70918,6 +71247,25 @@
 "url": "https://www.nautiljon.com/mangas/ceska/volume-1,1008879.html",
 "kind": "bd",
 "source": "editeur:nautiljon"
+},
+{
+"id": "ed:9782413094487",
+"title": "Down with the System",
+"authors": [
+"Jean-Christophe Camus"
+],
+"publisher": "Delcourt",
+"date": "2027-02-04",
+"isbn": "9782413094487",
+"pages": 0,
+"format": "",
+"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413094487.jpg?itok=Ri2XKDPQ",
+"description": "",
+"rayons": [],
+"url": "https://www.editions-delcourt.fr/bd/series/serie-down-system/album-down-system",
+"kind": "bd",
+"source": "editeur:delcourt",
+"prix": 25.95
 },
 {
 "id": "ed:9782372879927",
@@ -70981,26 +71329,40 @@
 "source": "editeur:nautiljon"
 },
 {
-"id": "ed:9782413090281",
-"title": "Le Jeu de la Mort - Tome 19",
+"id": "ed:9782413100102",
+"title": "La Marque Jacobs",
 "authors": [
-"Sora",
-"Sora Mizuki"
+"Rodolphe"
 ],
-"publisher": "Delcourt/Tonkam",
+"publisher": "Delcourt",
+"date": "2027-02-04",
+"isbn": "9782413100102",
+"pages": 0,
+"format": "",
+"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413100102.jpg?itok=YyCeOuOY",
+"description": "",
+"rayons": [],
+"url": "https://www.editions-delcourt.fr/bd/series/serie-la-marque-jacobs/album-la-marque-jacobs-0",
+"kind": "bd",
+"source": "editeur:delcourt",
+"prix": 17.95
+},
+{
+"id": "ed:9782413090281",
+"title": "Le Jeu de la mort T19",
+"authors": [],
+"publisher": "Delcourt",
 "date": "2027-02-04",
 "isbn": "9782413090281",
 "pages": 0,
 "format": "",
-"prix": 7.29,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/67/999476.webp",
+"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413090281.jpg?itok=KKS5YrNS",
 "description": "",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/le+jeu+de+la+mort/volume-19,999476.html",
+"rayons": [],
+"url": "https://www.editions-delcourt.fr/mangas/series/serie-le-jeu-de-la-mort/album-le-jeu-de-la-mort-t19",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:delcourt",
+"prix": 7.29
 },
 {
 "id": "ll:26897684",
@@ -71025,6 +71387,23 @@
 "url": "https://www.leslibraires.fr/livre/26897684-le-chagrin-de-la-republique-rachid-benzine-julliard",
 "lu": "2026-11-20",
 "kind": ""
+},
+{
+"id": "ed:9782413093435",
+"title": "Les Antres T03 - Octave",
+"authors": [],
+"publisher": "Delcourt",
+"date": "2027-02-04",
+"isbn": "9782413093435",
+"pages": 0,
+"format": "",
+"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413093435.jpg?itok=GAWzsylY",
+"description": "",
+"rayons": [],
+"url": "https://www.editions-delcourt.fr/bd/series/serie-les-antres/album-les-antres-t03-octave",
+"kind": "bd",
+"source": "editeur:delcourt",
+"prix": 15.95
 },
 {
 "id": "ll:26675786",
@@ -71075,6 +71454,23 @@
 "kind": ""
 },
 {
+"id": "ed:9782413091868",
+"title": "MAGA et la cour du roi Trump - Enquête au coeur de l'empire du chaos",
+"authors": [],
+"publisher": "Delcourt",
+"date": "2027-02-04",
+"isbn": "9782413091868",
+"pages": 0,
+"format": "",
+"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413091868.jpg?itok=g9BuWQTq",
+"description": "",
+"rayons": [],
+"url": "https://www.editions-delcourt.fr/bd/series/serie-maga-et-la-cour-du-roi-trump/album-maga-et-la-cour-du-roi-trump-enquete-au-coeur-de-l-empire-d",
+"kind": "bd",
+"source": "editeur:delcourt",
+"prix": 27.95
+},
+{
 "id": "ed:9791035510152",
 "title": "Mechanical Marie - Tome 1",
 "authors": [],
@@ -71095,22 +71491,22 @@
 },
 {
 "id": "ed:9782413083849",
-"title": "Minami Nanami - Tome 1",
-"authors": [],
-"publisher": "Delcourt/Tonkam",
+"title": "Minami Nanami T01",
+"authors": [
+"Yaku Yuki"
+],
+"publisher": "Delcourt",
 "date": "2027-02-04",
 "isbn": "9782413083849",
 "pages": 0,
 "format": "",
-"prix": 8.5,
-"cover": "https://www.nautiljon.com/images/manga_volumes/11/02/945820.webp",
+"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413083849.jpg?itok=XbQwm0y_",
 "description": "",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/minami+nanami/volume-1,945820.html",
+"rayons": [],
+"url": "https://www.editions-delcourt.fr/mangas/series/serie-minami-nanami/album-minami-nanami-t01",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:delcourt",
+"prix": 8.5
 },
 {
 "id": "ll:26899155",
@@ -71206,109 +71602,150 @@
 "kind": ""
 },
 {
-"id": "ed:9782413094258",
-"title": "Switch Girl - Tome 2 (Édition Double)",
+"id": "ed:9782413096733",
+"title": "Romance mécanique à la Maison-Blanche",
 "authors": [
-"Natsumi Aida"
+"Chip Zdarsky"
 ],
-"publisher": "Delcourt/Tonkam",
+"publisher": "Delcourt",
+"date": "2027-02-04",
+"isbn": "9782413096733",
+"pages": 0,
+"format": "",
+"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413096733.jpg?itok=nKHXdCR6",
+"description": "",
+"rayons": [],
+"url": "https://www.editions-delcourt.fr/comics/series/serie-romance-mecanique-la-maison-blanche/album-romance-mecanique-la-maison-blanche",
+"kind": "bd",
+"source": "editeur:delcourt",
+"prix": 24.5
+},
+{
+"id": "ed:delcourt:album-romance-mecanique-la-maison-blanche-edition-speciale-comic-shops-assemble",
+"title": "Romance mécanique à la Maison-Blanche - Édition Spéciale Comic Shops Assemble",
+"authors": [],
+"publisher": "Delcourt",
+"date": "2027-02-04",
+"isbn": "",
+"pages": 0,
+"format": "",
+"cover": "",
+"description": "",
+"rayons": [],
+"url": "https://www.editions-delcourt.fr/comics/series/serie-romance-mecanique-la-maison-blanche/album-romance-mecanique-la-maison-blanche-edition-speciale-comic-shops-assemble",
+"kind": "bd",
+"source": "editeur:delcourt",
+"prix": 25.95
+},
+{
+"id": "ed:9782413094258",
+"title": "Switch Girl !! Édition Double T02",
+"authors": [],
+"publisher": "Delcourt",
 "date": "2027-02-04",
 "isbn": "9782413094258",
 "pages": 0,
 "format": "",
-"prix": 15.99,
-"cover": "https://www.nautiljon.com/images/manga_volumes/13/35/1043253.webp",
+"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413094258.jpg?itok=mYaSvNyn",
 "description": "",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/switch+girl/volume-2,1043253.html",
+"rayons": [],
+"url": "https://www.editions-delcourt.fr/mangas/series/serie-switch-girl/album-switch-girl-edition-double-t02",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:delcourt",
+"prix": 15.99
 },
 {
 "id": "ed:9782413090069",
-"title": "The Dark History of the Reincarnated Villainess - Tome 2",
-"authors": [
-"Akiharu Tôka"
-],
-"publisher": "Delcourt/Tonkam",
+"title": "The Dark History of the Reincarnated Villainess T02",
+"authors": [],
+"publisher": "Delcourt",
 "date": "2027-02-04",
 "isbn": "9782413090069",
 "pages": 0,
 "format": "",
-"prix": 0,
-"cover": "https://www.nautiljon.com/images/manga_volumes/00/25/47652.webp",
+"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413090069.jpg?itok=1ZCLJBkQ",
 "description": "",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/the+dark+history+of+the+reincarnated+villainess/volume-2,47652.html",
+"rayons": [],
+"url": "https://www.editions-delcourt.fr/mangas/series/serie-dark-history-reincarnated-villainess/album-dark-history-reincarnated-villainess-t02",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:delcourt",
+"prix": 8.5
 },
 {
 "id": "ed:9782413097754",
-"title": "The Second Chance of the Villainess - Tome 5",
+"title": "The Second Chance of the Villainess T05",
 "authors": [
 "Mitsuki Hayama"
 ],
-"publisher": "Delcourt/Tonkam",
+"publisher": "Delcourt",
 "date": "2027-02-04",
 "isbn": "9782413097754",
 "pages": 0,
 "format": "",
-"prix": 8.5,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/81/the_second_chance_of_the_villainess_51025718.webp",
+"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413097754.jpg?itok=SsLg8rbW",
 "description": "",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/the+second+chance+of+the+villainess/volume-5,1025718.html",
+"rayons": [],
+"url": "https://www.editions-delcourt.fr/mangas/series/serie-second-chance-villainess/album-second-chance-villainess-t05",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:delcourt",
+"prix": 8.5
 },
 {
 "id": "ed:9782413082873",
-"title": "Tomozaki-kun est un loser ! - Tome 6",
+"title": "Tomozaki-kun est un loser ! T06 - Bottom-Tier Character Tomozaki",
 "authors": [
-"Yûki Yaku"
+"Yaku Yuki"
 ],
-"publisher": "Delcourt/Tonkam",
+"publisher": "Delcourt",
 "date": "2027-02-04",
 "isbn": "9782413082873",
 "pages": 0,
 "format": "",
-"prix": 8.5,
-"cover": "https://www.nautiljon.com/images/manga_volumes/11/17/950271.webp",
+"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413082873.jpg?itok=i5aYA1mb",
 "description": "",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/tomozaki-kun+est+un+loser+!/volume-6,950271.html",
+"rayons": [],
+"url": "https://www.editions-delcourt.fr/mangas/series/serie-tomozaki-kun-est-un-loser/album-tomozaki-kun-est-un-loser-t06-bottom-tier-character-tomozaki",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:delcourt",
+"prix": 8.5
 },
 {
 "id": "ed:9782413083993",
-"title": "Trigun Maximum - Tome 5",
+"title": "Trigun Maximum Perfect Edition T05",
 "authors": [
 "Yasuhiro Nightow"
 ],
-"publisher": "Delcourt/Tonkam",
+"publisher": "Delcourt",
 "date": "2027-02-04",
 "isbn": "9782413083993",
 "pages": 0,
 "format": "",
-"prix": 15.99,
-"cover": "https://www.nautiljon.com/images/manga_volumes/12/20/trigun_maximum_5_reedition_perfect1037902.webp",
+"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413083993.jpg?itok=cEZBmW6g",
 "description": "",
-"rayons": [
-"Manga"
-],
-"url": "https://www.nautiljon.com/mangas/trigun+maximum/volume-5,1037902.html",
+"rayons": [],
+"url": "https://www.editions-delcourt.fr/mangas/series/serie-trigun-maximum/album-trigun-maximum-perfect-edition-t05",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:delcourt",
+"prix": 15.99
+},
+{
+"id": "ed:9782382883983",
+"title": "When the Villainess is in Love T01",
+"authors": [
+"Gwijo Seo"
+],
+"publisher": "Delcourt",
+"date": "2027-02-04",
+"isbn": "9782382883983",
+"pages": 0,
+"format": "",
+"cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782382883983.jpg?itok=S_SRMpTJ",
+"description": "",
+"rayons": [],
+"url": "https://www.editions-delcourt.fr/kbooks/series/serie-when-villainess-love/album-when-villainess-love-t01",
+"kind": "bd",
+"source": "editeur:delcourt",
+"prix": 14.95
 },
 {
 "id": "ed:9782505128632",
@@ -78410,7 +78847,7 @@
 },
 {
 "id": "ed:9782344076835",
-"title": "1, 2, 3 noisettes",
+"title": "2, 3 noisettes",
 "authors": [
 "Bia Melo"
 ],
@@ -80923,7 +81360,9 @@
 {
 "id": "ed:9782385694364",
 "title": "Lady Kitty - J'ai été transformée en chat - Tome 2",
-"authors": [],
+"authors": [
+"Ema Okadachi"
+],
 "publisher": "Akata",
 "date": "2027-04-07",
 "isbn": "9782385694364",
@@ -80937,7 +81376,8 @@
 ],
 "url": "https://www.nautiljon.com/mangas/lady+kitty+-+j-ai+été+transformée+en+chat/volume-2,1039670.html",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:nautiljon",
+"auteur_deduit": 1
 },
 {
 "id": "ed:9782384961573",
