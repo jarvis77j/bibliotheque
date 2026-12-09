@@ -1,22 +1,12 @@
 {
 "source": "leslibraires.fr",
-"updated": "2026-12-09T03:05Z",
+"updated": "2026-12-09T16:53Z",
 "stats": {
 "precommandes": [
 12,
 12,
 12,
-12,
-12,
-12,
-12,
-12,
-12,
-12,
-12,
-12,
-3,
-12
+-1
 ],
 "nouveautes": [
 12,
@@ -24,16 +14,7 @@
 12,
 12,
 12,
-12,
-12,
-12,
-12,
-12,
-12,
-12,
-12,
-3,
-12
+0
 ],
 "rayons": {
 "romance": "/dossiers/nouveautes-25-821432/",
@@ -42,150 +23,150 @@
 "ya": "/dossiers/nouveautes-25-746338/",
 "bd": "/dossiers/nouveautes-25-113870/",
 "roman": "/dossiers/nouveautes-25-113534/",
-"jeunesse": "/dossiers/nouveautes-25-113821/"
+"jeunesse": "introuvable"
 },
-"uniques": 147,
+"uniques": 36,
 "libraire": {
-"pages_listes": 75,
-"echecs": 0,
-"secondes_listes": 391,
-"pages": 137,
-"reprises": 2,
-"fiches_lues": 62,
-"secondes": 701,
+"pages_listes": 40,
+"echecs": 7,
+"secondes_listes": 367,
+"pages": 48,
+"reprises": 18,
+"fiches_lues": 8,
+"secondes": 428,
 "statut": "ok"
 },
 "suivi": {
 "hachette": {
-"dernier_essai": "2026-12-09T02:46Z",
+"dernier_essai": "2026-12-09T16:41Z",
 "secondes_complet": 278,
 "dernier_complet": "2026-12-09T02:46Z",
 "echecs": 0,
-"secondes_proche": 67,
-"dernier_proche": "2026-12-08T16:52Z"
+"secondes_proche": 74,
+"dernier_proche": "2026-12-09T16:41Z"
 },
 "glenat": {
-"dernier_essai": "2026-12-09T02:46Z",
+"dernier_essai": "2026-12-09T16:41Z",
 "secondes_complet": 63,
 "dernier_complet": "2026-12-09T02:46Z",
 "echecs": 0,
-"secondes_proche": 32,
-"dernier_proche": "2026-12-08T16:52Z"
+"secondes_proche": 33,
+"dernier_proche": "2026-12-09T16:41Z"
 },
 "seuil": {
-"dernier_essai": "2026-12-09T02:46Z",
+"dernier_essai": "2026-12-09T16:41Z",
 "secondes_complet": 47,
 "dernier_complet": "2026-12-09T02:46Z",
 "echecs": 0,
-"secondes_proche": 13,
-"dernier_proche": "2026-12-08T16:52Z"
+"secondes_proche": 17,
+"dernier_proche": "2026-12-09T16:41Z"
 },
 "src_manga": {
-"dernier_essai": "2026-12-09T02:46Z",
+"dernier_essai": "2026-12-09T16:41Z",
 "secondes_complet": 248,
 "dernier_complet": "2026-12-09T02:46Z",
 "echecs": 0,
 "secondes_proche": 120,
-"dernier_proche": "2026-12-08T16:52Z"
+"dernier_proche": "2026-12-09T16:41Z"
 },
 "src_bd": {
-"dernier_essai": "2026-12-09T02:46Z",
-"secondes_complet": 107,
+"dernier_essai": "2026-12-09T16:41Z",
+"secondes_complet": 140,
 "dernier_complet": "2026-10-27T14:37Z",
-"echecs": 138,
+"echecs": 139,
 "secondes_proche": 94,
 "dernier_proche": "2026-10-27T07:51Z"
 },
 "src_generale": {
-"dernier_essai": "2026-12-09T02:46Z",
+"dernier_essai": "2026-12-09T16:41Z",
 "secondes_complet": 206,
 "echecs": 0,
 "dernier_complet": "2026-12-09T02:46Z",
-"secondes_proche": 213,
-"dernier_proche": "2026-12-08T16:52Z"
+"secondes_proche": 198,
+"dernier_proche": "2026-12-09T16:41Z"
 }
 },
 "plan": [
-"src_bd:complet",
-"hachette:complet",
-"glenat:complet",
-"seuil:complet",
-"src_manga:complet",
-"src_generale:complet"
+"hachette:proche",
+"glenat:proche",
+"seuil:proche",
+"src_manga:proche",
+"src_generale:proche",
+"src_bd:complet"
 ],
 "editeurs": {
 "hachette": {
-"pages": 93,
-"livres": 1062,
-"secondes": 278,
+"pages": 25,
+"livres": 259,
+"secondes": 74,
 "erreurs": 0,
 "statut": "ok",
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-13"
+"proche",
+"2026-11-25",
+"2027-01-23"
 ],
-"le": "2026-12-09T03:05Z"
+"le": "2026-12-09T16:53Z"
 },
 "glenat": {
-"pages": 21,
-"livres": 288,
-"secondes": 63,
+"pages": 11,
+"livres": 50,
+"secondes": 33,
 "erreurs": 0,
 "statut": "ok",
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-13"
+"proche",
+"2026-11-25",
+"2027-01-23"
 ],
-"le": "2026-12-09T03:05Z"
+"le": "2026-12-09T16:53Z"
 },
 "seuil": {
-"pages": 9,
-"livres": 91,
-"secondes": 47,
+"pages": 5,
+"livres": 23,
+"secondes": 17,
 "erreurs": 0,
 "statut": "ok",
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-13"
+"proche",
+"2026-11-25",
+"2027-01-23"
 ],
-"le": "2026-12-09T03:05Z"
+"le": "2026-12-09T16:53Z"
 },
 "nautiljon": {
-"pages": 9,
-"livres": 1464,
-"secondes": 25,
+"pages": 3,
+"livres": 452,
+"secondes": 9,
 "erreurs": 0,
 "statut": "ok",
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-13"
+"proche",
+"2026-11-25",
+"2027-01-23"
 ],
-"le": "2026-12-09T03:05Z"
+"le": "2026-12-09T16:53Z"
 },
 "manganews": {
-"pages": 74,
-"livres": 183,
-"completes": 1172,
-"ecartes": 3,
-"lus": 1358,
-"secondes": 223,
+"pages": 37,
+"livres": 49,
+"completes": 395,
+"ecartes": 1,
+"lus": 445,
+"secondes": 111,
 "erreurs": 0,
 "statut": "ok",
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-13"
+"proche",
+"2026-11-25",
+"2027-01-23"
 ],
-"le": "2026-12-09T03:05Z"
+"le": "2026-12-09T16:53Z"
 },
 "bdgest": {
 "pages": 10,
 "livres": 0,
-"secondes": 27,
+"secondes": 29,
 "erreurs": 10,
 "rapproches": 0,
 "statut": "erreur",
@@ -194,12 +175,12 @@
 "2026-10-01",
 "2027-06-13"
 ],
-"le": "2026-12-09T03:05Z"
+"le": "2026-12-09T16:53Z"
 },
 "dargaud": {
 "pages": 5,
 "livres": 6,
-"secondes": 15,
+"secondes": 16,
 "erreurs": 0,
 "statut": "ok",
 "fenetre": [
@@ -207,12 +188,12 @@
 "2026-10-01",
 "2027-06-13"
 ],
-"le": "2026-12-09T03:05Z"
+"le": "2026-12-09T16:53Z"
 },
 "delcourt": {
 "pages": 8,
 "livres": 72,
-"secondes": 26,
+"secondes": 24,
 "erreurs": 0,
 "statut": "ok",
 "fenetre": [
@@ -220,7 +201,7 @@
 "2026-10-01",
 "2027-06-13"
 ],
-"le": "2026-12-09T03:05Z"
+"le": "2026-12-09T16:53Z"
 },
 "soleil": {
 "pages": 5,
@@ -233,12 +214,25 @@
 "2026-10-01",
 "2027-06-13"
 ],
-"le": "2026-12-09T03:05Z"
+"le": "2026-12-09T16:53Z"
 },
 "lombard": {
-"pages": 2,
-"livres": 29,
-"secondes": 5,
+"pages": 1,
+"livres": 0,
+"secondes": 24,
+"erreurs": 0,
+"statut": "vide",
+"fenetre": [
+"complet",
+"2026-10-01",
+"2027-06-13"
+],
+"le": "2026-12-09T16:53Z"
+},
+"kana": {
+"pages": 8,
+"livres": 108,
+"secondes": 23,
 "erreurs": 0,
 "statut": "ok",
 "fenetre": [
@@ -246,63 +240,46 @@
 "2026-10-01",
 "2027-06-13"
 ],
-"le": "2026-12-09T03:05Z"
-},
-"kana": {
-"pages": 6,
-"livres": 92,
-"secondes": 18,
-"erreurs": 0,
-"incomplet": true,
-"statut": "incomplet",
-"fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-13"
-],
-"le": "2026-12-09T03:05Z"
+"le": "2026-12-09T16:53Z"
 },
 "casterman": {
-"pages": 0,
-"livres": 0,
-"secondes": 0,
+"pages": 1,
+"livres": 30,
+"secondes": 3,
 "erreurs": 0,
-"incomplet": true,
-"statut": "incomplet",
+"statut": "ok",
 "fenetre": [
 "complet",
 "2026-10-01",
 "2027-06-13"
 ],
-"le": "2026-12-09T03:05Z"
+"le": "2026-12-09T16:53Z"
 },
 "ruedesevres": {
-"pages": 0,
-"livres": 0,
-"secondes": 0,
+"pages": 1,
+"livres": 8,
+"secondes": 3,
 "erreurs": 0,
-"incomplet": true,
-"statut": "incomplet",
+"statut": "ok",
 "fenetre": [
 "complet",
 "2026-10-01",
 "2027-06-13"
 ],
-"le": "2026-12-09T03:05Z"
+"le": "2026-12-09T16:53Z"
 },
 "dupuis": {
-"pages": 0,
+"pages": 1,
 "livres": 0,
-"secondes": 0,
+"secondes": 4,
 "erreurs": 0,
-"incomplet": true,
-"statut": "incomplet",
+"statut": "vide",
 "fenetre": [
 "complet",
 "2026-10-01",
 "2027-06-13"
 ],
-"le": "2026-12-09T03:05Z"
+"le": "2026-12-09T16:53Z"
 },
 "bedetheque": {
 "pages": 0,
@@ -316,7 +293,7 @@
 "2026-10-01",
 "2027-06-13"
 ],
-"le": "2026-12-09T03:05Z"
+"le": "2026-12-09T16:53Z"
 },
 "michellafon": {
 "pages": 39,
@@ -325,24 +302,24 @@
 "erreurs": 0,
 "statut": "vide",
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-13"
+"proche",
+"2026-11-25",
+"2027-01-23"
 ],
-"le": "2026-12-09T03:05Z"
+"le": "2026-12-09T16:53Z"
 },
 "jailu": {
 "pages": 1,
-"livres": 0,
-"secondes": 1,
+"livres": 5,
+"secondes": 4,
 "erreurs": 0,
-"statut": "vide",
+"statut": "ok",
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-13"
+"proche",
+"2026-11-25",
+"2027-01-23"
 ],
-"le": "2026-12-09T03:05Z"
+"le": "2026-12-09T16:53Z"
 },
 "bragelonne": {
 "pages": 1,
@@ -351,76 +328,76 @@
 "erreurs": 0,
 "statut": "vide",
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-13"
+"proche",
+"2026-11-25",
+"2027-01-23"
 ],
-"le": "2026-12-09T03:05Z"
+"le": "2026-12-09T16:53Z"
 },
 "albinmichel": {
-"pages": 6,
-"livres": 86,
-"secondes": 19,
+"pages": 3,
+"livres": 33,
+"secondes": 10,
 "erreurs": 0,
 "statut": "ok",
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-13"
+"proche",
+"2026-11-25",
+"2027-01-23"
 ],
-"le": "2026-12-09T03:05Z"
+"le": "2026-12-09T16:53Z"
 },
 "hugo": {
 "pages": 16,
-"livres": 18,
+"livres": 5,
 "secondes": 48,
 "erreurs": 0,
 "statut": "ok",
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-13"
+"proche",
+"2026-11-25",
+"2027-01-23"
 ],
-"le": "2026-12-09T03:05Z"
+"le": "2026-12-09T16:53Z"
 },
 "points": {
 "pages": 2,
-"livres": 67,
-"secondes": 7,
+"livres": 6,
+"secondes": 5,
 "erreurs": 0,
 "statut": "ok",
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-13"
+"proche",
+"2026-11-25",
+"2027-01-23"
 ],
-"le": "2026-12-09T03:05Z"
+"le": "2026-12-09T16:53Z"
 },
 "bayard": {
 "pages": 2,
-"livres": 35,
+"livres": 0,
 "secondes": 6,
 "erreurs": 0,
-"statut": "ok",
+"statut": "vide",
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-13"
+"proche",
+"2026-11-25",
+"2027-01-23"
 ],
-"le": "2026-12-09T03:05Z"
+"le": "2026-12-09T16:53Z"
 },
 "milan": {
 "pages": 2,
-"livres": 48,
-"secondes": 6,
+"livres": 9,
+"secondes": 5,
 "erreurs": 0,
 "statut": "ok",
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-13"
+"proche",
+"2026-11-25",
+"2027-01-23"
 ],
-"le": "2026-12-09T03:05Z"
+"le": "2026-12-09T16:53Z"
 },
 "conflits_dates": {
 "nombre": 1,
@@ -436,143 +413,143 @@
 ],
 "le": "2026-12-09T03:05Z"
 },
-"fiches_lues": 60,
+"fiches_lues": 50,
 "erreurs": 10
 },
-"secondes_editeurs": 1129,
+"secondes_editeurs": 730,
 "dates_relues": {
 "fiches": 0,
 "changees": []
 },
-"editeurs_at": "2026-12-09T03:05Z",
-"listes": 582,
-"lues": 62,
+"editeurs_at": "2026-12-09T16:53Z",
+"listes": 260,
+"lues": 8,
 "en_attente": 0,
 "plus_loin": "2027-06-10",
-"nettoyes": 1,
-"doublons": 89,
+"nettoyes": 0,
+"doublons": 56,
 "sources": {
 "leslibraires": {
-"pages_listes": 75,
-"echecs": 0,
-"secondes_listes": 391,
-"pages": 137,
-"reprises": 2,
-"fiches_lues": 62,
-"secondes": 701,
+"pages_listes": 40,
+"echecs": 7,
+"secondes_listes": 367,
+"pages": 48,
+"reprises": 18,
+"fiches_lues": 8,
+"secondes": 428,
 "statut": "ok",
 "livres": 646
 },
 "hachette": {
 "statut": "ok",
-"livres": 1062,
-"pages": 93,
-"secondes": 278,
+"livres": 259,
+"pages": 25,
+"secondes": 74,
 "erreurs": 0,
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-13"
+"proche",
+"2026-11-25",
+"2027-01-23"
 ],
-"le": "2026-12-09T03:05Z",
-"en_base": 978
+"le": "2026-12-09T16:53Z",
+"en_base": 988
 },
 "glenat": {
 "statut": "ok",
-"livres": 288,
-"pages": 21,
-"secondes": 63,
+"livres": 50,
+"pages": 11,
+"secondes": 33,
 "erreurs": 0,
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-13"
+"proche",
+"2026-11-25",
+"2027-01-23"
 ],
-"le": "2026-12-09T03:05Z",
+"le": "2026-12-09T16:53Z",
 "en_base": 266
 },
 "seuil": {
 "statut": "ok",
-"livres": 91,
-"pages": 9,
-"secondes": 47,
+"livres": 23,
+"pages": 5,
+"secondes": 17,
 "erreurs": 0,
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-13"
+"proche",
+"2026-11-25",
+"2027-01-23"
 ],
-"le": "2026-12-09T03:05Z",
-"en_base": 71
+"le": "2026-12-09T16:53Z",
+"en_base": 74
 },
 "nautiljon": {
 "statut": "ok",
-"livres": 1464,
-"pages": 9,
-"secondes": 25,
+"livres": 452,
+"pages": 3,
+"secondes": 9,
 "erreurs": 0,
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-13"
+"proche",
+"2026-11-25",
+"2027-01-23"
 ],
-"le": "2026-12-09T03:05Z",
-"en_base": 1063
+"le": "2026-12-09T16:53Z",
+"en_base": 1068
 },
 "manganews": {
 "statut": "ok",
-"livres": 183,
-"pages": 74,
-"secondes": 223,
+"livres": 49,
+"pages": 37,
+"secondes": 111,
 "erreurs": 0,
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-13"
+"proche",
+"2026-11-25",
+"2027-01-23"
 ],
-"le": "2026-12-09T03:05Z",
+"le": "2026-12-09T16:53Z",
 "en_base": 143
 },
 "bdgest": {
 "statut": "erreur",
 "livres": 0,
 "pages": 10,
-"secondes": 27,
+"secondes": 29,
 "erreurs": 10,
 "fenetre": [
 "complet",
 "2026-10-01",
 "2027-06-13"
 ],
-"le": "2026-12-09T03:05Z",
+"le": "2026-12-09T16:53Z",
 "en_base": 174
 },
 "dargaud": {
 "statut": "ok",
 "livres": 6,
 "pages": 5,
-"secondes": 15,
+"secondes": 16,
 "erreurs": 0,
 "fenetre": [
 "complet",
 "2026-10-01",
 "2027-06-13"
 ],
-"le": "2026-12-09T03:05Z",
+"le": "2026-12-09T16:53Z",
 "en_base": 6
 },
 "delcourt": {
 "statut": "ok",
 "livres": 72,
 "pages": 8,
-"secondes": 26,
+"secondes": 24,
 "erreurs": 0,
 "fenetre": [
 "complet",
 "2026-10-01",
 "2027-06-13"
 ],
-"le": "2026-12-09T03:05Z",
+"le": "2026-12-09T16:53Z",
 "en_base": 67
 },
 "soleil": {
@@ -586,81 +563,77 @@
 "2026-10-01",
 "2027-06-13"
 ],
-"le": "2026-12-09T03:05Z",
+"le": "2026-12-09T16:53Z",
 "en_base": 27
 },
 "lombard": {
-"statut": "ok",
-"livres": 29,
-"pages": 2,
-"secondes": 5,
+"statut": "vide",
+"livres": 0,
+"pages": 1,
+"secondes": 24,
 "erreurs": 0,
 "fenetre": [
 "complet",
 "2026-10-01",
 "2027-06-13"
 ],
-"le": "2026-12-09T03:05Z",
+"le": "2026-12-09T16:53Z",
 "en_base": 25
 },
 "kana": {
-"statut": "incomplet",
-"livres": 92,
-"pages": 6,
-"secondes": 18,
+"statut": "ok",
+"livres": 108,
+"pages": 8,
+"secondes": 23,
 "erreurs": 0,
-"incomplet": true,
 "fenetre": [
 "complet",
 "2026-10-01",
 "2027-06-13"
 ],
-"le": "2026-12-09T03:05Z",
+"le": "2026-12-09T16:53Z",
 "en_base": 69
 },
 "casterman": {
-"statut": "incomplet",
-"livres": 0,
-"pages": 0,
-"secondes": 0,
+"statut": "ok",
+"livres": 30,
+"pages": 1,
+"secondes": 3,
 "erreurs": 0,
-"incomplet": true,
 "fenetre": [
 "complet",
 "2026-10-01",
 "2027-06-13"
 ],
-"le": "2026-12-09T03:05Z",
-"en_base": 29
+"le": "2026-12-09T16:53Z",
+"en_base": 30
 },
 "ruedesevres": {
-"statut": "incomplet",
-"livres": 0,
-"pages": 0,
-"secondes": 0,
+"statut": "ok",
+"livres": 8,
+"pages": 1,
+"secondes": 3,
 "erreurs": 0,
-"incomplet": true,
 "fenetre": [
 "complet",
 "2026-10-01",
 "2027-06-13"
 ],
-"le": "2026-12-09T03:05Z",
+"le": "2026-12-09T16:53Z",
 "en_base": 8
 },
 "dupuis": {
-"statut": "incomplet",
+"statut": "vide",
 "livres": 0,
-"pages": 0,
-"secondes": 0,
+"pages": 1,
+"secondes": 4,
 "erreurs": 0,
-"incomplet": true,
 "fenetre": [
 "complet",
 "2026-10-01",
 "2027-06-13"
 ],
-"le": "2026-12-09T03:05Z",
+"le": "2026-12-09T16:53Z",
 "en_base": 10
 },
 "bedetheque": {
@@ -674,7 +647,7 @@
 "2026-10-01",
 "2027-06-13"
 ],
-"le": "2026-12-09T03:05Z",
+"le": "2026-12-09T16:53Z",
 "en_base": 0
 },
 "michellafon": {
@@ -684,25 +657,25 @@
 "secondes": 116,
 "erreurs": 0,
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-13"
+"proche",
+"2026-11-25",
+"2027-01-23"
 ],
-"le": "2026-12-09T03:05Z",
+"le": "2026-12-09T16:53Z",
 "en_base": 44
 },
 "jailu": {
-"statut": "vide",
-"livres": 0,
+"statut": "ok",
+"livres": 5,
 "pages": 1,
-"secondes": 1,
+"secondes": 4,
 "erreurs": 0,
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-13"
+"proche",
+"2026-11-25",
+"2027-01-23"
 ],
-"le": "2026-12-09T03:05Z",
+"le": "2026-12-09T16:53Z",
 "en_base": 11
 },
 "bragelonne": {
@@ -712,92 +685,92 @@
 "secondes": 3,
 "erreurs": 0,
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-13"
+"proche",
+"2026-11-25",
+"2027-01-23"
 ],
-"le": "2026-12-09T03:05Z",
+"le": "2026-12-09T16:53Z",
 "en_base": 0
 },
 "albinmichel": {
 "statut": "ok",
-"livres": 86,
-"pages": 6,
-"secondes": 19,
+"livres": 33,
+"pages": 3,
+"secondes": 10,
 "erreurs": 0,
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-13"
+"proche",
+"2026-11-25",
+"2027-01-23"
 ],
-"le": "2026-12-09T03:05Z",
-"en_base": 86
+"le": "2026-12-09T16:53Z",
+"en_base": 87
 },
 "hugo": {
 "statut": "ok",
-"livres": 18,
+"livres": 5,
 "pages": 16,
 "secondes": 48,
 "erreurs": 0,
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-13"
+"proche",
+"2026-11-25",
+"2027-01-23"
 ],
-"le": "2026-12-09T03:05Z",
+"le": "2026-12-09T16:53Z",
 "en_base": 18
 },
 "points": {
 "statut": "ok",
-"livres": 67,
+"livres": 6,
 "pages": 2,
-"secondes": 7,
+"secondes": 5,
 "erreurs": 0,
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-13"
+"proche",
+"2026-11-25",
+"2027-01-23"
 ],
-"le": "2026-12-09T03:05Z",
+"le": "2026-12-09T16:53Z",
 "en_base": 67
 },
 "bayard": {
-"statut": "ok",
-"livres": 35,
+"statut": "vide",
+"livres": 0,
 "pages": 2,
 "secondes": 6,
 "erreurs": 0,
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-13"
+"proche",
+"2026-11-25",
+"2027-01-23"
 ],
-"le": "2026-12-09T03:05Z",
+"le": "2026-12-09T16:53Z",
 "en_base": 35
 },
 "milan": {
 "statut": "ok",
-"livres": 48,
+"livres": 9,
 "pages": 2,
-"secondes": 6,
+"secondes": 5,
 "erreurs": 0,
 "fenetre": [
-"complet",
-"2026-10-01",
-"2027-06-13"
+"proche",
+"2026-11-25",
+"2027-01-23"
 ],
-"le": "2026-12-09T03:05Z",
+"le": "2026-12-09T16:53Z",
 "en_base": 48
 }
 },
-"duree_secondes": 1831,
+"duree_secondes": 1159,
 "prix": {
-"lus": 5,
-"trouves": 5,
-"avec_prix": 3415,
+"lus": 21,
+"trouves": 21,
+"avec_prix": 3435,
 "reste": 0,
-"total": 3891,
-"auteurs_deduits": 5
+"total": 3911,
+"auteurs_deduits": 0
 }
 },
 "books": [
@@ -2441,9 +2414,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505142126-couv-M300x425.jpg",
 "description": "Tandis qu'ils continuent leurs activités de jeunes héros, Tobio et Ponta se font enlever par une secte. Six s'empresse de voler à leur secours… En parallèle, la campagne électorale qui déterminera l'avenir du Japon et des robots...",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/atom-the-beginning-t22/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -2712,9 +2683,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505140535-couv-M300x425.jpg",
 "description": "Renji Jibo est le Genkai Tempei qui défend la porte menant à la citadelle interne ! Face à ses qualités physiques extraordinaires, Gama réplique avec sa maîtrise technique. Iori et ses camarades, qui arrivent les premiers dans la...",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/gamaran-le-tournoi-ultime-t30/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -3316,9 +3285,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505142874-couv-M300x425.jpg",
 "description": "De retour dans le désert, Sensei et ses compagnons tombent sur un homme qui erre à la recherche d’un moyen de lever la malédiction que lui a jetée la déesse de la mort. Les anges déchus de la mélancolie et de la paresse, les...",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/no-longer-allowed-in-another-world-t12/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -3569,9 +3536,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505143017-couv-M300x425.jpg",
 "description": "",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/shy-t30/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -3769,9 +3734,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505141389-couv-M300x425.jpg",
 "description": "Incapable de renoncer à Harutaka, Miya lui fait sa déclaration, alors même qu’il sort avec son amie. Elle est persuadée qu’il ne veut pas d’elle, mais elle ignore que l’attachement excessif d’Itone envers Harutaka envenime...",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/yoru-ni-kikasete-t2/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -12084,9 +12047,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505185192-couv-M300x425.jpg",
 "description": "Dans cette aventure inédite du Capitaine Albator, une équipe de scientifique a découvert un mausolée de Sylvidres et des informations où il est fait mention de manipulations génétiques et d’un pouvoir destructeur terrifiant....",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/capitaine-albator-memoire-de-larcadia-integrale/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -12145,9 +12106,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505127611-couv-M300x425.jpg",
 "description": "Actuellement, une bonne partie des élèves sont soumis au puissant Bandô, un élève de terminale. Seul le trio d’Ebizuka lui tient encore tête de façon ostensible. Aux yeux de Bandô aussi, ces gars-là sont les derniers remparts à...",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/crows-t8/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -12287,9 +12246,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505141310-couv-M300x425.jpg",
 "description": "Shintarô a été accepté à l’académie des beaux-arts et Kyôko, elle, est devenue une artisane confirmée. Tous deux poursuivent leur propre voie, tout en faisant grandir leur amour. Enfin, après neuf mois interminables, doit avoir...",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/esquisses-de-nos-coeurs-en-devenir-t3/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -12425,9 +12382,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505144243-couv-M300x425.jpg",
 "description": "Izumi, l'ex-lieutenant de Kyôgoku est sorti de prison. Alors que les projets de Mibu continuent d'avancer dans l'ombre. La menace du clan Fushimi semble se rapprocher de plus en plus de Kujô et de Mibu. En parallèle, Sogabe semble de...",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/kujo-limplacable-t14/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -13258,9 +13213,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505144649-couv-M300x425.jpg",
 "description": "Les paroles du roi des Dentés plongent le champ de bataille dans un chaos total, faisant du Saint du Soleil la première cible de tous. Alors que la Secte du Soleil semble acculée, un homme aux pouvoirs inconnus, le Bretteur éternel,...",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/ragna-crimson-t17/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -20033,9 +19986,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505143444-couv-M300x425.jpg",
 "description": "Iroha Hôshô est une lycéenne qui a du mal à engager une simple conversation avec les personnes de son âge. Les autres élèves pensent qu’elle est toujours de mauvaise humeur et commencent à abandonner l’idée de nouer un contact...",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/yume-ka-utsutsu-ka-t1/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -20074,9 +20025,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505124733-couv-M300x425.jpg",
 "description": "Hina et Takaaki ont sauvé Hinako, enlevée par la troupe Amahisa. Touchée par la sincérité de Takaaki, Hina décide de s’ouvrir à lui. De son côté, Taketora est toujours à la recherche du propriétaire du collier, dont il...",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/serenade-pour-une-pluie-de-larmes-t7/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -29962,7 +29911,7 @@
 },
 {
 "id": "ed:9782492463501",
-"title": "1, 2, 3 et 4, 5, Roku - Tome 1",
+"title": "2, 3 et 4, 5, Roku - Tome 1",
 "authors": [],
 "publisher": "",
 "date": "2026-10-30",
@@ -30835,9 +30784,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505144014-couv-M300x425.jpg",
 "description": "À la quatrième porte, se dresse Taihaku, un véritable dieu guerrier doté d’une force écrasante et animé par sa vision de l’avenir des Mibu. Face à lui, Tigre Rouge, déterminé à «?vaincre son propre moi?», relève le défi....",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/samurai-deeper-kyo-star-edition-t10/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -30856,9 +30803,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505143314-couv-M300x425.jpg",
 "description": "Le tournoi inter-lycée est enfin terminé ! Il reste 1 mois à Shôhoku pour s'entraîner à fond en prévision du tant attendu tournoi national ! Alors que Sakuragi profite des quelques jours de repos avant le début de son stage...",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/slam-dunk-deluxe-t17/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -30877,9 +30822,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505144434-couv-M300x425.jpg",
 "description": "La rivalité déplacée avec Kawakami autour de Tayama provoque chez Sasaki des prises de conscience et des remises en question inattendues. Yamada et Tayama. Plus il tente de comprendre les deux jeunes femmes, plus ses interrogations...",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/smoking-behind-the-supermarket-with-you-t7/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -30898,9 +30841,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505140030-couv-M300x425.jpg",
 "description": "Grâce à Julia, qui a réussi à activer sa capacité Unjustice, Fûko et ses compagnons ont pu repousser les maîtres des règles primordiales. Mais ils ignorent toujours où se trouve le troisième Jingi, le dernier élément dont ils...",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/undead-unluck-t27/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -37087,9 +37028,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505144786-couv-M300x425.jpg",
 "description": "Sarada éveille le Mangekyô Sharingan, un pouvoir qu’elle avait inconsciemment scellé ! Elle commence sa riposte contre Ryû qui possède une force écrasante et manipule la limaille de fer !! De son côté, Boruto prend enfin part au...",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/boruto-two-blue-vortex-t7/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -37216,13 +37155,11 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505142034-couv-M300x425.jpg",
 "description": "Découvrez dans ce recueil une compilation de 6 histoires courtes, qui nous replongent dans l’univers de Death Note, plusieurs années après la défaite de Kira face à Near ! Les dieux de la mort continuent de se jouer des humains, et...",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/death-note-black-edition-t7/",
 "kind": "bd",
 "source": "editeur:kana",
-"prix": 13.25
+"prix": 11.5
 },
 {
 "id": "ed:9782021627442",
@@ -37381,9 +37318,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505144656-couv-M300x425.jpg",
 "description": "Azami a beau frapper sans se ménager, la puissance écrasante du Shinuchi, manié par Yura, le met à mal. Pendant ce temps, Chihiro et Samura, qui se sont précipités sur les lieux dans l’espoir de renverser la situation, sont...",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/kagurabachi-t11/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -38276,9 +38211,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505144298-couv-M300x425.jpg",
 "description": "Le Grand Pope, qui complotait l'assassinat d'Athéna et avait trompé le Sanctuaire, n’était autre que le chevalier d'Or des Gémeaux. Bien qu'ayant perdu ses cinq sens, Seiya continue de brûler son Cosmos... Le combat final pour...",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/saint-seiya-final-edition-t9/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -39050,28 +38983,6 @@
 "source": "editeur:hachette",
 "fiche": 1,
 "prix": 35.0
-},
-{
-"id": "ed:9782344072455",
-"title": "1629, ou l'effrayante histoire des naufragés du Jakarta - Coffret Collector Tomes 01 et 02",
-"authors": [
-"Xavier Dorison",
-"Thimothée Montaigne"
-],
-"publisher": "Glénat",
-"date": "2026-11-12",
-"isbn": "9782344072455",
-"pages": 0,
-"format": "",
-"cover": "https://www.images.hachette-livre.fr/media/imgArticle/GLENAT/2026/9782344072455-001-X.jpeg",
-"description": "",
-"rayons": [
-"BD Aventure, western et polar"
-],
-"url": "https://www.glenat.com/glenat-bd/1629-ou-leffrayante-histoire-des-naufrages-du-jakarta-coffret-tomes-01-02-9782344072455/",
-"kind": "bd",
-"source": "editeur:glenat",
-"prix": 89.0
 },
 {
 "id": "ll:26639957",
@@ -41729,9 +41640,7 @@
 "format": "",
 "cover": "https://www.editions-soleil.fr/sites/default/files/styles/catalogue/public/product/9782302108110.jpg?itok=eUcHo-6K",
 "description": "",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.editions-soleil.fr/bd/series/serie-samurai-legendes/album-samurai-legendes-t12-le-poids-du-passe",
 "kind": "bd",
 "source": "editeur:soleil",
@@ -42242,6 +42151,28 @@
 "source": "editeur:nautiljon"
 },
 {
+"id": "ed:9782344072455",
+"title": "ou l'effrayante histoire des naufragés du Jakarta - Coffret Collector Tomes 01 et 02",
+"authors": [
+"Xavier Dorison",
+"Thimothée Montaigne"
+],
+"publisher": "Glénat",
+"date": "2026-11-12",
+"isbn": "9782344072455",
+"pages": 0,
+"format": "",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/GLENAT/2026/9782344072455-001-X.jpeg",
+"description": "",
+"rayons": [
+"BD Aventure, western et polar"
+],
+"url": "https://www.glenat.com/glenat-bd/1629-ou-leffrayante-histoire-des-naufrages-du-jakarta-coffret-tomes-01-02-9782344072455/",
+"kind": "bd",
+"source": "editeur:glenat",
+"prix": 89.0
+},
+{
 "id": "ed:9791043311192",
 "title": "xxxHolic T11",
 "authors": [
@@ -42361,9 +42292,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505132516-couv-M300x425.jpg",
 "description": "Une course qui se transforme en chasse à l’homme… Un peuple sacrifié pour un dragon… Le Roi Bleu se délecte de divertissements cruels. La ville de l’enfer, Seiran, finit par tomber entre les mains de la troupe indépendantiste...",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/basara-star-edition-t4/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -42442,9 +42371,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505128496-couv-M300x425.jpg",
 "description": "« En tant qu’officier de police, serais-je capable des pires crimes ?! » Kanetaka du clan Tôshô, un yakuza talentueux, gravit les échelons pour atteindre le poste de remplaçant du sous-chef. Missionné à Okinawa par...",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/hell-dogs-t1/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -42658,9 +42585,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505143543-couv-M300x425.jpg",
 "description": "Ito est censée être « amie » avec Uratsuka, un garçon retors rencontré au cours privé, mais ce dernier lui fait une déclaration d’amour ?! Ito a envie de stopper Uratsuka, qui ne cesse de défier Gen qu’il considère comme son...",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/quatre-freres-pour-moi-t14/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -42711,9 +42636,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505144311-couv-M300x425.jpg",
 "description": "Soara et ses compagnons partent en quête du « seigneur des cieux », un dragon géant à trois têtes, avec pour double objectif de bâtir une paix durable dans le domaine des monstres et de retrouver Kahyô, la maîtresse de Kilik. La...",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/soara-et-les-batisseurs-fantastiques-t6/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -46013,9 +45936,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505144236-couv-M300x425.jpg",
 "description": "Les personnes qui ont privé Juno de sa rights card s'en sont pris à Terumi et au café Fez. Le nouveau quotidien qu'Ubume venait de se construire est menacé... Pourra-t-elle agir librement et venger les personnes qu'elle apprécie ? En...",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/mujina-into-the-deep-t4/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -46145,9 +46066,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505142973-couv-M300x425.jpg",
 "description": "Vaincu par la puissance écrasante de Tôgo Momoragi, membre de la « génération féroce » de l’Agence Momotarô, Shiki perd connaissance. Et, tandis que Yaoroshi, lui, se retrouve en mauvaise posture face à Natsuki Tôsui, un allié...",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/togen-anki-la-legende-du-sang-maudit-t28/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -46206,9 +46125,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505143062-couv-M300x425.jpg",
 "description": "",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/yu-gi-oh-edition-millenium-t3/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -47803,7 +47720,7 @@
 },
 {
 "id": "ed:9782811698362",
-"title": "Angel Sanctuary T04",
+"title": "Angel Sanctuary - Tome 4 (Édition Masterpiece)",
 "authors": [
 "Kaori Yuki"
 ],
@@ -47811,17 +47728,16 @@
 "date": "2026-12-02",
 "isbn": "9782811698362",
 "pages": 0,
-"format": "Grand format - Broché",
-"cover": "https://www.images.hachette-livre.fr/media/imgArticle/PIKA/2026/9782811698362-001-X.jpeg",
+"format": "",
+"prix": 16.0,
+"cover": "https://www.nautiljon.com/images/manga_volumes/13/73/1043937.webp",
 "description": "Setsuna est parvenu à quitter les enfers, mais son corps, lui, n’a pas survécu à son séjour en Géhenne. Privé d’existence matérielle, il se réveille alors sous les traits d’Alexiel. Seul Raphaël, l’ange de la guérison,...",
 "rayons": [
-"Mangas",
-"BD Mangas"
+"Manga"
 ],
-"url": "https://www.hachette.fr/livre/angel-sanctuary-t04-9782811698362/",
+"url": "https://www.nautiljon.com/mangas/angel+sanctuary/volume-4,1043937.html",
 "kind": "bd",
-"source": "editeur:hachette",
-"prix": 16.0,
+"source": "editeur:nautiljon",
 "fiche": 1
 },
 {
@@ -48753,7 +48669,7 @@
 },
 {
 "id": "ed:9791043311482",
-"title": "Komi cherche ses mots T28",
+"title": "Komi cherche ses mots - Tome 28",
 "authors": [
 "Tomohito Oda"
 ],
@@ -48761,17 +48677,16 @@
 "date": "2026-12-02",
 "isbn": "9791043311482",
 "pages": 0,
-"format": "Poche",
-"cover": "https://www.images.hachette-livre.fr/media/imgArticle/PIKA/2026/9791043311482-001-X.jpeg",
+"format": "",
+"prix": 7.2,
+"cover": "https://www.nautiljon.com/images/manga_volumes/12/59/komi_cherche_ses_mots_28979895.webp",
 "description": "Depuis que Komi a entendu parler de baisers lors de la réunion entre filles, Tadano habite son esprit matin, midi et soir. Ses hésitations et autres tergiversations viennent polluer ses révisions des contrôles de fin de trimestre,...",
 "rayons": [
-"Mangas",
-"BD Mangas"
+"Manga"
 ],
-"url": "https://www.hachette.fr/livre/komi-cherche-ses-mots-t28-9791043311482/",
+"url": "https://www.nautiljon.com/mangas/komi+cherche+ses+mots/volume-28,979895.html",
 "kind": "bd",
-"source": "editeur:hachette",
-"prix": 7.2,
+"source": "editeur:nautiljon",
 "fiche": 1
 },
 {
@@ -49052,6 +48967,29 @@
 "prix": 19.9
 },
 {
+"id": "ed:9782253911739",
+"title": "Le Roman de Mécène",
+"authors": [
+"Pascale Roze"
+],
+"publisher": "Le Livre de Poche",
+"date": "2026-12-02",
+"isbn": "9782253911739",
+"pages": 0,
+"format": "Poche",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/LGFLIVREDEPOCHE/2026/9782253911739-001-X.jpeg",
+"description": "«L’assistance a applaudi à tout rompre. Mécène qui a lu avec Virgile se sent lui aussi applaudi. Certes, il partage le succès. Certes, il est lui auss",
+"rayons": [
+"Romans francophones",
+"Littérature Générale"
+],
+"url": "https://www.hachette.fr/livre/le-roman-de-mecene-9782253911739/",
+"kind": "roman",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 9.7
+},
+{
 "id": "ed:9782290429600",
 "title": "Le laird",
 "authors": [
@@ -49181,27 +49119,6 @@
 "source": "editeur:nautiljon"
 },
 {
-"id": "ed:9782017396253",
-"title": "Lies & Truths Duet - tome 2 : All the truths",
-"authors": [],
-"publisher": "Ito",
-"date": "2026-12-02",
-"isbn": "9782017396253",
-"pages": 0,
-"format": "Poche",
-"cover": "https://www.images.hachette-livre.fr/media/imgArticle/HACHETTELAB/2026/9782017396253-001-X.jpeg",
-"description": "Certaines vérités ne vous libèreront pas. À Blackwood, les masques tombent. Reina Ellis pensait que perdre la mémoire était la pire chose qui puisse l",
-"rayons": [
-"Ito",
-"BMR"
-],
-"url": "https://www.hachette.fr/livre/lies-truths-duet-tome-2-all-truths-9782017396253/",
-"kind": "bd",
-"source": "editeur:hachette",
-"fiche": 1,
-"prix": 8.9
-},
-{
 "id": "ed:9782344078624",
 "title": "Lone Sloane - L'intégrale stellaire NE",
 "authors": [
@@ -49293,6 +49210,29 @@
 "prix": 5.9
 },
 {
+"id": "ed:9791043309151",
+"title": "Mariés sous conditions - Tome 6",
+"authors": [
+"Antstudio",
+"Hanheun"
+],
+"publisher": "Pika",
+"date": "2026-12-02",
+"isbn": "9791043309151",
+"pages": 0,
+"format": "",
+"prix": 14.95,
+"cover": "https://www.nautiljon.com/images/manga_volumes/12/73/maries_sous_conditions_6_edition_reliee_francaise1039337.webp",
+"description": "En quête de réponses sur son retour dans le passé, Bianca sollicite l’archevêque de la cathédrale de Lahoz. Celui-ci lui révèle alors qu’elle est une ",
+"rayons": [
+"Manga"
+],
+"url": "https://www.nautiljon.com/mangas/mariés+sous+conditions/volume-6,1039337.html",
+"kind": "bd",
+"source": "editeur:nautiljon",
+"fiche": 1
+},
+{
 "id": "ed:manganews:marriage-of-convenience-maries-sous-conditions-vol-6",
 "title": "Marriage of Convenience / Mariés sous conditions - Tome 6",
 "authors": [
@@ -49311,30 +49251,6 @@
 "url": "https://www.manga-news.com/index.php/manga/Marriage-of-Convenience-/-Maries-sous-conditions/vol-6",
 "kind": "bd",
 "source": "editeur:manganews"
-},
-{
-"id": "ed:9791043309151",
-"title": "Marriage of Convenience T06",
-"authors": [
-"Antstudio",
-"Hanheun"
-],
-"publisher": "Pika",
-"date": "2026-12-02",
-"isbn": "9791043309151",
-"pages": 0,
-"format": "Grand format - Broché",
-"cover": "https://www.images.hachette-livre.fr/media/imgArticle/PIKA/2026/9791043309151-001-X.jpeg",
-"description": "En quête de réponses sur son retour dans le passé, Bianca sollicite l’archevêque de la cathédrale de Lahoz. Celui-ci lui révèle alors qu’elle est une ",
-"rayons": [
-"Mangas",
-"BD Mangas"
-],
-"url": "https://www.hachette.fr/livre/marriage-convenience-t06-9791043309151/",
-"kind": "bd",
-"source": "editeur:hachette",
-"prix": 14.95,
-"fiche": 1
 },
 {
 "id": "ed:9791070250297",
@@ -49619,27 +49535,24 @@
 },
 {
 "id": "ed:9791043308819",
-"title": "ODDTAXI T04",
+"title": "ODDTAXI - Tome 4",
 "authors": [
-"Kazuya KONOMOTO",
-"P.I.C.S.",
-"Takeichi ARABAYA"
+"Kazuya Konomoto"
 ],
-"publisher": "Nobi Nobi",
+"publisher": "nobi nobi!",
 "date": "2026-12-02",
 "isbn": "9791043308819",
 "pages": 0,
-"format": "Poche",
-"cover": "https://www.images.hachette-livre.fr/media/imgArticle/NOBINOBI/2026/9791043308819-001-X.jpeg",
+"format": "",
+"prix": 7.5,
+"cover": "https://www.nautiljon.com/images/manga_volumes/12/54/oddtaxi_4971045.webp",
 "description": "Odokawa a pris sa décision… il fera tomber Dobu et l’organisation mafi euse qui l’entoure ! Tout en feignant de collaborer avec le gangster, il tente d’attirer Yamamoto dans son camp, un jeu d’équilibriste aussi risqué que...",
 "rayons": [
-"Mangas",
-"BD Mangas"
+"Manga"
 ],
-"url": "https://www.hachette.fr/livre/oddtaxi-t04-9791043308819/",
+"url": "https://www.nautiljon.com/mangas/oddtaxi/volume-4,971045.html",
 "kind": "bd",
-"source": "editeur:hachette",
-"prix": 7.5,
+"source": "editeur:nautiljon",
 "fiche": 1
 },
 {
@@ -49887,25 +49800,24 @@
 },
 {
 "id": "ed:9782382813508",
-"title": "Smile! T09",
+"title": "Smile ! - Tome 9",
 "authors": [
-"Hattori Mitei"
+"Mitei Hattori"
 ],
 "publisher": "Mangetsu",
 "date": "2026-12-02",
 "isbn": "9782382813508",
 "pages": 0,
-"format": "Poche",
-"cover": "https://www.images.hachette-livre.fr/media/imgArticle/MANGETSU/2026/9782382813508-001-X.jpeg",
+"format": "",
+"prix": 8.2,
+"cover": "https://www.nautiljon.com/images/manga_volumes/12/77/smile_91003677.webp",
 "description": "Les origines de la terrible église du Sourire Éternel enfin révélées ! Yoshika Shiraishi est une femme durement touchée par la vie. Découvrez comment celle qui deviendra plus tard Sourire Radieux, va doucement plonger dans la folie...",
 "rayons": [
-"Mangas",
-"BD Mangas"
+"Manga"
 ],
-"url": "https://www.hachette.fr/livre/smile-t09-9782382813508/",
+"url": "https://www.nautiljon.com/mangas/smile+!/volume-9,1003677.html",
 "kind": "bd",
-"source": "editeur:hachette",
-"prix": 8.2,
+"source": "editeur:nautiljon",
 "fiche": 1
 },
 {
@@ -50310,7 +50222,7 @@
 },
 {
 "id": "ed:9791043311802",
-"title": "Wind Breaker T25",
+"title": "Wind Breaker (Nii Satoru) - Tome 25",
 "authors": [
 "Satoru Nii"
 ],
@@ -50318,17 +50230,16 @@
 "date": "2026-12-02",
 "isbn": "9791043311802",
 "pages": 0,
-"format": "Poche",
-"cover": "https://www.images.hachette-livre.fr/media/imgArticle/PIKA/2026/9791043311802-001-X.jpeg",
+"format": "",
+"prix": 7.2,
+"cover": "https://www.nautiljon.com/images/manga_volumes/12/40/wind_breaker_nii_satoru_251032404.webp",
 "description": "Le début du trimestre est l’occasion pour les élèves de Fûrin de créer de nouveaux liens. Après une première rencontre tendue avec Momijikawa, Sakura est curieux d’en apprendre plus sur le passé de cet élève qui hait...",
 "rayons": [
-"Mangas",
-"BD Mangas"
+"Manga"
 ],
-"url": "https://www.hachette.fr/livre/wind-breaker-t25-9791043311802/",
+"url": "https://www.nautiljon.com/mangas/wind+breaker+(nii+satoru)/volume-25,1032404.html",
 "kind": "bd",
-"source": "editeur:hachette",
-"prix": 7.2,
+"source": "editeur:nautiljon",
 "fiche": 1
 },
 {
@@ -52822,6 +52733,27 @@
 "prix": 9.9
 },
 {
+"id": "ed:9782213736785",
+"title": "Lumières Orthodoxes",
+"authors": [],
+"publisher": "Fayard",
+"date": "2026-12-09",
+"isbn": "9782213736785",
+"pages": 0,
+"format": "Grand format - Relié",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/FAYARD/2026/9782213736785-001-X.jpeg",
+"description": "De Moscou à Paris, de Saint-Pétersbourg à Belgrade, d’Helsinki à Lalibela, partez à la découverte de sanctuaires remarquables. Entrez dans des cathédr",
+"rayons": [
+"Actualités",
+"Histoire et Actualités"
+],
+"url": "https://www.hachette.fr/livre/lumieres-orthodoxes-9782213736785/",
+"kind": "",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 35.0
+},
+{
 "id": "ed:9782353484683",
 "title": "Misérable insecte - Anthologie Baron Yoshimoto",
 "authors": [
@@ -55238,6 +55170,54 @@
 "kind": "bd"
 },
 {
+"id": "ed:9782017910787",
+"title": "Destins de champions, Tome 34 - Une biographie de Diego Maradona",
+"authors": [
+"Luca Caioli",
+"Cyril Collot"
+],
+"publisher": "Hachette Jeunesse",
+"date": "2027-01-06",
+"isbn": "9782017910787",
+"pages": 0,
+"format": "Poche",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/HACHETTEJEUNESSE/2026/9782017910787-001-X.jpeg",
+"description": "Diego Maradona est l’un des plus grands joueurs de football de tous les temps. Avec son génie et son insolence, il a marqué à jamais l’histoire du bal",
+"rayons": [
+"Premières encyclopédies",
+"Jeunesse"
+],
+"url": "https://www.hachette.fr/livre/destins-de-champions-tome-34-une-biographie-de-diego-maradona-9782017910787/",
+"kind": "jeunesse",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 5.9
+},
+{
+"id": "ed:9782017910794",
+"title": "Destins de champions, Tome 35 - Une biographie de Dayot Upamecano",
+"authors": [
+"Luca Caioli",
+"Cyril Collot"
+],
+"publisher": "Hachette Jeunesse",
+"date": "2027-01-06",
+"isbn": "9782017910794",
+"pages": 0,
+"format": "Poche",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/HACHETTEJEUNESSE/2026/9782017910794-001-X.jpeg",
+"description": "Pour Dayot Upamecano, le foot, c’est avant tout un jeu ! Petit, il tape dans le ballon pour le plaisir d’être avec ses copains. Malgré sa discrétion e",
+"rayons": [
+"Premières encyclopédies",
+"Jeunesse"
+],
+"url": "https://www.hachette.fr/livre/destins-de-champions-tome-35-une-biographie-de-dayot-upamecano-9782017910794/",
+"kind": "jeunesse",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 5.9
+},
+{
 "id": "ed:9791043312564",
 "title": "Destiny Unchain Online T05",
 "authors": [
@@ -55316,7 +55296,7 @@
 "isbn": "9782017351788",
 "pages": 0,
 "format": "Poche",
-"cover": "",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/LIVREDEPOCHEJEUNESSE/2026/9782017351788-001-X.jpeg",
 "description": "Dans sa petite ville du sud de l’Angleterre, au début du XXe siècle, la jeune Agatha est une fille de bonne famille amoureuse et joyeuse. Mais la Prem",
 "rayons": [
 "Premières lectures (6-9 ans)",
@@ -55601,6 +55581,29 @@
 "prix": 7.2
 },
 {
+"id": "ed:9782017336198",
+"title": "Hot Silly Ladies - Un polar rock'n'roll aussi drôle que meurtrier",
+"authors": [
+"Louise Oligny"
+],
+"publisher": "Hachette Fictions",
+"date": "2027-01-06",
+"isbn": "9782017336198",
+"pages": 0,
+"format": "Grand format - Broché",
+"cover": "",
+"description": "À l’aube de la soixantaine, Diane Choinière ne se sent pas mûre pour le club de tricot. Elle profite de l’absence de son amoureux Patrick – parti à Mo",
+"rayons": [
+"Romans francophones",
+"Littérature Générale"
+],
+"url": "https://www.hachette.fr/livre/hot-silly-ladies-un-polar-rocknroll-aussi-drole-que-meurtrier-9782017336198/",
+"kind": "roman",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 20.9
+},
+{
 "id": "ed:9791043307157",
 "title": "I'm the Queen in This Life T04",
 "authors": [
@@ -55828,7 +55831,7 @@
 },
 {
 "id": "ed:9782203273429",
-"title": "L'Habitant de l'infini - Tome 15 (Édition Immortelle)",
+"title": "L'Habitant de l'infini - Tome 15 - Nouvelle édition",
 "authors": [
 "Hiroaki Samura"
 ],
@@ -55837,15 +55840,15 @@
 "isbn": "9782203273429",
 "pages": 0,
 "format": "",
-"prix": 13.95,
 "cover": "https://www.nautiljon.com/images/manga_volumes/12/62/l_habitant_de_l_infini_15_edition_immortelle1037626.webp",
 "description": "",
 "rayons": [
 "Manga"
 ],
-"url": "https://www.nautiljon.com/mangas/l-habitant+de+l-infini/volume-15,1037626.html",
+"url": "https://www.casterman.com/Bande-dessinee/Catalogue/lhabitant-de-linfini-15-nouvelle-edition/9782203273429",
 "kind": "bd",
-"source": "editeur:nautiljon"
+"source": "editeur:casterman",
+"prix": 13.95
 },
 {
 "id": "ll:26770505",
@@ -55954,6 +55957,29 @@
 "source": "editeur:casterman"
 },
 {
+"id": "ed:9782017911777",
+"title": "L'école des Licornes (La série TV), Tome 17 - Le retour de Grimoria",
+"authors": [
+"Spin Master"
+],
+"publisher": "Hachette Jeunesse",
+"date": "2027-01-06",
+"isbn": "9782017911777",
+"pages": 0,
+"format": "Poche",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/HACHETTEJEUNESSE/2026/9782017911777-001-X.jpeg",
+"description": "Sophia a rassemblé toutes les étoiles de la couronne ! Elle invoque le pouvoir de Wildstar pour faire revenir son père… et cela fonctionne ! Mais elle",
+"rayons": [
+"Premières lectures (6-9 ans)",
+"Jeunesse"
+],
+"url": "https://www.hachette.fr/livre/lecole-des-licornes-la-serie-tv-tome-17-le-retour-de-grimoria-9782017911777/",
+"kind": "jeunesse",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 5.9
+},
+{
 "id": "ed:9791039149655",
 "title": "La Belle et le Badass - Tome 6",
 "authors": [
@@ -55972,8 +55998,7 @@
 ],
 "url": "https://www.nautiljon.com/mangas/la+belle+et+le+badass/volume-6,1037559.html",
 "kind": "bd",
-"source": "editeur:nautiljon",
-"date_autre": "2027-04-28"
+"source": "editeur:nautiljon"
 },
 {
 "id": "ll:26771159",
@@ -56099,7 +56124,7 @@
 "isbn": "9782702191583",
 "pages": 0,
 "format": "Grand format - Broché",
-"cover": "",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/CALMANNLEVY/2026/9782702191583-001-X.jpeg",
 "description": "",
 "rayons": [
 "Romans francophones",
@@ -56748,6 +56773,52 @@
 "url": "https://www.albin-michel.fr/mes-histoires-preferees-le-secret-de-la-momie-9782226502353",
 "kind": "jeunesse",
 "source": "editeur:albinmichel"
+},
+{
+"id": "ed:9782017391838",
+"title": "Mes premiers romans Stitch, Tome 12 - Au secours d'Angel",
+"authors": [
+"Disney"
+],
+"publisher": "Hachette Jeunesse",
+"date": "2027-01-06",
+"isbn": "9782017391838",
+"pages": 0,
+"format": "Poche",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/HACHETTEJEUNESSE/2026/9782017391838-001-X.jpeg",
+"description": "Angel est de passage sur l’île ! Et Yuna et Stich ont une surprise pour elle. Ils veulent se lancer à la recherche d’un trésor ! Il se situe dans la v",
+"rayons": [
+"Premières lectures (6-9 ans)",
+"Jeunesse"
+],
+"url": "https://www.hachette.fr/livre/mes-premiers-romans-stitch-tome-12-au-secours-dangel-9782017391838/",
+"kind": "jeunesse",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 5.9
+},
+{
+"id": "ed:9782017359494",
+"title": "Mes premières mosaïques mousse - la ferme",
+"authors": [
+"Laure Macotta"
+],
+"publisher": "Hachette Enfants",
+"date": "2027-01-06",
+"isbn": "9782017359494",
+"pages": 0,
+"format": "Grand format - Cartonné",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/HACHETTEENFANTS/2026/9782017359494-001-X.jpeg",
+"description": "Un cahier à spirale de 8 pages composé de 4 décors et de 16 petits jeux sur le thème des animaux de la ferme, à compléter avec 180 mosaïques rondes en",
+"rayons": [
+"Albums et illustrés (3-6 ans)",
+"Jeunesse"
+],
+"url": "https://www.hachette.fr/livre/mes-premieres-mosaiques-mousse-la-ferme-9782017359494/",
+"kind": "jeunesse",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 9.95
 },
 {
 "id": "ll:26686131",
@@ -59402,6 +59473,28 @@
 "prix": 8.1
 },
 {
+"id": "ed:9782021642247",
+"title": "Elles se marièrent",
+"authors": [
+"Marie-Ève Lacasse"
+],
+"publisher": "Seuil",
+"date": "2027-01-08",
+"isbn": "9782021642247",
+"pages": 0,
+"format": "",
+"cover": "https://ref.lamartinieregroupe.com/media/9782021642247/grande/164224_couverture_Hres_0.jpg",
+"description": "Elles se marièrent, Marie-Ève Lacasse : Maud rencontre Irina",
+"rayons": [
+"Littérature française"
+],
+"url": "https://www.seuil.com/ouvrage/elles-se-marierent-marie-eve-lacasse/9782021642247",
+"kind": "roman",
+"source": "editeur:seuil",
+"fiche": 1,
+"prix": 21.5
+},
+{
 "id": "ed:9782505141327",
 "title": "Esquisses de nos cœurs en devenir - Tome 4",
 "authors": [
@@ -60092,6 +60185,30 @@
 "prix": 11.9
 },
 {
+"id": "ed:9782017910855",
+"title": "7 histoires qui font peur XXL",
+"authors": [
+"Bertrand Puard",
+"Oriol Vidal"
+],
+"publisher": "Hachette Jeunesse",
+"date": "2027-01-13",
+"isbn": "9782017910855",
+"pages": 0,
+"format": "Poche",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/HACHETTEJEUNESSE/2026/9782017910855-001-X.jpeg",
+"description": "Sept histoires pour se faire peur ! Une femme à la cicatrice mystérieuse, un casier maudit, un voyage en train sans retour, une fête foraine hantée, u",
+"rayons": [
+"Premières lectures (6-9 ans)",
+"Jeunesse"
+],
+"url": "https://www.hachette.fr/livre/7-histoires-qui-font-peur-xxl-9782017910855/",
+"kind": "jeunesse",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 9.9
+},
+{
 "id": "ll:26562394",
 "title": "ACOTAR - Tome 7 - ACOTAR T7",
 "authors": [
@@ -60135,6 +60252,29 @@
 "url": "https://www.nautiljon.com/mangas/aisha/volume-2,1043069.html",
 "kind": "bd",
 "source": "editeur:nautiljon"
+},
+{
+"id": "ed:9782017391760",
+"title": "Animagicals, Tome 01 - Mia et l'appel du tigre",
+"authors": [
+"Paula Harrison"
+],
+"publisher": "Hachette Jeunesse",
+"date": "2027-01-13",
+"isbn": "9782017391760",
+"pages": 0,
+"format": "Poche",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/HACHETTEJEUNESSE/2026/9782017391760-001-X.jpeg",
+"description": "Mia n’arrive pas à y croire : elle est une Animagique ! Elle a le pouvoir de se transformer en animal. Mais pourquoi faut-il toujours qu’elle se métam",
+"rayons": [
+"Premières lectures (6-9 ans)",
+"Jeunesse"
+],
+"url": "https://www.hachette.fr/livre/animagicals-tome-01-mia-et-lappel-du-tigre-9782017391760/",
+"kind": "jeunesse",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 5.9
 },
 {
 "id": "ed:9782226515971",
@@ -60470,6 +60610,52 @@
 "kind": "bd",
 "source": "editeur:hachette",
 "prix": 14.95
+},
+{
+"id": "ed:9782017271437",
+"title": "Défilés de mode - Bal masqué - bloc à spirale",
+"authors": [
+"Christelle Galloux"
+],
+"publisher": "Deux Coqs d'Or",
+"date": "2027-01-13",
+"isbn": "9782017271437",
+"pages": 0,
+"format": "Grand format - Relié",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/DEUXCOQSDOR/2026/9782017271437-001-X.jpeg",
+"description": "Un bloc à spirale avec 21 silhouettes à habiller grâce à 7 planches d'autocollants (dont une planche avec des détails brillants en fer à dorer et une ",
+"rayons": [
+"Albums et illustrés (3-6 ans)",
+"Jeunesse"
+],
+"url": "https://www.hachette.fr/livre/defiles-de-mode-bal-masque-bloc-spirale-9782017271437/",
+"kind": "jeunesse",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 9.95
+},
+{
+"id": "ed:9782017271444",
+"title": "Défilés de mode - So lovely ! - bloc à spirale",
+"authors": [
+"Maria Lia Malandrino"
+],
+"publisher": "Deux Coqs d'Or",
+"date": "2027-01-13",
+"isbn": "9782017271444",
+"pages": 0,
+"format": "Grand format - Cartonné",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/DEUXCOQSDOR/2026/9782017271444-001-X.jpeg",
+"description": "Un bloc à spirale avec 21 silhouettes à habiller grâce à 7 planches d'autocollants (dont une planche avec des détails brillants en fer à dorer et une ",
+"rayons": [
+"Albums et illustrés (3-6 ans)",
+"Jeunesse"
+],
+"url": "https://www.hachette.fr/livre/defiles-de-mode-so-lovely-bloc-spirale-9782017271444/",
+"kind": "jeunesse",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 9.95
 },
 {
 "id": "ed:9782811697822",
@@ -61112,7 +61298,7 @@
 "isbn": "9782203302594",
 "pages": 0,
 "format": "",
-"cover": "",
+"cover": "https://www.casterman.com/media/cache/couverture_large/casterman_img/Couvertures/9782203302594.jpg",
 "description": "",
 "rayons": [],
 "url": "https://www.casterman.com/Jeunesse/Catalogue/le-club-calins-croquettes-2-sos-chien-fugueur/9782203302594",
@@ -61139,6 +61325,28 @@
 "kind": "jeunesse",
 "source": "editeur:albinmichel",
 "prix": 7.9
+},
+{
+"id": "ed:9782017336068",
+"title": "Le Facteur de Chicago - Un roman d'aventure plein d'humour et d'émotion",
+"authors": [
+"April Howells"
+],
+"publisher": "Hachette Fictions",
+"date": "2027-01-13",
+"isbn": "9782017336068",
+"pages": 0,
+"format": "Grand format - Broché",
+"cover": "",
+"description": "Chicago, 1966. Henry Walton, ancien facteur de quatre-vingts ans aux prises avec des troubles de la mémoire, découvre avec stupeur que le bureau de po",
+"rayons": [
+"Littérature Générale"
+],
+"url": "https://www.hachette.fr/livre/le-facteur-de-chicago-un-roman-daventure-plein-dhumour-et-demotion-9782017336068/",
+"kind": "roman",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 19.9
 },
 {
 "id": "ed:9782709677615",
@@ -61365,29 +61573,6 @@
 "kind": "policier"
 },
 {
-"id": "ed:9782234099227",
-"title": "Les enfants de l'Antarctique",
-"authors": [
-"Cédric Gras"
-],
-"publisher": "Stock",
-"date": "2027-01-13",
-"isbn": "9782234099227",
-"pages": 0,
-"format": "Grand format - Broché",
-"cover": "https://www.images.hachette-livre.fr/media/imgArticle/STOCK/2026/9782234099227-001-X.jpeg",
-"description": "« Il y a peu, la presse argentine relayait un appel à témoins inouï : LE BUREAU D’ÉTAT CIVIL DE LA TERRE DE FEU RECHERCHE LES PERSONNES NÉES EN ANTARC",
-"rayons": [
-"Actualités",
-"Histoire et Actualités"
-],
-"url": "https://www.hachette.fr/livre/les-enfants-de-lantarctique-9782234099227/",
-"kind": "",
-"source": "editeur:hachette",
-"fiche": 1,
-"prix": 20.9
-},
-{
 "id": "ll:26770823",
 "title": "Les nuits du pingouin",
 "authors": [
@@ -61504,6 +61689,30 @@
 "prix": 7.9
 },
 {
+"id": "ed:9782017391807",
+"title": "Magic K-Pop Girls, Tome 03 - Le défi musical",
+"authors": [
+"Ariadna Oliver",
+"Hachette Livre"
+],
+"publisher": "Hachette Jeunesse",
+"date": "2027-01-13",
+"isbn": "9782017391807",
+"pages": 0,
+"format": "Poche",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/HACHETTEJEUNESSE/2026/9782017391807-001-X.jpeg",
+"description": "Les élèves de lAcadémie Starlight doivent composer une chanson originale. Mais Sena, Mia et Iseul ont une vision différente de la musique… Et alors qu",
+"rayons": [
+"Premières lectures (6-9 ans)",
+"Jeunesse"
+],
+"url": "https://www.hachette.fr/livre/magic-k-pop-girls-tome-03-le-defi-musical-9782017391807/",
+"kind": "jeunesse",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 5.9
+},
+{
 "id": "ed:9782246844075",
 "title": "Maux blancs",
 "authors": [
@@ -61592,6 +61801,29 @@
 "source": "editeur:hachette",
 "fiche": 1,
 "prix": 11.9
+},
+{
+"id": "ed:9782017392323",
+"title": "Mystery Lane, Tome 19 - Une cage vide à Wimbledon",
+"authors": [
+"Hari Studios"
+],
+"publisher": "Hachette Jeunesse",
+"date": "2027-01-13",
+"isbn": "9782017392323",
+"pages": 0,
+"format": "Poche",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/HACHETTEJEUNESSE/2026/9782017392323-001-X.jpeg",
+"description": "Clever et Bro ont une nouvelle enquête à résoudre : Flash, le champion de course, disparaît et réapparaît comme par magie dans son box ! Clever découv",
+"rayons": [
+"Premières lectures (6-9 ans)",
+"Jeunesse"
+],
+"url": "https://www.hachette.fr/livre/mystery-lane-tome-19-une-cage-vide-wimbledon-9782017392323/",
+"kind": "jeunesse",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 5.9
 },
 {
 "id": "ed:9782226514301",
@@ -61859,6 +62091,29 @@
 "prix": 8.9
 },
 {
+"id": "ed:9782017392354",
+"title": "Sonic Prime, Tome 17 - Le dôme de tous les espoirs",
+"authors": [
+"SEGA"
+],
+"publisher": "Hachette Jeunesse",
+"date": "2027-01-13",
+"isbn": "9782017392354",
+"pages": 0,
+"format": "Poche",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/HACHETTEJEUNESSE/2026/9782017392354-001-X.jpeg",
+"description": "Alors que Nine poursuit ses plans dans le Sinistre, Sonic retourne à Néo Yoke City pour trouver de l’aide. Mais le renard menace les habitants de la v",
+"rayons": [
+"Premières lectures (6-9 ans)",
+"Jeunesse"
+],
+"url": "https://www.hachette.fr/livre/sonic-prime-tome-17-le-dome-de-tous-les-espoirs-9782017392354/",
+"kind": "jeunesse",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 5.9
+},
+{
 "id": "ll:26810193",
 "title": "Sourire au vent",
 "authors": [
@@ -62015,6 +62270,27 @@
 "kind": "bd",
 "source": "editeur:glenat",
 "prix": 17.5
+},
+{
+"id": "ed:9782226514240",
+"title": "Un cheval pour Elisabeth",
+"authors": [
+"Annie Jay"
+],
+"publisher": "Albin Michel",
+"date": "2027-01-13",
+"isbn": "9782226514240",
+"pages": 144,
+"format": "Broché",
+"cover": "https://www.albin-michel.fr/sites/default/files/styles/medium/public/couvertures/albin/Article/Image/2017/9782226328472-j.jpg.webp?itok=6khwGqxd",
+"description": "",
+"rayons": [
+"Romans"
+],
+"url": "https://www.albin-michel.fr/un-cheval-pour-elisabeth-9782226514240",
+"kind": "jeunesse",
+"source": "editeur:albinmichel",
+"prix": 7.9
 },
 {
 "id": "ed:9791043309205",
@@ -63071,6 +63347,28 @@
 "source": "editeur:nautiljon"
 },
 {
+"id": "ed:9782386435423",
+"title": "Ennemie de l'Empereur",
+"authors": [
+"Jasmine Mas"
+],
+"publisher": "Seuil",
+"date": "2027-01-15",
+"isbn": "9782386435423",
+"pages": 0,
+"format": "",
+"cover": "https://ref.lamartinieregroupe.com/media/9782386435423/grande/163529_couverture_Hres_0.jpg",
+"description": "Ennemie de l'Empereur, Jasmine Mas, Fabrice Canepa : QUAND LE CHASSEUR DEVIENT LA PROIE, QUI FERA PLIER L’AUTRE EN PREMIER ?Zora Ravenal Paladin, Ourse du ...",
+"rayons": [
+"Littérature étrangère"
+],
+"url": "https://www.seuil.com/ouvrage/ennemie-de-l-empereur-jasmine-mas/9782386435423",
+"kind": "roman",
+"source": "editeur:seuil",
+"fiche": 1,
+"prix": 22.9
+},
+{
 "id": "ed:9782382768969",
 "title": "Fish in aquarium",
 "authors": [
@@ -63599,6 +63897,28 @@
 "prix": 8.1
 },
 {
+"id": "ed:9782386435980",
+"title": "Tante Dimity et la tempête du siècle",
+"authors": [
+"Nancy Atherton"
+],
+"publisher": "Seuil",
+"date": "2027-01-15",
+"isbn": "9782386435980",
+"pages": 0,
+"format": "",
+"cover": "https://ref.lamartinieregroupe.com/media/9782386435980/grande/164230_couverture_Hres_0.jpg",
+"description": "Tante Dimity et la tempête du siècle, Nancy Atherton, Nicolas Ancion, Axelle Demoulin : LES MYSTERES DE TANTE DIMITYLors de la tempête de neige la plus te...",
+"rayons": [
+"Littérature étrangère"
+],
+"url": "https://www.seuil.com/ouvrage/tante-dimity-et-la-tempete-du-siecle-nancy-atherton/9782386435980",
+"kind": "roman",
+"source": "editeur:seuil",
+"fiche": 1,
+"prix": 14.9
+},
+{
 "id": "ed:9782382768921",
 "title": "Une erreur entre copains",
 "authors": [
@@ -63836,6 +64156,29 @@
 "url": "https://www.nautiljon.com/mangas/bestiarius/volume-1,1040213.html",
 "kind": "bd",
 "source": "editeur:nautiljon"
+},
+{
+"id": "ed:9782017392279",
+"title": "Bienvenue au refuge, Tome 17 - Un husky pas comme les autres",
+"authors": [
+"Hachette Livre"
+],
+"publisher": "Hachette Jeunesse",
+"date": "2027-01-20",
+"isbn": "9782017392279",
+"pages": 0,
+"format": "Poche",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/HACHETTEJEUNESSE/2026/9782017392279-001-X.jpeg",
+"description": "Pour son anniversaire, Marco va participer à un stage de mushing avec ses amis. Les quatre compagnons vont ainsi s’initier à la pratique du traîneau à",
+"rayons": [
+"Premières lectures (6-9 ans)",
+"Jeunesse"
+],
+"url": "https://www.hachette.fr/livre/bienvenue-au-refuge-tome-17-un-husky-pas-comme-les-autres-9782017392279/",
+"kind": "jeunesse",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 5.9
 },
 {
 "id": "ll:26756041",
@@ -64194,7 +64537,7 @@
 "isbn": "9782246837749",
 "pages": 0,
 "format": "Grand format - Broché",
-"cover": "",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/GRASSETFASQUELLE/2026/9782246837749-001-X.jpeg",
 "description": "« A quatorze ans, ma scolarité doit prendre fin. Je veux exulter, éructer, m’immoler aux feux de joie de la vie, courir vite et loin. Le monde ne m’ a",
 "rayons": [
 "Romans francophones",
@@ -64358,6 +64701,28 @@
 "source": "editeur:hachette",
 "fiche": 1,
 "prix": 21.5
+},
+{
+"id": "ed:9782017336433",
+"title": "La Caissière - Un thriller psychologique haletant au coeur des Pyrénées",
+"authors": [
+"Gus Néri"
+],
+"publisher": "Hachette Fictions",
+"date": "2027-01-20",
+"isbn": "9782017336433",
+"pages": 0,
+"format": "Grand format - Broché",
+"cover": "https://www.images.hachette-livre.fr/media/imgArticle/HACHETTEFICTIONS/2026/9782017336433-001-X.jpeg",
+"description": "Hantée par la mort de sa meilleure amie, tombée sous les coups de son compagnon, Lucie quitte son Nord natal pour fuir la colère, la tristesse et tout",
+"rayons": [
+"Littérature Générale"
+],
+"url": "https://www.hachette.fr/livre/la-caissiere-un-thriller-psychologique-haletant-au-coeur-des-pyrenees-9782017336433/",
+"kind": "policier",
+"source": "editeur:hachette",
+"fiche": 1,
+"prix": 20.9
 },
 {
 "id": "ed:9782353484560",
@@ -68174,9 +68539,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505130727-couv-M300x425.jpg",
 "description": "",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/dong-hua-chun-barbershop-t3/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -68214,9 +68577,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505141914-couv-M300x425.jpg",
 "description": "The Hedgehog suit le quotidien d’un adolescent turbulent placé en foyer d’accueil après avoir commis des vols. Luttant pour essayer de s’intégrer malgré les clichés dont il est victime, ce jeune homme d’abord impétueux...",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/the-hedgehog/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -68294,10 +68655,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505132479-couv-M300x425.jpg",
 "description": "Un groupe de héros vient de vaincre le « darkness », une entité maléfique inconnue qui menaçait le monde. Mais, en pensant retourner à leur quotidien paisible, des tensions éclatent au sein du groupe des héros et font voler en...",
-"rayons": [
-"Manga",
-"One-shot"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/yuusha-tachi/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -68446,9 +68804,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505140443-couv-M300x425.jpg",
 "description": "",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/the-elusive-samurai-t21/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -68467,9 +68823,7 @@
 "format": "",
 "cover": "https://bdi.dlpdomain.com/album/9782505143079-couv-M300x425.jpg",
 "description": "Après avoir essuyé une défaite écrasante face à Yûgi à Magic & Wizards, Kaiba lance le “DEATH-T” pour prendre sa revanche ! Afin de sauver Sugoroku, retenu en otage, Yûgi décide d’y participer. Parviendra-t-il à venir...",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.kana.fr/produit/yu-gi-oh-edition-millenium-t4/",
 "kind": "bd",
 "source": "editeur:kana",
@@ -70728,9 +71082,7 @@
 "format": "",
 "cover": "",
 "description": "",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.casterman.com/Bande-dessinee/Catalogue/sukima-4/9782203303911",
 "kind": "bd",
 "source": "editeur:casterman"
@@ -71167,9 +71519,7 @@
 "format": "",
 "cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413090281.jpg?itok=KKS5YrNS",
 "description": "",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.editions-delcourt.fr/mangas/series/serie-le-jeu-de-la-mort/album-le-jeu-de-la-mort-t19",
 "kind": "bd",
 "source": "editeur:delcourt",
@@ -71313,9 +71663,7 @@
 "format": "",
 "cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413083849.jpg?itok=XbQwm0y_",
 "description": "",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.editions-delcourt.fr/mangas/series/serie-minami-nanami/album-minami-nanami-t01",
 "kind": "bd",
 "source": "editeur:delcourt",
@@ -71446,9 +71794,7 @@
 "format": "",
 "cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413094258.jpg?itok=mYaSvNyn",
 "description": "",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.editions-delcourt.fr/mangas/series/serie-switch-girl/album-switch-girl-edition-double-t02",
 "kind": "bd",
 "source": "editeur:delcourt",
@@ -71467,9 +71813,7 @@
 "format": "",
 "cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413090069.jpg?itok=1ZCLJBkQ",
 "description": "",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.editions-delcourt.fr/mangas/series/serie-dark-history-reincarnated-villainess/album-dark-history-reincarnated-villainess-t02",
 "kind": "bd",
 "source": "editeur:delcourt",
@@ -71488,9 +71832,7 @@
 "format": "",
 "cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413097754.jpg?itok=SsLg8rbW",
 "description": "",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.editions-delcourt.fr/mangas/series/serie-second-chance-villainess/album-second-chance-villainess-t05",
 "kind": "bd",
 "source": "editeur:delcourt",
@@ -71509,9 +71851,7 @@
 "format": "",
 "cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413082873.jpg?itok=i5aYA1mb",
 "description": "",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.editions-delcourt.fr/mangas/series/serie-tomozaki-kun-est-un-loser/album-tomozaki-kun-est-un-loser-t06-bottom-tier-character-tomozaki",
 "kind": "bd",
 "source": "editeur:delcourt",
@@ -71530,9 +71870,7 @@
 "format": "",
 "cover": "https://www.editions-delcourt.fr/sites/default/files/styles/catalogue/public/product/9782413083993.jpg?itok=cEZBmW6g",
 "description": "",
-"rayons": [
-"Manga"
-],
+"rayons": [],
 "url": "https://www.editions-delcourt.fr/mangas/series/serie-trigun-maximum/album-trigun-maximum-perfect-edition-t05",
 "kind": "bd",
 "source": "editeur:delcourt",
@@ -71748,8 +72086,7 @@
 "url": "https://www.kana.fr/produit/saint-seiya-final-edition-t10/",
 "kind": "bd",
 "source": "editeur:kana",
-"prix": 10.25,
-"auteur_deduit": 1
+"prix": 10.25
 },
 {
 "id": "ed:manganews:strange-collection",
@@ -73512,8 +73849,7 @@
 "url": "https://www.kana.fr/produit/samurai-deeper-kyo-star-edition-t12/",
 "kind": "bd",
 "source": "editeur:kana",
-"prix": 10.25,
-"auteur_deduit": 1
+"prix": 10.25
 },
 {
 "id": "ed:9782379503139",
@@ -78672,7 +79008,7 @@
 },
 {
 "id": "ed:9782344076835",
-"title": "1, 2, 3 noisettes",
+"title": "2, 3 noisettes",
 "authors": [
 "Bia Melo"
 ],
@@ -79058,8 +79394,7 @@
 "rayons": [],
 "url": "https://www.kana.fr/produit/slam-dunk-deluxe-t19/",
 "kind": "bd",
-"source": "editeur:kana",
-"auteur_deduit": 1
+"source": "editeur:kana"
 },
 {
 "id": "ed:9782505196907",
@@ -80741,8 +81076,7 @@
 "rayons": [],
 "url": "https://www.kana.fr/produit/yu-gi-oh-edition-millenium-t5/",
 "kind": "bd",
-"source": "editeur:kana",
-"auteur_deduit": 1
+"source": "editeur:kana"
 },
 {
 "id": "ed:9782344070703",
