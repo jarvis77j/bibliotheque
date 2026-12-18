@@ -957,7 +957,7 @@
     <button id="missBtn">🧩 Ce qu'il me manque (séries et liste d'achat)</button>
     <button id="wishBtn">🎁 Partager ma liste de souhaits (livres à lire)</button>
     <label>Importer depuis Goodreads ou Babelio (fichier CSV)<input type="file" id="csvFile" accept=".csv,text/csv,text/plain" hidden></label>
-    <p class="version">Version du 13 novembre, 16 h</p>
+    <p class="version">Version du 18 décembre, 20 h</p>
     <p>Les livres sont enregistrés sur cet appareil, dans ce navigateur. Fais une sauvegarde de temps en temps pour ne rien perdre.</p>
   </div>
 </section>
@@ -1432,11 +1432,13 @@ async function googleJSON(url, order) {
     const ttl = (order === "newest" ? 1 : 3) * 86400000;
     let box = null;
     try { box = await caches.open(GCACHE); const hit = await box.match(id); if (hit && Date.now() - Number(hit.headers.get("x-quand")) < ttl) return await hit.json(); } catch {}
-    let res = await fetch(url);
+    // jamais plus de 8 s d'attente par demande : un Google lent ne doit pas bloquer l'appli
+    const get = () => { const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 8000); return fetch(url, { signal: ctl.signal }).finally(() => clearTimeout(t)); };
+    let res = await get();
     // Google renvoie parfois une erreur passagère (503, 500, 429) : on réessaie deux fois
     for (let i = 0; i < 2 && !res.ok && (res.status >= 500 || res.status === 429); i++) {
       await new Promise((ok) => setTimeout(ok, 700 * (i + 1)));
-      res = await fetch(url);
+      res = await get();
     }
     if (!res.ok) throw new Error("google " + res.status);
     const data = await res.json();
@@ -2385,23 +2387,29 @@ async function loadReleases(force) {
   const authors = topCounts(books, (b) => b.authors.slice(0, 1)).slice(0, 4).map(([a]) => "inauthor:" + JSON.stringify(a));
   const seen = new Set(), out = [];
   for (const b of site) { const k = editionKey(b); if (!seen.has(k)) { seen.add(k); if (b.isbn) seen.add("isbn:" + b.isbn); out.push(b); } }
-  // Google Livres en complément : surtout pour les sorties de ses auteurs préférés
-  // maisons qui ferment leur site aux robots : demandées à Google depuis le téléphone (gardé un jour en mémoire)
-  const pubs = ["Gallimard", "Folio", "Pocket", "Robert Laffont", "Flammarion", "J'ai lu", "Actes Sud", "Milady"].map((p) => "inpublisher:" + JSON.stringify(p));
-  const queries = site.length ? [...authors, ...pubs] : [...REL_QUERIES, ...authors, ...pubs];
-  for (let i = 0; i < queries.length; i += 2) {
-    const res = await Promise.all(queries.slice(i, i + 2).map((q) => googleFetch(q, "newest").catch(() => [])));
-    for (const r of res.flat()) {
-      if (!/^\d{4}-\d{2}-\d{2}$/.test(r.date) || r.date < from || r.date > to || DERIVED_RE.test(plain(r.title))) continue;
-      const k = editionKey(r);
-      if (seen.has(k) || (r.isbn && seen.has("isbn:" + r.isbn))) continue;
-      seen.add(k); out.push(r);
-    }
+  // Google Livres en complément (ses auteurs, maisons qui ferment leur site aux robots) : demandé EN ARRIÈRE-PLAN.
+  // La liste du robot s'affiche tout de suite ; ce que Google apporte s'ajoute à la prochaine ouverture d'un onglet.
+  if (!relGJob) {
+    const pubs = ["Gallimard", "Folio", "Pocket", "Robert Laffont", "Flammarion", "J'ai lu", "Actes Sud", "Milady"].map((p) => "inpublisher:" + JSON.stringify(p));
+    const queries = site.length ? [...authors, ...pubs] : [...REL_QUERIES, ...authors, ...pubs];
+    relGJob = (async () => {
+      const gseen = new Set(seen), gout = [];
+      for (let i = 0; i < queries.length; i += 3) {
+        const res = await Promise.all(queries.slice(i, i + 3).map((q) => googleFetch(q, "newest").catch(() => [])));
+        for (const r of res.flat()) {
+          if (!/^\d{4}-\d{2}-\d{2}$/.test(r.date) || r.date < from || r.date > to || DERIVED_RE.test(plain(r.title))) continue;
+          const k = editionKey(r);
+          if (gseen.has(k) || (r.isbn && gseen.has("isbn:" + r.isbn))) continue;
+          gseen.add(k); gout.push(r);
+        }
+      }
+      relGoogle = gout;
+      try { localStorage.setItem(RELEASE_KEY, JSON.stringify({ slot, site: relLight(site), google: gout, updated: relUpdated })); } catch {}
+    })().catch(() => {}).finally(() => { relGJob = null; });
   }
-  const google = out.filter((b) => !b.site);
-  try { localStorage.setItem(RELEASE_KEY, JSON.stringify({ slot, site: relLight(site), google, updated: relUpdated })); } catch {}
-  return mergeReleases(site, google);
+  return mergeReleases(site, relGoogle || (cache && cache.google) || []);
 }
+let relGJob = null, relGoogle = null;
 let mergedMemo = null;
 function mergeReleases(site, google) {
   if (mergedMemo && mergedMemo.site === site && mergedMemo.google === google) return mergedMemo.out;
