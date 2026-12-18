@@ -104,7 +104,19 @@
   .quick button.on { background: var(--accent); color: var(--on-accent, #fff); border-color: var(--accent); font-weight: 600; box-shadow: 0 4px 10px rgba(80,30,10,.28); }
   body.shared .quick { display: none !important; }
   .tb-toggle { flex: 1 1 100%; border: 0; background: none; color: var(--accent-text, var(--accent)); font-size: 15px; padding: 10px 0; margin: -8px 0; text-align: left; cursor: pointer; }
-  .toolbar.closed > :not(.tb-toggle) { display: none; }
+  .toolbar.closed > .tb-ctl { display: none; }
+  .tb-top { flex: 1 1 100%; display: flex; gap: 8px; align-items: center; }
+  .tb-top input { flex: 1 1 auto; width: auto; min-width: 0; }
+  .tb-top .tb-toggle { flex: none; margin: 0; padding: 0 6px; min-height: 40px; white-space: nowrap; }
+  .gchips { flex: 1 1 100%; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin: 0 -16px; padding: 0 16px 2px; }
+  .gchips::-webkit-scrollbar { display: none; }
+  .gchips:empty { display: none; }
+  .gchips button { flex: none; border: 1px solid var(--line); background: var(--card, transparent); color: inherit; border-radius: 999px; padding: 0 13px; min-height: 36px; font-size: 14px; cursor: pointer; white-space: nowrap; }
+  .gchips button.on { background: var(--accent); border-color: var(--accent); color: var(--on-accent, #fff); }
+  .gchips button small { opacity: .7; margin-left: 4px; }
+  .gchips.sub button { min-height: 32px; font-size: 13px; }
+  .edit-panel .mine-row input { flex: 1 1 auto; min-width: 0; }
+  .edit-panel .contact a { color: var(--accent-text, var(--accent)); }
   .tabs { display: flex; gap: 4px; overflow-x: auto; margin: 12px -16px 0; padding: 0 16px; scrollbar-width: none; }
   .tabs::-webkit-scrollbar { display: none; }
   .tabs { gap: 8px; padding-top: 2px; padding-bottom: 10px; }
@@ -808,9 +820,13 @@
   <nav class="tabs" id="tabs"></nav>
 </header>
 <div class="toolbar closed" id="toolbar">
-  <button class="tb-toggle" id="tbToggle">🔍 Chercher, trier, filtrer ▾</button>
+  <div class="tb-top">
+    <input id="filter" type="search" placeholder="🔍 Chercher un titre, un auteur…" autocomplete="off">
+    <button class="tb-toggle" id="tbToggle">Trier ▾</button>
+  </div>
+  <div class="gchips" id="genreChips"></div>
+  <div class="gchips sub" id="subChips"></div>
   <div class="tb-ctl">
-  <input id="filter" type="search" placeholder="Chercher dans mes livres" autocomplete="off">
   <select id="sort" aria-label="Trier">
     <option value="added">Derniers ajoutés</option>
     <option value="title">Titre</option>
@@ -837,7 +853,7 @@
       <input id="fTitle" type="search" placeholder="Titre" autocomplete="off">
       <input id="fAuthor" type="search" placeholder="Auteur" autocomplete="off">
     </div>
-    <div class="chips" id="genreChips"></div>
+    <div class="gchips" id="genreChips"></div>
     <div class="filters-row">
       <select id="fOrder" aria-label="Ordre des résultats">
         <option value="relevance">Les plus pertinents</option>
@@ -957,7 +973,7 @@
     <button id="missBtn">🧩 Ce qu'il me manque (séries et liste d'achat)</button>
     <button id="wishBtn">🎁 Partager ma liste de souhaits (livres à lire)</button>
     <label>Importer depuis Goodreads ou Babelio (fichier CSV)<input type="file" id="csvFile" accept=".csv,text/csv,text/plain" hidden></label>
-    <p class="version">Version du 18 décembre, 20 h</p>
+    <p class="version">Version du 18 décembre, 22 h</p>
     <p>Les livres sont enregistrés sur cet appareil, dans ce navigateur. Fais une sauvegarde de temps en temps pour ne rien perdre.</p>
   </div>
 </section>
@@ -1029,7 +1045,8 @@ const GENRES = [
   { key: "feelgood", label: "Feel-good", subject: "", words: "feel good" },
   { key: "ya", label: "Young adult", subject: "young adult", words: "young adult" },
   { key: "jeunesse", label: "Jeunesse", subject: "juvenile fiction", words: "jeunesse" },
-  { key: "bd", label: "BD & manga", subject: "comics", words: "bande dessinée manga" },
+  { key: "bd", label: "BD", subject: "comics", words: "bande dessinée" },
+  { key: "manga", label: "Manga", subject: "manga", words: "manga" },
   { key: "historique", label: "Historique", subject: "historical", words: "roman historique" },
   { key: "biographie", label: "Biographie", subject: "biography", words: "biographie" },
   { key: "devperso", label: "Développement personnel", subject: "self-help", words: "développement personnel" },
@@ -1037,6 +1054,40 @@ const GENRES = [
   { key: "lgbt", label: "LGBTQ+", subject: "lgbt", words: "lgbt queer" },
 ];
 const genreLabel = (k) => (GENRES.find((g) => g.key === k) || {}).label || "";
+/* Sous-catégories : Romance → New romance, Dark romance, Queer romance… */
+const SUBS = {
+  romance: ["New romance", "Dark romance", "Queer romance", "Romantasy", "Comédie romantique", "Romance historique", "Érotique", "Sport romance", "Mafia romance"],
+  roman: ["Contemporain", "Classique", "Littérature étrangère", "Autofiction", "Roman de terroir", "Humour"],
+  policier: ["Thriller psychologique", "Polar", "Roman noir", "Enquête", "Espionnage", "Cosy mystery"],
+  fantasy: ["High fantasy", "Dark fantasy", "Urban fantasy", "Fantasy jeunesse", "Romantasy"],
+  sf: ["Space opera", "Dystopie", "Cyberpunk", "Anticipation", "Post-apocalyptique"],
+  horreur: ["Épouvante", "Gothique", "Horreur psychologique"],
+  ya: ["Young adult romance", "Young adult fantasy", "Contemporain YA", "Dystopie YA"],
+  jeunesse: ["Album", "Premières lectures", "Roman jeunesse", "Documentaire"],
+  bd: ["Franco-belge", "Comics", "Roman graphique", "BD jeunesse", "BD humour"],
+  manga: ["Shōnen", "Shōjo", "Seinen", "Josei", "Yaoi / BL", "Yuri", "Isekai", "Webtoon"],
+  historique: ["Antiquité", "Moyen Âge", "XIXe siècle", "Guerres mondiales"],
+  biographie: ["Autobiographie", "Témoignage", "Mémoires"],
+  devperso: ["Psychologie", "Bien-être", "Productivité"],
+  lgbt: ["Romance", "Roman", "Témoignage"],
+};
+const FAMILY = { darkromance: "romance", romantasy: "romance", urban: "fantasy" };
+const IMPLIED_SUB = { darkromance: "Dark romance", romantasy: "Romantasy", urban: "Urban fantasy" };
+const topOf = (b) => FAMILY[b.genre] || b.genre || "";
+function guessSub(b) {
+  const g = topOf(b), t = plain((b.description || "") + " " + (b.title || "") + " " + (b.categories || []).join(" ") + " " + (b.publisher || ""));
+  const rules = {
+    romance: [[/dark romance/, "Dark romance"], [/lgbt|queer|gay|lesbian|m\/m|f\/f/, "Queer romance"], [/romantasy/, "Romantasy"], [/new romance|new adult/, "New romance"], [/comedie romantique|rom.?com/, "Comédie romantique"], [/mafia/, "Mafia romance"], [/hockey|football|sport/, "Sport romance"], [/regency|victorien|historique/, "Romance historique"], [/erotique|erotic/, "Érotique"]],
+    fantasy: [[/urban fantasy|fantasy urbaine/, "Urban fantasy"], [/dark fantasy/, "Dark fantasy"], [/high fantasy|epic fantasy/, "High fantasy"]],
+    policier: [[/psychologique/, "Thriller psychologique"], [/roman noir/, "Roman noir"], [/espion/, "Espionnage"], [/cosy/, "Cosy mystery"]],
+    sf: [[/space opera/, "Space opera"], [/dystopi/, "Dystopie"], [/cyberpunk/, "Cyberpunk"], [/post.?apocalyp/, "Post-apocalyptique"]],
+    manga: [[/shonen/, "Shōnen"], [/shojo/, "Shōjo"], [/seinen/, "Seinen"], [/josei/, "Josei"], [/yaoi|boys love|\bbl\b/, "Yaoi / BL"], [/yuri/, "Yuri"], [/isekai/, "Isekai"], [/webtoon/, "Webtoon"]],
+    bd: [[/comics|marvel|dc comics/, "Comics"], [/roman graphique|graphic novel/, "Roman graphique"]],
+  }[g];
+  const hit = rules && rules.find(([re]) => re.test(t));
+  return hit ? hit[1] : "";
+}
+const subOf = (b) => (b.sub !== undefined && b.sub !== null ? b.sub : IMPLIED_SUB[b.genre] || guessSub(b));
 /* Devine le genre à partir des catégories de l'éditeur (souvent en anglais) */
 function guessGenre(categories) {
   const c = (categories || []).join(" ").toLowerCase();
@@ -1044,7 +1095,7 @@ function guessGenre(categories) {
     [/horror|horreur|épouvante/, "horreur"], [/thriller|mystery|crime|polic|detective|suspense/, "policier"],
     [/fantasy|fantastique/, "fantasy"], [/science.fiction|dystop/, "sf"], [/lgbt|gay|lesbian|queer/, "lgbt"],
     [/romance|love stor|sentimental/, "romance"], [/young adult/, "ya"], [/juvenile|jeunesse|children|enfant/, "jeunesse"],
-    [/comic|graphic|manga|bande/, "bd"], [/historical|histor/, "historique"], [/biograph|autobiog|mémoire/, "biographie"],
+    [/manga|webtoon/, "manga"], [/comic|graphic|bande/, "bd"], [/historical|histor/, "historique"], [/biograph|autobiog|mémoire/, "biographie"],
     [/self-help|personal development|développement|psycholog/, "devperso"], [/poetry|poésie|poème/, "poesie"],
     [/fiction|roman|littérature|literary/, "roman"],
   ];
@@ -1062,7 +1113,7 @@ function guessGenreFull(b) {
   const d = [
     [/new romance|romance|histoire d'amour/, "romance"], [/thriller|polar|enquête|meurtre|serial killer/, "policier"],
     [/fantasy|magie|dragons?\b|sorcière|elfe|fae\b/, "fantasy"], [/science-fiction|dystopi|vaisseau spatial/, "sf"],
-    [/manga|bande dessinée|\bbd\b|album illustré/, "bd"], [/horreur|épouvante/, "horreur"], [/feel.good/, "feelgood"],
+    [/manga|webtoon/, "manga"], [/bande dessinée|\bbd\b|album illustré/, "bd"], [/horreur|épouvante/, "horreur"], [/feel.good/, "feelgood"],
   ].find(([re]) => re.test(t));
   return d ? d[1] : g;
 }
@@ -1108,7 +1159,7 @@ const tagsHtml = (b) => {
   const g = b.genre ?? guessGenreFull(b), pu = b.public ?? guessPublic({ ...b, genre: g });
   const first = b.firstNovel ?? isFirstNovel(b);
   const ag = b.age !== undefined ? b : guessAge({ ...b, genre: g, public: pu });
-  return `<div class="tag-row">${[genreLabel(g), publicLabel(pu), ageLabel(ag), first ? "Premier roman" : ""].filter(Boolean).map((x) => `<span class="tag">${esc(x)}</span>`).join("")}</div>`;
+  return `<div class="tag-row">${[genreLabel(g), subOf({ ...b, genre: g }), publicLabel(pu), ageLabel(ag), first ? "Premier roman" : ""].filter(Boolean).map((x) => `<span class="tag">${esc(x)}</span>`).join("")}</div>`;
 };
 
 /* ---------- Stockage ---------- */
@@ -1123,6 +1174,7 @@ function load() {
 function normalize(b) {
   const n = { authors: [], categories: [], status: "lu", fav: false, rating: 0, readDate: "", review: "", ...b };
   if (n.genre === undefined) n.genre = guessGenre(n.categories);
+  if (n.genre === "bd" && /manga|webtoon/i.test((n.categories || []).join(" ") + " " + (n.publisher || ""))) n.genre = "manga";
   if (n.public === undefined) n.public = guessPublic(n);
   if (n.firstNovel === undefined) n.firstNovel = isFirstNovel(n);
   if (n.age === undefined) Object.assign(n, guessAge(n));
@@ -1861,11 +1913,27 @@ function fillSelect(sel, first, options) {
   sel.innerHTML = `<option value="">${first}</option>` + options.map(([v, l]) => `<option value="${esc(v)}">${esc(l)}</option>`).join("");
   sel.value = options.some(([v]) => v === keep) ? keep : "";
 }
+let subSel = "";
+function renderChips(list) {
+  const gf = $("#genreFilter").value;
+  if (!gf) subSel = "";
+  const n = (fn) => list.filter(fn).length;
+  const tops = GENRES.map((g) => [g, n((b) => topOf(b) === g.key)]).filter(([, c]) => c).sort((a, b) => b[1] - a[1]);
+  $("#genreChips").innerHTML = tops.length < 2 && !gf ? "" : `<button data-g="" class="${gf ? "" : "on"}">Tous<small>${list.length}</small></button>` + tops.map(([g, c]) => `<button data-g="${g.key}" class="${gf === g.key ? "on" : ""}">${esc(g.label)}<small>${c}</small></button>`).join("");
+  let subs = [];
+  if (gf) {
+    const inG = list.filter((b) => topOf(b) === gf);
+    subs = (SUBS[gf] || []).map((s) => [s, inG.filter((b) => subOf(b) === s).length]).filter(([, c]) => c);
+    if (subSel && !subs.some(([s]) => s === subSel)) subSel = "";
+  }
+  $("#subChips").innerHTML = subs.length ? `<button data-s="" class="${subSel ? "" : "on"}">Tout</button>` + subs.map(([s, c]) => `<button data-s="${esc(s)}" class="${subSel === s ? "on" : ""}">${esc(s)}<small>${c}</small></button>`).join("") : "";
+}
 function renderLibraryFilters() {
   const list = books.filter((b) => inShelf(b, currentShelf));
-  const genres = GENRES.filter((g) => list.some((b) => b.genre === g.key)).map((g) => [g.key, g.label]);
+  const tops = GENRES.filter((g) => list.some((b) => topOf(b) === g.key)).map((g) => [g.key, g.label]);
   const authors = [...new Set(list.flatMap((b) => b.authors))].sort((a, b) => a.localeCompare(b, "fr")).map((a) => [a, a]);
-  fillSelect($("#genreFilter"), "Tous les genres", genres);
+  fillSelect($("#genreFilter"), "Tous les genres", tops);
+  renderChips(list);
   fillSelect($("#authorFilter"), "Tous les auteurs", authors);
   const pubs = PUBLICS.filter((x) => list.some((b) => b.public === x.key)).map((x) => [x.key, x.label]);
   if (list.some((b) => b.firstNovel)) pubs.push(["premier", "Premiers romans"]);
@@ -1876,7 +1944,8 @@ function visibleBooks() {
   const gf = $("#genreFilter").value, af = $("#authorFilter").value;
   let list = books.filter((b) => inShelf(b, currentShelf));
   if (f) list = list.filter((b) => plain(b.title + " " + b.authors.join(" ") + " " + (b.series || "")).includes(f)); // sans accents ni majuscules
-  if (gf) list = list.filter((b) => b.genre === gf);
+  if (gf) list = list.filter((b) => topOf(b) === gf);
+  if (gf && subSel) list = list.filter((b) => subOf(b) === subSel);
   if (af) list = list.filter((b) => b.authors.includes(af));
   const pf = $("#publicFilter").value;
   if (pf) list = list.filter((b) => (pf === "premier" ? b.firstNovel : b.public === pf));
@@ -2250,9 +2319,48 @@ const DISTRIB = [
   [/gallimard|folio|denoel|mercure de france|futuropolis|\bp o l\b/, "Sodis"],
   [/dargaud|dupuis|le lombard|\bkana\b|fleurus|\bmango\b|lucky comics/, "MDS"],
 ];
+/* Fiche maison d'édition : diffuseur, distributeur, représentant (saisis par elle, gardés sur son téléphone) */
+const pubRec = (publisher) => (settings.editeurs || {})[plain(publisher)] || {};
+const pubContact = (r) => [r.tel ? `<a href="tel:${esc(r.tel.replace(/[^\d+]/g, ""))}">📞 ${esc(r.tel)}</a>` : "", r.mail ? `<a href="mailto:${esc(r.mail)}">✉️ ${esc(r.mail)}</a>` : ""].filter(Boolean).join(" · ");
+function pubPanel(b) {
+  if (!b.publisher) return "";
+  const r = pubRec(b.publisher), auto = distributorOf(b.publisher);
+  return `<div class="panel edit-panel" id="pubPanel">
+    <div class="panel-title">Maison d'édition · ${esc(b.publisher)}</div>
+    <div class="mine">
+      <div class="mine-row"><label for="pubDiff">Diffuseur</label><input type="text" id="pubDiff" placeholder="À indiquer" value="${esc(r.diff)}"></div>
+      <div class="mine-row"><label for="pubDist">Distributeur logistique</label><input type="text" id="pubDist" placeholder="${auto ? esc(auto) : "À indiquer"}" value="${esc(r.dist || (settings.distrib || {})[plain(b.publisher)] || "")}"></div>
+      <div class="mine-row"><label for="pubRep">Représentant</label><input type="text" id="pubRep" placeholder="Nom" value="${esc(r.rep)}"></div>
+      <div class="mine-row"><label for="pubTel">Téléphone</label><input type="tel" id="pubTel" placeholder="06 …" value="${esc(r.tel)}"></div>
+      <div class="mine-row"><label for="pubMail">E-mail</label><input type="email" id="pubMail" placeholder="nom@editeur.fr" value="${esc(r.mail)}"></div>
+      <div class="sub contact">${pubContact(r)}</div>
+      <div class="sub">Valable pour tous les livres de ${esc(b.publisher)}. Reste sur ton téléphone.</div>
+    </div>
+  </div>`;
+}
+function bindPubPanel(b) {
+  const box = $("#pubPanel"); if (!box || !b.publisher) return;
+  const k = plain(b.publisher);
+  const fields = { pubDiff: "diff", pubDist: "dist", pubRep: "rep", pubTel: "tel", pubMail: "mail" };
+  Object.entries(fields).forEach(([id, f]) => {
+    $("#" + id).onchange = (e) => {
+      settings.editeurs = settings.editeurs || {};
+      const r = (settings.editeurs[k] = settings.editeurs[k] || {});
+      const v = e.target.value.trim();
+      if (v) r[f] = v; else delete r[f];
+      if (f === "dist") { settings.distrib = settings.distrib || {}; if (v) settings.distrib[k] = v; else delete settings.distrib[k]; }
+      if (!Object.keys(r).length) delete settings.editeurs[k];
+      saveSettings();
+      box.querySelector(".contact").innerHTML = pubContact(pubRec(b.publisher));
+      toast("Enregistré");
+    };
+  });
+}
 function distributorOf(publisher) {
   const p = plain(publisher);
   if (!p) return "";
+  const rec = ((settings.editeurs || {})[p] || {}).dist;
+  if (rec) return rec;
   const mine = (settings.distrib || {})[p];
   if (mine) return mine;
   const hit = DISTRIB.find(([re]) => re.test(p));
@@ -3642,6 +3750,10 @@ function openDetail(id) {
           <label for="genreSel">Genre</label>
           <select id="genreSel">${genreOptions(b.genre)}</select>
         </div>
+        ${SUBS[topOf(b)] ? `<div class="mine-row">
+          <label for="subSel">Sous-catégorie</label>
+          <select id="subSel"><option value="">—</option>${SUBS[topOf(b)].map((s) => `<option ${subOf(b) === s ? "selected" : ""}>${esc(s)}</option>`).join("")}</select>
+        </div>` : ""}
         <div class="mine-row">
           <label for="publicSel">Pour</label>
           <select id="publicSel">${publicOptions(b.public)}</select>
@@ -3688,6 +3800,7 @@ function openDetail(id) {
     </div>
 
     <div class="panel facts">${facts.map(([k, v]) => `<div><span>${k}</span><span>${esc(v)}</span></div>`).join("")}</div>
+    ${pubPanel(b)}
     ${b.description ? `<div class="desc">${esc(b.description)}</div>` : ""}
     ${b.status === "lu" ? `<button id="heartBtn" class="heart-btn">💌 Partager mon coup de cœur (image)</button>` : ""}
     <button class="danger" id="removeBtn">Retirer de ma bibliothèque</button>
@@ -3742,7 +3855,9 @@ function openDetail(id) {
     b.quotes.push({ text, page: $("#quotePage").value.trim() }); save(); openDetail(id); toast("Citation ajoutée");
   };
   $("#detail").querySelectorAll(".quote button").forEach((q) => (q.onclick = () => { b.quotes.splice(Number(q.dataset.q), 1); save(); openDetail(id); }));
-  $("#genreSel").onchange = (e) => { update(id, { genre: e.target.value }); openDetail(id); };
+  $("#genreSel").onchange = (e) => { update(id, { genre: e.target.value, sub: undefined }); openDetail(id); };
+  if ($("#subSel")) $("#subSel").onchange = (e) => { update(id, { sub: e.target.value }); openDetail(id); };
+  bindPubPanel(b);
   $("#publicSel").onchange = (e) => { update(id, { public: e.target.value }); openDetail(id); };
   $("#ageSel").onchange = (e) => { update(id, { age: e.target.value === "" ? null : Number(e.target.value), ageSure: e.target.value !== "" }); openDetail(id); };
   $("#firstIn").onchange = (e) => { update(id, { firstNovel: e.target.checked }); openDetail(id); };
@@ -4363,14 +4478,17 @@ window.addEventListener("popstate", (e) => {
 });
 $("#filter").addEventListener("input", renderShelves);
 $("#sort").addEventListener("change", renderShelves);
-$("#genreFilter").addEventListener("change", renderShelves);
+const refreshChips = () => renderChips(books.filter((b) => inShelf(b, currentShelf)));
+$("#genreFilter").addEventListener("change", () => { subSel = ""; refreshChips(); renderShelves(); });
+$("#genreChips").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; $("#genreFilter").value = b.dataset.g; subSel = ""; refreshChips(); renderShelves(); });
+$("#subChips").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; subSel = b.dataset.s; refreshChips(); renderShelves(); });
 $("#publicFilter").addEventListener("change", renderShelves);
 function updateTbToggle() {
-  const n = [$("#filter").value.trim(), $("#genreFilter").value, $("#authorFilter").value, $("#publicFilter").value, $("#sort").value !== "added" ? 1 : ""].filter(Boolean).length;
+  const n = [$("#authorFilter").value, $("#publicFilter").value, $("#sort").value !== "added" ? 1 : ""].filter(Boolean).length;
   const closed = $("#toolbar").classList.contains("closed");
-  $("#tbToggle").textContent = "🔍 Chercher, trier, filtrer " + (closed ? "▾" : "▴") + (n ? ` (${n})` : "");
+  $("#tbToggle").textContent = "Trier " + (closed ? "▾" : "▴") + (n ? ` (${n})` : "");
 }
-$("#tbToggle").onclick = () => { $("#toolbar").classList.toggle("closed"); updateTbToggle(); if (!$("#toolbar").classList.contains("closed")) $("#filter").focus({ preventScroll: true }); };
+$("#tbToggle").onclick = () => { $("#toolbar").classList.toggle("closed"); updateTbToggle(); };
 ["#filter", "#sort", "#genreFilter", "#authorFilter", "#publicFilter"].forEach((x) => $(x).addEventListener("change", updateTbToggle));
 $("#authorFilter").addEventListener("change", renderShelves);
 let resizeTimer;
